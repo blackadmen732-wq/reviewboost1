@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import { ArrowLeft } from "lucide-react";
+import Link from "next/link";
 
 import { AppShell } from "@/features/dashboard/app-shell";
 import { BillingPanel } from "@/features/dashboard/billing-panel";
@@ -26,6 +28,13 @@ export default async function BillingPage() {
   return (
     <AppShell businessName={organization.name}>
       <div className="mb-6">
+        <Link
+          href="/settings#account-heading"
+          className="mb-2 inline-flex min-h-11 items-center gap-2 rounded-[var(--radius-control)] px-2 text-sm font-medium text-muted hover:text-ink focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-[color:var(--rb-focus-soft)]"
+        >
+          <ArrowLeft className="size-4" aria-hidden="true" />
+          Back to account settings
+        </Link>
         <h1 className="text-2xl font-semibold tracking-[-0.02em] text-ink">Billing</h1>
         <p className="mt-1 text-base text-muted">Your plan, and what it includes.</p>
       </div>

@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Eye, LifeBuoy, Mail, Shield, Trash2 } from "lucide-react";
+import { CreditCard, Eye, LifeBuoy, Mail, Shield, Trash2 } from "lucide-react";
 import Link from "next/link";
 
 import { AppShell } from "@/features/dashboard/app-shell";
@@ -70,6 +70,12 @@ export default async function SettingsPage() {
           />
           <GoogleLinkHelp />
         </div>
+      </section>
+
+      <section aria-labelledby="account-heading" className="mb-6 flex flex-col gap-3">
+        <h2 id="account-heading" className="text-sm font-semibold uppercase tracking-wide text-muted">
+          Account
+        </h2>
 
         {/* Not editable. Changing the sign-in address is an account-recovery
             operation, not a setting — done carelessly it locks someone out of
@@ -82,6 +88,36 @@ export default async function SettingsPage() {
             <p className="text-sm font-medium text-muted">Signed in as</p>
             <p className="break-words text-base font-medium text-ink">{user.email ?? "—"}</p>
           </div>
+        </div>
+
+        <Link
+          href="/settings/billing"
+          className="flex items-center gap-4 rounded-[var(--radius-card)] border border-border bg-surface p-4 transition-colors hover:bg-quiet focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-[color:var(--rb-focus-soft)]"
+        >
+          <span className="grid size-10 shrink-0 place-items-center rounded-full bg-quiet">
+            <CreditCard className="size-5 text-muted" aria-hidden="true" />
+          </span>
+          <div className="min-w-0 flex-1">
+            <p className="text-base font-medium text-ink">Billing and plan</p>
+            <p className="text-sm text-muted">View your subscription and text-message balance.</p>
+          </div>
+        </Link>
+
+        <a
+          href="mailto:privacy@reviewboost.app?subject=Delete%20my%20account&body=Please%20delete%20my%20ReviewBoost%20account%20and%20all%20associated%20data."
+          className="flex items-center gap-4 rounded-[var(--radius-card)] border border-border bg-surface p-4 transition-colors hover:bg-quiet focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-[color:var(--rb-focus-soft)]"
+        >
+          <span className="grid size-10 shrink-0 place-items-center rounded-full bg-quiet">
+            <Trash2 className="size-5 text-muted" aria-hidden="true" />
+          </span>
+          <div className="min-w-0 flex-1">
+            <p className="text-base font-medium text-ink">Request account deletion</p>
+            <p className="text-sm text-muted">Email us to delete your account and customer data.</p>
+          </div>
+        </a>
+
+        <div>
+          <SignOutButton />
         </div>
       </section>
 
@@ -133,27 +169,6 @@ export default async function SettingsPage() {
           </div>
         </Link>
       </section>
-
-      <section className="mb-6 flex flex-col gap-3">
-        <h2 className="text-sm font-semibold uppercase tracking-wide text-muted">Account</h2>
-
-        <a
-          href="mailto:privacy@reviewboost.app?subject=Delete%20my%20account&body=Please%20delete%20my%20ReviewBoost%20account%20and%20all%20associated%20data."
-          className="flex items-center gap-4 rounded-[var(--radius-card)] border border-border bg-surface p-4 transition-colors hover:bg-quiet focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-[color:var(--rb-focus-soft)]"
-        >
-          <span className="grid size-10 shrink-0 place-items-center rounded-full bg-quiet">
-            <Trash2 className="size-5 text-muted" aria-hidden="true" />
-          </span>
-          <div className="min-w-0 flex-1">
-            <p className="text-base font-medium text-ink">Delete account</p>
-            <p className="text-sm text-muted">
-              Permanently removes your account and all customer data within 30 days.
-            </p>
-          </div>
-        </a>
-      </section>
-
-      <SignOutButton />
     </AppShell>
   );
 }
