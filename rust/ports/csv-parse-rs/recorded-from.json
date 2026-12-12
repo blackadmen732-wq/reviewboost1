@@ -1,0 +1,76 @@
+{
+  "unit": "lib/csv/parse.ts",
+  "files": 1,
+  "fingerprint": "76c270e620bf3d16",
+  "file_sha256": {
+    "lib/csv/parse.ts": "1f366f81c32e091de213aa5f6c8de0e102583ec4637ec5ec5f4b38984bda3bd1"
+  },
+  "closure": 2,
+  "loosened": {
+    "float_tolerance": null,
+    "ignore_key_order": false,
+    "messages": true,
+    "no_messages": false
+  },
+  "time_zone": {
+    "TZ": null,
+    "localtime": "Etc/UTC"
+  },
+  "locale": {
+    "LC_ALL": null,
+    "LC_CTYPE": null,
+    "LC_MESSAGES": null,
+    "LANG": null
+  },
+  "cases": 1205,
+  "cases_hash": "80d55517771bfc30",
+  "coverage": {
+    "lines": 77,
+    "reached": 77,
+    "files": [
+      {
+        "file": "lib/csv/parse.ts",
+        "lines": 77,
+        "reached": 77,
+        "missed": ""
+      }
+    ]
+  },
+  "generated": 1205,
+  "dropped": 0,
+  "inapplicable": 0,
+  "explored": [],
+  "sources": true,
+  "ran": [
+    "lib/csv/parse.ts"
+  ],
+  "runtime": {
+    "program": "node",
+    "version": "v22.23.5",
+    "v8": "12.4.254.21-node.57",
+    "icu": "78.3",
+    "unicode": "17.0",
+    "tz": "2026e",
+    "cldr": "48.0",
+    "intl_locale": "en-US"
+  },
+  "invocation": {
+    "args": [
+      "record",
+      "csv-parse-rs",
+      "--count",
+      "400",
+      "--messages",
+      "--node-arg=--conditions=react-server",
+      "--inputs",
+      "inputs/csv-parse.jsonl",
+      "--from-tests",
+      "--",
+      "npx",
+      "vitest",
+      "run",
+      "tests/unit/csv-parse.test.ts"
+    ],
+    "cwd": ".."
+  }
+}

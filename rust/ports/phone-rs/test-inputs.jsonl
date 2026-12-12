@@ -1,0 +1,12 @@
+{"fn":"normalizePhone","args":["+15551234567"],"from":{"source":"tests","test":"phone normalization > accepts an E.164 number unchanged","file":"tests/unit/sms-phone.test.ts","line":15}}
+{"fn":"normalizePhone","args":["+1 (555) 123-4567"],"from":{"source":"tests","test":"phone normalization > strips visual separators","file":"tests/unit/sms-phone.test.ts","line":20}}
+{"fn":"normalizePhone","args":["+1.555.123.4567"],"from":{"source":"tests","test":"phone normalization > strips visual separators","file":"tests/unit/sms-phone.test.ts","line":21}}
+{"fn":"normalizePhone","args":["0044 7911 123456"],"from":{"source":"tests","test":"phone normalization > converts the 00 international access prefix","file":"tests/unit/sms-phone.test.ts","line":26}}
+{"fn":"normalizePhone","args":["(555) 123-4567",{"defaultCountryCallingCode":"1"}],"from":{"source":"tests","test":"phone normalization > applies a default country calling code to a national number","file":"tests/unit/sms-phone.test.ts","line":31}}
+{"fn":"normalizePhone","args":["07911123456",{"defaultCountryCallingCode":"44"}],"from":{"source":"tests","test":"phone normalization > applies a default country calling code to a national number","file":"tests/unit/sms-phone.test.ts","line":35}}
+{"fn":"normalizePhone","args":["hello"],"from":{"source":"tests","test":"phone normalization > rejects rather than guesses malformed input","file":"tests/unit/sms-phone.test.ts","line":43}}
+{"fn":"normalizePhone","args":["12345"],"from":{"source":"tests","test":"phone normalization > rejects rather than guesses malformed input","file":"tests/unit/sms-phone.test.ts","line":43}}
+{"fn":"normalizePhone","args":["+0123456789"],"from":{"source":"tests","test":"phone normalization > rejects rather than guesses malformed input","file":"tests/unit/sms-phone.test.ts","line":43}}
+{"fn":"normalizePhone","args":["+1555abc4567"],"from":{"source":"tests","test":"phone normalization > rejects rather than guesses malformed input","file":"tests/unit/sms-phone.test.ts","line":43}}
+{"fn":"normalizePhone","args":[""],"from":{"source":"tests","test":"phone normalization > rejects rather than guesses malformed input","file":"tests/unit/sms-phone.test.ts","line":43}}
+{"fn":"normalizePhone","args":["+447911123456",{"defaultCountryCallingCode":"1"}],"from":{"source":"tests","test":"phone normalization > does not apply a country code to a number that already has one","file":"tests/unit/sms-phone.test.ts","line":49}}

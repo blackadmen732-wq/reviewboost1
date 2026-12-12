@@ -1,0 +1,124 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "../../../frontend",
+  "unit": "lib/server/integrations/normalize.ts",
+  "language": "ts",
+  "kind": "wasm",
+  "crate_name": "list-normalize-rs",
+  "exports": [
+    {
+      "name": "cleanName",
+      "file": "lib/server/integrations/normalize.ts",
+      "line": 18,
+      "params": [
+        {
+          "name": "raw",
+          "ts_type": "string | null | undefined",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "string | null",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "providerPhoneE164",
+      "file": "lib/server/integrations/normalize.ts",
+      "line": 60,
+      "params": [
+        {
+          "name": "raw",
+          "ts_type": "string | null | undefined",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "defaultCountryCallingCode",
+          "ts_type": "string",
+          "optional": true,
+          "rest": false
+        }
+      ],
+      "returns": "(| { kind: \"ok\"; e164: string }\n  | { kind: \"missing\" }\n  | { kind: \"invalid\" })",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "listPhoneE164",
+      "file": "lib/server/integrations/normalize.ts",
+      "line": 89,
+      "params": [
+        {
+          "name": "raw",
+          "ts_type": "string | null | undefined",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "defaultCountryCallingCode",
+          "ts_type": "string",
+          "optional": true,
+          "rest": false
+        }
+      ],
+      "returns": "(| { kind: \"ok\"; e164: string }\n  | { kind: \"missing\" }\n  | { kind: \"invalid\" })",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "displayHint",
+      "file": "lib/server/integrations/normalize.ts",
+      "line": 125,
+      "params": [
+        {
+          "name": "name",
+          "ts_type": "string | null",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "phone",
+          "ts_type": "string | null | undefined",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "string | null",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    }
+  ],
+  "classes": [],
+  "js_only": [
+    {
+      "name": "nameDigest",
+      "file": "lib/server/integrations/normalize.ts",
+      "line": 32,
+      "reason": "keyed digest uses Node crypto"
+    },
+    {
+      "name": "normalizeProviderPhone",
+      "file": "lib/server/integrations/normalize.ts",
+      "line": 79,
+      "reason": "stores with Node crypto"
+    },
+    {
+      "name": "normalizeListPhone",
+      "file": "lib/server/integrations/normalize.ts",
+      "line": 117,
+      "reason": "stores with Node crypto"
+    }
+  ],
+  "allocator": "rusty_alloc",
+  "messages": true,
+  "end_state": "bindings"
+}

@@ -1,0 +1,76 @@
+{
+  "unit": "lib/sms/text-request-templates.ts",
+  "files": 1,
+  "fingerprint": "9f37515e6d69b0af",
+  "file_sha256": {
+    "lib/sms/text-request-templates.ts": "6b0ac6919028252945079ab7323a207150d1ec33b56953f22c5a6c494e4ffe65"
+  },
+  "closure": 2,
+  "loosened": {
+    "float_tolerance": null,
+    "ignore_key_order": false,
+    "messages": true,
+    "no_messages": false
+  },
+  "time_zone": {
+    "TZ": null,
+    "localtime": "Etc/UTC"
+  },
+  "locale": {
+    "LC_ALL": null,
+    "LC_CTYPE": null,
+    "LC_MESSAGES": null,
+    "LANG": null
+  },
+  "cases": 1143,
+  "cases_hash": "87b627c5e7889275",
+  "coverage": {
+    "lines": 80,
+    "reached": 71,
+    "files": [
+      {
+        "file": "lib/sms/text-request-templates.ts",
+        "lines": 80,
+        "reached": 71,
+        "missed": "55-63"
+      }
+    ]
+  },
+  "generated": 1143,
+  "dropped": 0,
+  "inapplicable": 0,
+  "explored": [],
+  "sources": true,
+  "ran": [
+    "lib/sms/text-request-templates.ts"
+  ],
+  "runtime": {
+    "program": "node",
+    "version": "v22.23.5",
+    "v8": "12.4.254.21-node.57",
+    "icu": "78.3",
+    "unicode": "17.0",
+    "tz": "2026e",
+    "cldr": "48.0",
+    "intl_locale": "en-US"
+  },
+  "invocation": {
+    "args": [
+      "record",
+      "text-templates-rs",
+      "--count",
+      "400",
+      "--messages",
+      "--node-arg=--conditions=react-server",
+      "--inputs",
+      "inputs/text-templates.jsonl",
+      "--from-tests",
+      "--",
+      "npx",
+      "vitest",
+      "run",
+      "tests/unit"
+    ],
+    "cwd": ".."
+  }
+}

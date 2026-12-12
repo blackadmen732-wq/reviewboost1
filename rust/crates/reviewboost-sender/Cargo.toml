@@ -1,0 +1,14 @@
+[package]
+name = "reviewboost-sender"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.97"
+publish = false
+license = "UNLICENSED"
+description = "The business name at the start of a Text Request"
+
+[dependencies]
+reviewboost-js = { path = "../reviewboost-js" }
+
+[lints]
+workspace = true

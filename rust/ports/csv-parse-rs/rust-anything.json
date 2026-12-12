@@ -1,0 +1,51 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "../../../frontend",
+  "unit": "lib/csv/parse.ts",
+  "language": "ts",
+  "kind": "wasm",
+  "crate_name": "csv-parse-rs",
+  "exports": [
+    {
+      "name": "detectDelimiter",
+      "file": "lib/csv/parse.ts",
+      "line": 15,
+      "params": [
+        {
+          "name": "text",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "\",\" | \";\" | \"\\t\"",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "parseCsv",
+      "file": "lib/csv/parse.ts",
+      "line": 35,
+      "params": [
+        {
+          "name": "input",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "(string | number | boolean | null | undefined)[][]",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    }
+  ],
+  "classes": [],
+  "js_only": [],
+  "allocator": "rusty_alloc",
+  "messages": true,
+  "end_state": "bindings"
+}

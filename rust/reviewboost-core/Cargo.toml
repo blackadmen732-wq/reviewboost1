@@ -1,0 +1,20 @@
+[package]
+name = "reviewboost-core"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.97"
+publish = false
+license = "UNLICENSED"
+description = "ReviewBoost's text, phone and customer-list rules in Rust: one implementation for the web server and the browser, checked against the TypeScript originals"
+
+[dependencies]
+reviewboost-cost = { path = "../crates/reviewboost-cost" }
+reviewboost-csv = { path = "../crates/reviewboost-csv" }
+reviewboost-js = { path = "../crates/reviewboost-js" }
+reviewboost-names = { path = "../crates/reviewboost-names" }
+reviewboost-phone = { path = "../crates/reviewboost-phone" }
+reviewboost-segments = { path = "../crates/reviewboost-segments" }
+reviewboost-sender = { path = "../crates/reviewboost-sender" }
+
+[lints]
+workspace = true

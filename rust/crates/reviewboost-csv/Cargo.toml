@@ -1,0 +1,14 @@
+[package]
+name = "reviewboost-csv"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.97"
+publish = false
+license = "UNLICENSED"
+description = "The strict customer-list CSV reader"
+
+[dependencies]
+reviewboost-js = { path = "../reviewboost-js" }
+
+[lints]
+workspace = true

@@ -34,8 +34,7 @@ export function nameDigest(name: string): string {
 }
 
 function defaultCountryCallingCode(): string | undefined {
-  const raw = process.env.SMS_DEFAULT_COUNTRY_CALLING_CODE;
-  return raw && /^\d{1,3}$/.test(raw) ? raw : undefined;
+  return process.env.SMS_DEFAULT_COUNTRY_CALLING_CODE;
 }
 
 export type PhoneResult =
@@ -43,18 +42,66 @@ export type PhoneResult =
   | { kind: "missing" }
   | { kind: "invalid" };
 
-export function normalizeProviderPhone(raw: string | null | undefined): PhoneResult {
+/** Which E.164 number a provider's or a list's phone cell stands for, or why none. */
+export type PhoneE164Result =
+  | { kind: "ok"; e164: string }
+  | { kind: "missing" }
+  | { kind: "invalid" };
+
+/** A default calling code is used only when it is one to three digits. */
+function usableCallingCode(raw: string | undefined): string | undefined {
+  return raw && /^\d{1,3}$/.test(raw) ? raw : undefined;
+}
+
+/**
+ * Pure part of `normalizeProviderPhone`: no secrets, no environment, so the
+ * same rule runs in Rust and is replayed against this one.
+ */
+export function providerPhoneE164(
+  raw: string | null | undefined,
+  defaultCountryCallingCode?: string,
+): PhoneE164Result {
   if (typeof raw !== "string" || raw.trim() === "") return { kind: "missing" };
   try {
-    const cc = defaultCountryCallingCode();
+    const cc = usableCallingCode(defaultCountryCallingCode);
     const normalized = normalizePhone(raw, cc ? { defaultCountryCallingCode: cc } : undefined);
-    return { kind: "ok", stored: toStoredPhone(normalized) };
+    return { kind: "ok", e164: normalized.e164 };
   } catch {
     return { kind: "invalid" };
   }
 }
 
+function stored(result: PhoneE164Result): PhoneResult {
+  if (result.kind !== "ok") return result;
+  return { kind: "ok", stored: toStoredPhone({ e164: result.e164, lastFour: result.e164.slice(-4) }) };
+}
+
+export function normalizeProviderPhone(raw: string | null | undefined): PhoneResult {
+  return stored(providerPhoneE164(raw, defaultCountryCallingCode()));
+}
+
 const NANP_NATIONAL_RE = /^[2-9]\d{2}[2-9]\d{6}$/;
+
+/**
+ * Pure part of `normalizeListPhone` (see there): the E.164 number a list cell
+ * stands for, given the deployment's default calling code.
+ */
+export function listPhoneE164(
+  raw: string | null | undefined,
+  defaultCountryCallingCode?: string,
+): PhoneE164Result {
+  if (typeof raw !== "string" || raw.trim() === "") return { kind: "missing" };
+  const cleaned = raw.trim().replace(/[\s()\-.]/g, "");
+  if (usableCallingCode(defaultCountryCallingCode) === "1" || cleaned.startsWith("+1")) {
+    let digits: string;
+    if (cleaned.startsWith("+1")) digits = cleaned.slice(2);
+    else if (cleaned.startsWith("+") || cleaned.startsWith("00")) return providerPhoneE164(raw, defaultCountryCallingCode);
+    else digits = cleaned.length === 11 && cleaned.startsWith("1") ? cleaned.slice(1) : cleaned;
+    if (!NANP_NATIONAL_RE.test(digits)) return { kind: "invalid" };
+    return providerPhoneE164(`+1${digits}`, defaultCountryCallingCode);
+  }
+  return providerPhoneE164(raw, defaultCountryCallingCode);
+}
 
 /**
  * Phones typed into a spreadsheet by hand.
@@ -68,17 +115,7 @@ const NANP_NATIONAL_RE = /^[2-9]\d{2}[2-9]\d{6}$/;
  * else is unusable rather than guessed. Other countries use the shared rule.
  */
 export function normalizeListPhone(raw: string | null | undefined): PhoneResult {
-  if (typeof raw !== "string" || raw.trim() === "") return { kind: "missing" };
-  const cleaned = raw.trim().replace(/[\s()\-.]/g, "");
-  if (defaultCountryCallingCode() === "1" || cleaned.startsWith("+1")) {
-    let digits: string;
-    if (cleaned.startsWith("+1")) digits = cleaned.slice(2);
-    else if (cleaned.startsWith("+") || cleaned.startsWith("00")) return normalizeProviderPhone(raw);
-    else digits = cleaned.length === 11 && cleaned.startsWith("1") ? cleaned.slice(1) : cleaned;
-    if (!NANP_NATIONAL_RE.test(digits)) return { kind: "invalid" };
-    return normalizeProviderPhone(`+1${digits}`);
-  }
-  return normalizeProviderPhone(raw);
+  return stored(listPhoneE164(raw, defaultCountryCallingCode()));
 }
 
 /**

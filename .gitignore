@@ -45,3 +45,10 @@ design-kit/
 .agents/skills/impeccable
 .agents/skills/awesome-design-md
 .agents/skills/ui-design-agent
+
+# Rust (rust/): build output. frontend/lib/server/rust/generated is committed on purpose.
+rust/target/
+rust/ports/*/target/
+rust/ports/*/pkg/
+# Rust anything's local audit log (its unit paths are relative to frontend/).
+frontend/rust/

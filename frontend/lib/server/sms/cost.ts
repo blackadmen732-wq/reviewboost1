@@ -1,5 +1,6 @@
 import "server-only";
 
+import { rustPreviewCost } from "@/lib/server/rust/core";
 import { computeSegments, type SmsEncoding } from "@/lib/server/sms/segments";
 
 /**
@@ -87,8 +88,17 @@ export interface CostPreview {
  * Aggregate a preview across recipients. Each recipient may render to a
  * different body (a different link token), so segments are summed per message
  * rather than assumed uniform.
+ *
+ * The server runs this in Rust, every body in one call
+ * (`rust/crates/reviewboost-cost`); `previewCostTs` is the reference it is
+ * checked against and the fallback.
  */
 export function previewCost(bodies: string[], rate: ProviderRate): CostPreview {
+  return rustPreviewCost(bodies, rate) ?? previewCostTs(bodies, rate);
+}
+
+/** The TypeScript rule: the reference for the Rust port, and its fallback. */
+export function previewCostTs(bodies: string[], rate: ProviderRate): CostPreview {
   assertRate(rate);
   const perRecipient = bodies.map((b) => estimateMessageCost(b, rate));
   return {

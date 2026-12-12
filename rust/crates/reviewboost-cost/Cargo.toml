@@ -1,0 +1,15 @@
+[package]
+name = "reviewboost-cost"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.97"
+publish = false
+license = "UNLICENSED"
+description = "SMS cost previews in integer micro-units"
+
+[dependencies]
+reviewboost-js = { path = "../reviewboost-js" }
+reviewboost-segments = { path = "../reviewboost-segments" }
+
+[lints]
+workspace = true

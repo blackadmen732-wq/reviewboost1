@@ -10,6 +10,7 @@ export default defineConfig([
     ".playwright-browsers/**",
     "coverage/**",
     "lib/api/generated/**",
+    "lib/server/rust/generated/**",
     "node_modules/**",
     "playwright-report/**",
     "test-results/**",

@@ -1,0 +1,116 @@
+{
+  "unit": "lib/server/sms/cost.ts",
+  "files": 6,
+  "fingerprint": "b6d5df807a39a3ea",
+  "file_sha256": {
+    "lib/server/logger.ts": "b8019d39ed6a9fa9fc4f3ad05c54c0c6cf1493dc40fc119fb1013423378b15c8",
+    "lib/server/rust/core.ts": "116a4e41fea8e85084f3054344aff92231229de619304885305ed58f0aca593a",
+    "lib/server/rust/generated/reviewboost_wasm.js": "8ea27e7611982f32f400761851bc5fccd207d461a103edbef0dbe5e164378498",
+    "lib/server/rust/generated/reviewboost_wasm_bytes.ts": "add5bebbc63f0e8487fe5d4d9c2c408c1fc448909bd8a9088627257b37da98cd",
+    "lib/server/sms/cost.ts": "f8ff0f6b10c9148ca6aa0d07b85f86003fee50c82632e9b0e2c868f619ed8c30",
+    "lib/server/sms/segments.ts": "a135a2d9d0b86a5ca11724e447debde826b697a36aab39f6076e071941883352"
+  },
+  "closure": 2,
+  "loosened": {
+    "float_tolerance": null,
+    "ignore_key_order": false,
+    "messages": true,
+    "no_messages": false
+  },
+  "time_zone": {
+    "TZ": null,
+    "localtime": "Etc/UTC"
+  },
+  "locale": {
+    "LC_ALL": null,
+    "LC_CTYPE": null,
+    "LC_MESSAGES": null,
+    "LANG": null
+  },
+  "cases": 1899,
+  "cases_hash": "bfd6766854760301",
+  "coverage": {
+    "lines": 701,
+    "reached": 384,
+    "files": [
+      {
+        "file": "lib/server/logger.ts",
+        "lines": 92,
+        "reached": 61,
+        "missed": "60-62, 64-67, 69-71, 73-79, 81, 83-84, 86-92, 95, 97, 99-100"
+      },
+      {
+        "file": "lib/server/rust/core.ts",
+        "lines": 93,
+        "reached": 56,
+        "missed": "44-53, 58-60, 68-75, 86, 88, 90-103"
+      },
+      {
+        "file": "lib/server/rust/generated/reviewboost_wasm.js",
+        "lines": 288,
+        "reached": 39,
+        "missed": "10-20, 32-48, 57-91, 93-97, 99-102, 104-107, 110-115, 118-123, 125-128, 131-136, 139-144, 146-148, 150-158, 160-167, 169-170, 172, 174, 176-187, 189-191, 193-195, 201-209, 214-222, 227-237, 239-243, 245-249, 251-252, 254-256, 258-261, 263-268, 270-276, 278-279, 282-288, 290-296, 299-306, 308, 310-316, 318-321, 323-325, 327, 329-330"
+      },
+      {
+        "file": "lib/server/rust/generated/reviewboost_wasm_bytes.ts",
+        "lines": 4,
+        "reached": 4,
+        "missed": ""
+      },
+      {
+        "file": "lib/server/sms/cost.ts",
+        "lines": 100,
+        "reached": 100,
+        "missed": ""
+      },
+      {
+        "file": "lib/server/sms/segments.ts",
+        "lines": 124,
+        "reached": 124,
+        "missed": ""
+      }
+    ]
+  },
+  "generated": 1899,
+  "dropped": 0,
+  "inapplicable": 0,
+  "explored": [],
+  "sources": true,
+  "ran": [
+    "lib/server/logger.ts",
+    "lib/server/rust/core.ts",
+    "lib/server/rust/generated/reviewboost_wasm.js",
+    "lib/server/rust/generated/reviewboost_wasm_bytes.ts",
+    "lib/server/sms/cost.ts",
+    "lib/server/sms/segments.ts"
+  ],
+  "runtime": {
+    "program": "node",
+    "version": "v22.23.5",
+    "v8": "12.4.254.21-node.57",
+    "icu": "78.3",
+    "unicode": "17.0",
+    "tz": "2026e",
+    "cldr": "48.0",
+    "intl_locale": "en-US"
+  },
+  "invocation": {
+    "args": [
+      "record",
+      "sms-cost-rs",
+      "--count",
+      "800",
+      "--messages",
+      "--node-arg=--conditions=react-server",
+      "--inputs",
+      "inputs/sms-cost.jsonl",
+      "--from-tests",
+      "--",
+      "npx",
+      "vitest",
+      "run",
+      "tests/unit/sms-cost.test.ts"
+    ],
+    "cwd": ".."
+  }
+}

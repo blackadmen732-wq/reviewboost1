@@ -1,0 +1,14 @@
+[package]
+name = "reviewboost-phone"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.97"
+publish = false
+license = "UNLICENSED"
+description = "Strict E.164 phone normalisation for Text Requests and customer lists"
+
+[dependencies]
+reviewboost-js = { path = "../reviewboost-js" }
+
+[lints]
+workspace = true
