@@ -1,0 +1,13 @@
+[package]
+name = "reviewboost-js"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.97"
+publish = false
+license = "UNLICENSED"
+description = "JavaScript string and number rules the Review Boost ports must match exactly"
+
+[dependencies]
+
+[lints]
+workspace = true

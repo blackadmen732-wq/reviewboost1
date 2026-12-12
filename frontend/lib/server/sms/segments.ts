@@ -1,5 +1,7 @@
 import "server-only";
 
+import { rustComputeSegments } from "@/lib/server/rust/core";
+
 /**
  * Deterministic SMS segment calculator (GSM 03.38 / UCS-2).
  *
@@ -16,6 +18,12 @@ import "server-only";
  *
  * The result is deterministic and side-effect free, which is what makes the
  * cost preview trustworthy and the test vectors meaningful.
+ *
+ * The server runs this rule in Rust (`rust/crates/reviewboost-segments`,
+ * loaded by `lib/server/rust/core.ts`), which measured faster with the call
+ * into WebAssembly included. `computeSegmentsTs` below is the reference the
+ * Rust is checked against call for call, and what runs when Rust is switched
+ * off (`REVIEWBOOST_RUST_CORE=off`) or cannot take an input.
  */
 
 // GSM 03.38 basic character set — each is one GSM-7 unit.
@@ -96,6 +104,11 @@ function packSegments(costs: number[], concatLimit: number): { segments: number;
 }
 
 export function computeSegments(text: string): SegmentInfo {
+  return rustComputeSegments(text) ?? computeSegmentsTs(text);
+}
+
+/** The TypeScript rule: the reference for the Rust port, and its fallback. */
+export function computeSegmentsTs(text: string): SegmentInfo {
   const encoding: SmsEncoding = isGsm7(text) ? "gsm7" : "ucs2";
   const costs = unitCosts(text, encoding);
   const unitCount = costs.reduce((sum, c) => sum + c, 0);

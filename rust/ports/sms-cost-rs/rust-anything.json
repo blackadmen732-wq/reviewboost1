@@ -1,0 +1,63 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "../../../frontend",
+  "unit": "lib/server/sms/cost.ts",
+  "language": "ts",
+  "kind": "wasm",
+  "crate_name": "sms-cost-rs",
+  "exports": [
+    {
+      "name": "estimateMessageCost",
+      "file": "lib/server/sms/cost.ts",
+      "line": 65,
+      "params": [
+        {
+          "name": "text",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "rate",
+          "ts_type": "ProviderRate",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "MessageCostEstimate",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "previewCost",
+      "file": "lib/server/sms/cost.ts",
+      "line": 91,
+      "params": [
+        {
+          "name": "bodies",
+          "ts_type": "string[]",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "rate",
+          "ts_type": "ProviderRate",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "CostPreview",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    }
+  ],
+  "classes": [],
+  "js_only": [],
+  "allocator": "rusty_alloc",
+  "messages": true,
+  "end_state": "bindings"
+}

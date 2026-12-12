@@ -1,0 +1,58 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "../../../frontend",
+  "unit": "lib/server/sms/phone.ts",
+  "language": "ts",
+  "kind": "wasm",
+  "crate_name": "phone-rs",
+  "exports": [
+    {
+      "name": "normalizePhone",
+      "file": "lib/server/sms/phone.ts",
+      "line": 41,
+      "params": [
+        {
+          "name": "input",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "options",
+          "ts_type": "{ defaultCountryCallingCode?: string }",
+          "optional": true,
+          "rest": false
+        }
+      ],
+      "returns": "NormalizedPhone",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    }
+  ],
+  "classes": [],
+  "js_only": [
+    {
+      "name": "PhoneNormalizationError",
+      "file": "lib/server/sms/phone.ts",
+      "line": 26,
+      "reason": "class: extends another class"
+    },
+    {
+      "name": "phoneHash",
+      "file": "lib/server/sms/phone.ts",
+      "line": 80,
+      "reason": "keyed digest uses Node crypto and a server secret"
+    },
+    {
+      "name": "toStoredPhone",
+      "file": "lib/server/sms/phone.ts",
+      "line": 92,
+      "reason": "encrypts with Node crypto"
+    }
+  ],
+  "allocator": "rusty_alloc",
+  "messages": true,
+  "end_state": "bindings"
+}

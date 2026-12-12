@@ -1,0 +1,1143 @@
+{"fn":"senderName","args":["emoji 👍🏽 mix"],"ok":"emoji 👍🏽 mix","post":true}
+{"fn":"senderName","args":["ns:key.path"],"ok":"ns:key.path","post":true}
+{"fn":"senderName","args":["﻿bom"],"ok":"bom","post":true}
+{"fn":"senderName","args":["key_name-1a..b"],"ok":"key_name-1a..b","post":true}
+{"fn":"senderName","args":["src/a/b.ts😀"],"ok":"src/a/b.ts😀","post":true}
+{"fn":"senderName","args":["é"],"ok":"é","post":true}
+{"fn":"senderName","args":["hello world"],"ok":"hello world","post":true}
+{"fn":"senderName","args":["src/a/b.tshello world"],"ok":"src/a/b.tshello world","post":true}
+{"fn":"senderName","args":[":"],"ok":":","post":true}
+{"fn":"senderName","args":["./x/**/*.json"],"ok":"./x/**/*.json","post":true}
+{"fn":"senderName","args":["abckey_name-1"],"ok":"abckey_name-1","post":true}
+{"fn":"senderName","args":["HELLO{name} has {count} items"],"ok":"HELLO{name} has {count} items","post":true}
+{"fn":"senderName","args":["straße"],"ok":"straße","post":true}
+{"fn":"senderName","args":["abc"],"ok":"abc","post":true}
+{"fn":"senderName","args":["a"],"ok":"a","post":true}
+{"fn":"senderName","args":["😀"],"ok":"😀","post":true}
+{"fn":"senderName","args":["éab"],"ok":"éab","post":true}
+{"fn":"senderName","args":["a:b:c"],"ok":"a:b:c","post":true}
+{"fn":"senderName","args":["key_name-1"],"ok":"key_name-1","post":true}
+{"fn":"senderName","args":["a..b"],"ok":"a..b","post":true}
+{"fn":"senderName","args":["abcemoji 👍🏽 mix"],"ok":"abcemoji 👍🏽 mix","post":true}
+{"fn":"senderName","args":["a😀b😀c:"],"ok":"a😀b😀c:","post":true}
+{"fn":"senderName","args":[""],"ok":"","post":true}
+{"fn":"senderName","args":["a😀b😀c"],"ok":"a😀b😀c","post":true}
+{"fn":"senderName","args":["ab"],"ok":"ab","post":true}
+{"fn":"senderName","args":["aa😀b😀c"],"ok":"aa😀b😀c","post":true}
+{"fn":"senderName","args":[".leadingab"],"ok":".leadingab","post":true}
+{"fn":"senderName","args":["HELLO"],"ok":"HELLO","post":true}
+{"fn":"senderName","args":["./x/**/*.jsonkey_name-1"],"ok":"./x/**/*.jsonkey_name-1","post":true}
+{"fn":"senderName","args":["tab\tseparated"],"ok":"tab separated","post":true}
+{"fn":"senderName","args":["hello"],"ok":"hello","post":true}
+{"fn":"senderName","args":["Hello World"],"ok":"Hello World","post":true}
+{"fn":"senderName","args":[".leading"],"ok":".leading","post":true}
+{"fn":"senderName","args":["src/a/b.ts"],"ok":"src/a/b.ts","post":true}
+{"fn":"senderName","args":["abns:key.path"],"ok":"abns:key.path","post":true}
+{"fn":"senderName","args":["trailing."],"ok":"trailing.","post":true}
+{"fn":"senderName","args":["a..btrailing."],"ok":"a..btrailing.","post":true}
+{"fn":"senderName","args":["ΣΊΣΥΦΟΣ"],"ok":"ΣΊΣΥΦΟΣ","post":true}
+{"fn":"senderName","args":["İstanbul"],"ok":"İstanbul","post":true}
+{"fn":"senderName","args":["日本語のテキスト"],"ok":"日本語のテキスト","post":true}
+{"fn":"senderName","args":["{name} has {count} items"],"ok":"{name} has {count} items","post":true}
+{"fn":"senderName","args":["hello日本語のテキスト"],"ok":"hello日本語のテキスト","post":true}
+{"fn":"senderName","args":["a:b:c  padded  "],"ok":"a:b:c padded","post":true}
+{"fn":"senderName","args":["./x/**/*.json.leading"],"ok":"./x/**/*.json.leading","post":true}
+{"fn":"senderName","args":["line1\nline2"],"ok":"line1 line2","post":true}
+{"fn":"senderName","args":["  padded  "],"ok":"padded","post":true}
+{"fn":"senderName","args":["a😀b😀ca.b.c"],"ok":"a😀b😀ca.b.c","post":true}
+{"fn":"senderName","args":["trailing.straße"],"ok":"trailing.straße","post":true}
+{"fn":"senderName","args":["a..b./x/**/*.json"],"ok":"a..b./x/**/*.json","post":true}
+{"fn":"senderName","args":["abcline1\nline2"],"ok":"abcline1 line2","post":true}
+{"fn":"senderName","args":["ünïcödé"],"ok":"ünïcödé","post":true}
+{"fn":"senderName","args":["hellostraße"],"ok":"hellostraße","post":true}
+{"fn":"senderName","args":["ΣΊΣΥΦΟΣΣΊΣΥΦΟΣ"],"ok":"ΣΊΣΥΦΟΣΣΊΣΥΦΟΣ","post":true}
+{"fn":"senderName","args":["a.b.cΣΊΣΥΦΟΣ"],"ok":"a.b.cΣΊΣΥΦΟΣ","post":true}
+{"fn":"senderName","args":["src/a/b.tsstraße"],"ok":"src/a/b.tsstraße","post":true}
+{"fn":"senderName","args":["ΣΊΣΥΦΟΣab"],"ok":"ΣΊΣΥΦΟΣab","post":true}
+{"fn":"senderName","args":["éstraße"],"ok":"éstraße","post":true}
+{"fn":"senderName","args":["hellons:key.path"],"ok":"hellons:key.path","post":true}
+{"fn":"senderName","args":["./x/**/*.jsona😀b😀c"],"ok":"./x/**/*.jsona😀b😀c","post":true}
+{"fn":"senderName","args":["﻿bomtab\tseparated"],"ok":"bomtab separated","post":true}
+{"fn":"senderName","args":["./x/**/*.json😀"],"ok":"./x/**/*.json😀","post":true}
+{"fn":"senderName","args":["hello worldΣΊΣΥΦΟΣ"],"ok":"hello worldΣΊΣΥΦΟΣ","post":true}
+{"fn":"senderName","args":["a.b.c"],"ok":"a.b.c","post":true}
+{"fn":"senderName","args":["{name} has {count} itemsa😀b😀c"],"ok":"{name} has {count} itemsa😀b😀c","post":true}
+{"fn":"senderName","args":["abcHELLO"],"ok":"abcHELLO","post":true}
+{"fn":"senderName","args":["aline1\nline2"],"ok":"aline1 line2","post":true}
+{"fn":"senderName","args":["ünïcödéstraße"],"ok":"ünïcödéstraße","post":true}
+{"fn":"senderName","args":["éa..b"],"ok":"éa..b","post":true}
+{"fn":"senderName","args":[".leadingline1\nline2"],"ok":".leadingline1 line2","post":true}
+{"fn":"senderName","args":["./x/**/*.jsonhello"],"ok":"./x/**/*.jsonhello","post":true}
+{"fn":"senderName","args":["日本語のテキストΣΊΣΥΦΟΣ"],"ok":"日本語のテキストΣΊΣΥΦΟΣ","post":true}
+{"fn":"senderName","args":[".leadinga😀b😀c"],"ok":".leadinga😀b😀c","post":true}
+{"fn":"senderName","args":["aba..b"],"ok":"aba..b","post":true}
+{"fn":"senderName","args":["a:b:cHELLO"],"ok":"a:b:cHELLO","post":true}
+{"fn":"senderName","args":["helloline1\nline2"],"ok":"helloline1 line2","post":true}
+{"fn":"senderName","args":["tab\tseparated.leading"],"ok":"tab separated.leading","post":true}
+{"fn":"senderName","args":["ns:key.pathİstanbul"],"ok":"ns:key.pathİstanbul","post":true}
+{"fn":"senderName","args":["src/a/b.tsabc"],"ok":"src/a/b.tsabc","post":true}
+{"fn":"senderName","args":[".leadingemoji 👍🏽 mix"],"ok":".leadingemoji 👍🏽 mix","post":true}
+{"fn":"senderName","args":[":a😀b😀c"],"ok":":a😀b😀c","post":true}
+{"fn":"senderName","args":["straße./x/**/*.json"],"ok":"straße./x/**/*.json","post":true}
+{"fn":"senderName","args":["ünïcödéa😀b😀c"],"ok":"ünïcödéa😀b😀c","post":true}
+{"fn":"senderName","args":["éhello world"],"ok":"éhello world","post":true}
+{"fn":"senderName","args":["HELLOHello World"],"ok":"HELLOHello World","post":true}
+{"fn":"senderName","args":["éİstanbul"],"ok":"éİstanbul","post":true}
+{"fn":"senderName","args":["hello world{name} has {count} items"],"ok":"hello world{name} has {count}","post":true}
+{"fn":"senderName","args":["ünïcödéa"],"ok":"ünïcödéa","post":true}
+{"fn":"senderName","args":["trailing.İstanbul"],"ok":"trailing.İstanbul","post":true}
+{"fn":"senderName","args":["key_name-1ns:key.path"],"ok":"key_name-1ns:key.path","post":true}
+{"fn":"senderName","args":["İstanbulünïcödé"],"ok":"İstanbulünïcödé","post":true}
+{"fn":"senderName","args":["a..bemoji 👍🏽 mix"],"ok":"a..bemoji 👍🏽 mix","post":true}
+{"fn":"senderName","args":["abcab"],"ok":"abcab","post":true}
+{"fn":"senderName","args":["a:b:ca"],"ok":"a:b:ca","post":true}
+{"fn":"senderName","args":["İstanbula..b"],"ok":"İstanbula..b","post":true}
+{"fn":"senderName","args":["Hello World{name} has {count} items"],"ok":"Hello World{name} has {count}","post":true}
+{"fn":"senderName","args":["{name} has {count} itemstab\tseparated"],"ok":"{name} has {count} itemstab se","post":true}
+{"fn":"senderName","args":["HELLO:"],"ok":"HELLO:","post":true}
+{"fn":"senderName","args":["😀src/a/b.ts"],"ok":"😀src/a/b.ts","post":true}
+{"fn":"senderName","args":["a.b.chello"],"ok":"a.b.chello","post":true}
+{"fn":"senderName","args":["é  padded  "],"ok":"é padded","post":true}
+{"fn":"senderName","args":["ünïcödéHello World"],"ok":"ünïcödéHello World","post":true}
+{"fn":"senderName","args":["ns:key.pathtab\tseparated"],"ok":"ns:key.pathtab separated","post":true}
+{"fn":"senderName","args":["emoji 👍🏽 mixstraße"],"ok":"emoji 👍🏽 mixstraße","post":true}
+{"fn":"senderName","args":["helloünïcödé"],"ok":"helloünïcödé","post":true}
+{"fn":"senderName","args":["key_name-1ΣΊΣΥΦΟΣ"],"ok":"key_name-1ΣΊΣΥΦΟΣ","post":true}
+{"fn":"senderName","args":["a..b日本語のテキスト"],"ok":"a..b日本語のテキスト","post":true}
+{"fn":"senderName","args":["./x/**/*.jsonünïcödé"],"ok":"./x/**/*.jsonünïcödé","post":true}
+{"fn":"senderName","args":["ünïcödéa..b"],"ok":"ünïcödéa..b","post":true}
+{"fn":"senderName","args":["HELLOa"],"ok":"HELLOa","post":true}
+{"fn":"senderName","args":["😀{name} has {count} items"],"ok":"😀{name} has {count} items","post":true}
+{"fn":"senderName","args":["ab:"],"ok":"ab:","post":true}
+{"fn":"senderName","args":["{name} has {count} itemsab"],"ok":"{name} has {count} itemsab","post":true}
+{"fn":"senderName","args":["日本語のテキスト./x/**/*.json"],"ok":"日本語のテキスト./x/**/*.json","post":true}
+{"fn":"senderName","args":["straße{name} has {count} items"],"ok":"straße{name} has {count} items","post":true}
+{"fn":"senderName","args":["./x/**/*.jsonab"],"ok":"./x/**/*.jsonab","post":true}
+{"fn":"senderName","args":["trailing.trailing."],"ok":"trailing.trailing.","post":true}
+{"fn":"senderName","args":["./x/**/*.jsona.b.c"],"ok":"./x/**/*.jsona.b.c","post":true}
+{"fn":"senderName","args":["key_name-1straße"],"ok":"key_name-1straße","post":true}
+{"fn":"senderName","args":["a😀b😀ctrailing."],"ok":"a😀b😀ctrailing.","post":true}
+{"fn":"senderName","args":["aba.b.c"],"ok":"aba.b.c","post":true}
+{"fn":"senderName","args":[":trailing."],"ok":":trailing.","post":true}
+{"fn":"senderName","args":["a😀b😀csrc/a/b.ts"],"ok":"a😀b😀csrc/a/b.ts","post":true}
+{"fn":"senderName","args":["ΣΊΣΥΦΟΣsrc/a/b.ts"],"ok":"ΣΊΣΥΦΟΣsrc/a/b.ts","post":true}
+{"fn":"senderName","args":["line1\nline2ünïcödé"],"ok":"line1 line2ünïcödé","post":true}
+{"fn":"senderName","args":["helloa😀b😀c"],"ok":"helloa😀b😀c","post":true}
+{"fn":"senderName","args":["a:b:c:"],"ok":"a:b:c:","post":true}
+{"fn":"senderName","args":[".leadingHello World"],"ok":".leadingHello World","post":true}
+{"fn":"senderName","args":["hello worldé"],"ok":"hello worldé","post":true}
+{"fn":"senderName","args":["trailing.hello world"],"ok":"trailing.hello world","post":true}
+{"fn":"senderName","args":["日本語のテキストsrc/a/b.ts"],"ok":"日本語のテキストsrc/a/b.ts","post":true}
+{"fn":"senderName","args":["ΣΊΣΥΦΟΣ😀"],"ok":"ΣΊΣΥΦΟΣ😀","post":true}
+{"fn":"senderName","args":["😀Hello World"],"ok":"😀Hello World","post":true}
+{"fn":"senderName","args":["line1\nline2trailing."],"ok":"line1 line2trailing.","post":true}
+{"fn":"senderName","args":["a..bhello world"],"ok":"a..bhello world","post":true}
+{"fn":"senderName","args":["Hello Worldtrailing."],"ok":"Hello Worldtrailing.","post":true}
+{"fn":"senderName","args":["Hello World﻿bom"],"ok":"Hello World bom","post":true}
+{"fn":"senderName","args":["atab\tseparated"],"ok":"atab separated","post":true}
+{"fn":"senderName","args":["ΣΊΣΥΦΟΣHello World"],"ok":"ΣΊΣΥΦΟΣHello World","post":true}
+{"fn":"senderName","args":["a😀b😀ca..b"],"ok":"a😀b😀ca..b","post":true}
+{"fn":"senderName","args":["  padded  ünïcödé"],"ok":"padded ünïcödé","post":true}
+{"fn":"senderName","args":["HELLO.leading"],"ok":"HELLO.leading","post":true}
+{"fn":"senderName","args":["HELLOünïcödé"],"ok":"HELLOünïcödé","post":true}
+{"fn":"senderName","args":["Hello Worldhello"],"ok":"Hello Worldhello","post":true}
+{"fn":"senderName","args":["aa..b"],"ok":"aa..b","post":true}
+{"fn":"senderName","args":["ékey_name-1"],"ok":"ékey_name-1","post":true}
+{"fn":"senderName","args":["{name} has {count} items  padded  "],"ok":"{name} has {count} items padde","post":true}
+{"fn":"senderName","args":["key_name-1tab\tseparated"],"ok":"key_name-1tab separated","post":true}
+{"fn":"senderName","args":["HELLOline1\nline2"],"ok":"HELLOline1 line2","post":true}
+{"fn":"senderName","args":["éa:b:c"],"ok":"éa:b:c","post":true}
+{"fn":"senderName","args":["  padded  a:b:c"],"ok":"padded a:b:c","post":true}
+{"fn":"senderName","args":["ns:key.pathhello"],"ok":"ns:key.pathhello","post":true}
+{"fn":"senderName","args":["key_name-1abc"],"ok":"key_name-1abc","post":true}
+{"fn":"senderName","args":["{name} has {count} itemsΣΊΣΥΦΟΣ"],"ok":"{name} has {count} itemsΣΊΣΥΦΟ","post":true}
+{"fn":"senderName","args":["Hello Worlda:b:c"],"ok":"Hello Worlda:b:c","post":true}
+{"fn":"senderName","args":["straßea.b.c"],"ok":"straßea.b.c","post":true}
+{"fn":"senderName","args":["ΣΊΣΥΦΟΣline1\nline2"],"ok":"ΣΊΣΥΦΟΣline1 line2","post":true}
+{"fn":"senderName","args":["./x/**/*.json./x/**/*.json"],"ok":"./x/**/*.json./x/**/*.json","post":true}
+{"fn":"senderName","args":["tab\tseparatedab"],"ok":"tab separatedab","post":true}
+{"fn":"senderName","args":["tab\tseparatedHELLO"],"ok":"tab separatedHELLO","post":true}
+{"fn":"senderName","args":["Hello Worldemoji 👍🏽 mix"],"ok":"Hello Worldemoji 👍🏽 mix","post":true}
+{"fn":"senderName","args":["straßetrailing."],"ok":"straßetrailing.","post":true}
+{"fn":"senderName","args":["helloa.b.c"],"ok":"helloa.b.c","post":true}
+{"fn":"senderName","args":["日本語のテキスト  padded  "],"ok":"日本語のテキスト padded","post":true}
+{"fn":"senderName","args":["hello worldtab\tseparated"],"ok":"hello worldtab separated","post":true}
+{"fn":"senderName","args":["a😀b😀cstraße"],"ok":"a😀b😀cstraße","post":true}
+{"fn":"senderName","args":["ab😀"],"ok":"ab😀","post":true}
+{"fn":"senderName","args":[":src/a/b.ts"],"ok":":src/a/b.ts","post":true}
+{"fn":"senderName","args":["﻿bomns:key.path"],"ok":"bomns:key.path","post":true}
+{"fn":"senderName","args":["a:b:c.leading"],"ok":"a:b:c.leading","post":true}
+{"fn":"senderName","args":["abünïcödé"],"ok":"abünïcödé","post":true}
+{"fn":"senderName","args":["key_name-1日本語のテキスト"],"ok":"key_name-1日本語のテキスト","post":true}
+{"fn":"senderName","args":["İstanbula😀b😀c"],"ok":"İstanbula😀b😀c","post":true}
+{"fn":"senderName","args":["hello world:"],"ok":"hello world:","post":true}
+{"fn":"senderName","args":[".leadingünïcödé"],"ok":".leadingünïcödé","post":true}
+{"fn":"senderName","args":["a😀b😀c./x/**/*.json"],"ok":"a😀b😀c./x/**/*.json","post":true}
+{"fn":"senderName","args":["hello.leading"],"ok":"hello.leading","post":true}
+{"fn":"senderName","args":["a😀b😀cline1\nline2"],"ok":"a😀b😀cline1 line2","post":true}
+{"fn":"senderName","args":["éHELLO"],"ok":"éHELLO","post":true}
+{"fn":"senderName","args":["Hello WorldΣΊΣΥΦΟΣ"],"ok":"Hello WorldΣΊΣΥΦΟΣ","post":true}
+{"fn":"senderName","args":["straßeemoji 👍🏽 mix"],"ok":"straßeemoji 👍🏽 mix","post":true}
+{"fn":"senderName","args":["straßehello world"],"ok":"straßehello world","post":true}
+{"fn":"senderName","args":["﻿bom😀"],"ok":"bom😀","post":true}
+{"fn":"senderName","args":["key_name-1Hello World"],"ok":"key_name-1Hello World","post":true}
+{"fn":"senderName","args":["ünïcödéΣΊΣΥΦΟΣ"],"ok":"ünïcödéΣΊΣΥΦΟΣ","post":true}
+{"fn":"senderName","args":["key_name-1ab"],"ok":"key_name-1ab","post":true}
+{"fn":"senderName","args":["helloİstanbul"],"ok":"helloİstanbul","post":true}
+{"fn":"senderName","args":["a..b{name} has {count} items"],"ok":"a..b{name} has {count} items","post":true}
+{"fn":"senderName","args":["trailing.😀"],"ok":"trailing.😀","post":true}
+{"fn":"senderName","args":["HELLOtab\tseparated"],"ok":"HELLOtab separated","post":true}
+{"fn":"senderName","args":["a:b:cabc"],"ok":"a:b:cabc","post":true}
+{"fn":"senderName","args":["a..bab"],"ok":"a..bab","post":true}
+{"fn":"senderName","args":["emoji 👍🏽 mixkey_name-1"],"ok":"emoji 👍🏽 mixkey_name-1","post":true}
+{"fn":"senderName","args":["tab\tseparatedhello world"],"ok":"tab separatedhello world","post":true}
+{"fn":"senderName","args":["tab\tseparateda"],"ok":"tab separateda","post":true}
+{"fn":"senderName","args":["日本語のテキスト.leading"],"ok":"日本語のテキスト.leading","post":true}
+{"fn":"senderName","args":["tab\tseparated😀"],"ok":"tab separated😀","post":true}
+{"fn":"senderName","args":["hello worldkey_name-1"],"ok":"hello worldkey_name-1","post":true}
+{"fn":"senderName","args":["hello worldİstanbul"],"ok":"hello worldİstanbul","post":true}
+{"fn":"senderName","args":["  padded  emoji 👍🏽 mix"],"ok":"padded emoji 👍🏽 mix","post":true}
+{"fn":"senderName","args":["abcHello World"],"ok":"abcHello World","post":true}
+{"fn":"senderName","args":["abca..b"],"ok":"abca..b","post":true}
+{"fn":"senderName","args":[".leadingtab\tseparated"],"ok":".leadingtab separated","post":true}
+{"fn":"senderName","args":["./x/**/*.json﻿bom"],"ok":"./x/**/*.json bom","post":true}
+{"fn":"senderName","args":["line1\nline2{name} has {count} items"],"ok":"line1 line2{name} has {count}","post":true}
+{"fn":"senderName","args":["Hello Worlda.b.c"],"ok":"Hello Worlda.b.c","post":true}
+{"fn":"senderName","args":["emoji 👍🏽 mix😀"],"ok":"emoji 👍🏽 mix😀","post":true}
+{"fn":"senderName","args":["İstanbula.b.c"],"ok":"İstanbula.b.c","post":true}
+{"fn":"senderName","args":["./x/**/*.jsona..b"],"ok":"./x/**/*.jsona..b","post":true}
+{"fn":"senderName","args":["ns:key.patha:b:c"],"ok":"ns:key.patha:b:c","post":true}
+{"fn":"senderName","args":[":key_name-1"],"ok":":key_name-1","post":true}
+{"fn":"senderName","args":["abİstanbul"],"ok":"abİstanbul","post":true}
+{"fn":"senderName","args":["ΣΊΣΥΦΟΣa"],"ok":"ΣΊΣΥΦΟΣa","post":true}
+{"fn":"senderName","args":["HELLOa:b:c"],"ok":"HELLOa:b:c","post":true}
+{"fn":"senderName","args":["a..bHello World"],"ok":"a..bHello World","post":true}
+{"fn":"senderName","args":["line1\nline2.leading"],"ok":"line1 line2.leading","post":true}
+{"fn":"senderName","args":["abca:b:c"],"ok":"abca:b:c","post":true}
+{"fn":"senderName","args":["straßeline1\nline2"],"ok":"straßeline1 line2","post":true}
+{"fn":"senderName","args":[".leadingabc"],"ok":".leadingabc","post":true}
+{"fn":"senderName","args":["﻿boma.b.c"],"ok":"boma.b.c","post":true}
+{"fn":"senderName","args":["ünïcödé日本語のテキスト"],"ok":"ünïcödé日本語のテキスト","post":true}
+{"fn":"senderName","args":["src/a/b.ts./x/**/*.json"],"ok":"src/a/b.ts./x/**/*.json","post":true}
+{"fn":"senderName","args":["ns:key.patha"],"ok":"ns:key.patha","post":true}
+{"fn":"senderName","args":["a:b:cünïcödé"],"ok":"a:b:cünïcödé","post":true}
+{"fn":"senderName","args":["line1\nline2ΣΊΣΥΦΟΣ"],"ok":"line1 line2ΣΊΣΥΦΟΣ","post":true}
+{"fn":"senderName","args":["emoji 👍🏽 mixa:b:c"],"ok":"emoji 👍🏽 mixa:b:c","post":true}
+{"fn":"senderName","args":["trailing.ünïcödé"],"ok":"trailing.ünïcödé","post":true}
+{"fn":"senderName","args":["aa"],"ok":"aa","post":true}
+{"fn":"senderName","args":["ünïcödéemoji 👍🏽 mix"],"ok":"ünïcödéemoji 👍🏽 mix","post":true}
+{"fn":"senderName","args":["ns:key.patha😀b😀c"],"ok":"ns:key.patha😀b😀c","post":true}
+{"fn":"senderName","args":[":﻿bom"],"ok":": bom","post":true}
+{"fn":"senderName","args":["src/a/b.tsİstanbul"],"ok":"src/a/b.tsİstanbul","post":true}
+{"fn":"senderName","args":[".leadingHELLO"],"ok":".leadingHELLO","post":true}
+{"fn":"senderName","args":["ünïcödétab\tseparated"],"ok":"ünïcödétab separated","post":true}
+{"fn":"senderName","args":["😀trailing."],"ok":"😀trailing.","post":true}
+{"fn":"senderName","args":["a:b:c😀"],"ok":"a:b:c😀","post":true}
+{"fn":"senderName","args":["line1\nline2tab\tseparated"],"ok":"line1 line2tab separated","post":true}
+{"fn":"senderName","args":["tab\tseparatedΣΊΣΥΦΟΣ"],"ok":"tab separatedΣΊΣΥΦΟΣ","post":true}
+{"fn":"senderName","args":["İstanbul  padded  "],"ok":"İstanbul padded","post":true}
+{"fn":"senderName","args":[":{name} has {count} items"],"ok":":{name} has {count} items","post":true}
+{"fn":"senderName","args":["﻿bom.leading"],"ok":"bom.leading","post":true}
+{"fn":"senderName","args":[":日本語のテキスト"],"ok":":日本語のテキスト","post":true}
+{"fn":"senderName","args":["Hello World./x/**/*.json"],"ok":"Hello World./x/**/*.json","post":true}
+{"fn":"senderName","args":["trailing.ab"],"ok":"trailing.ab","post":true}
+{"fn":"senderName","args":["😀a😀b😀c"],"ok":"😀a😀b😀c","post":true}
+{"fn":"senderName","args":["😀line1\nline2"],"ok":"😀line1 line2","post":true}
+{"fn":"senderName","args":["a.b.ca:b:c"],"ok":"a.b.ca:b:c","post":true}
+{"fn":"senderName","args":["ns:key.patha.b.c"],"ok":"ns:key.patha.b.c","post":true}
+{"fn":"senderName","args":["helloé"],"ok":"helloé","post":true}
+{"fn":"senderName","args":["key_name-1İstanbul"],"ok":"key_name-1İstanbul","post":true}
+{"fn":"senderName","args":["emoji 👍🏽 mixhello"],"ok":"emoji 👍🏽 mixhello","post":true}
+{"fn":"senderName","args":["src/a/b.tsa:b:c"],"ok":"src/a/b.tsa:b:c","post":true}
+{"fn":"senderName","args":["emoji 👍🏽 mixtrailing."],"ok":"emoji 👍🏽 mixtrailing.","post":true}
+{"fn":"senderName","args":["emoji 👍🏽 mixé"],"ok":"emoji 👍🏽 mixé","post":true}
+{"fn":"senderName","args":["a😀b😀c😀"],"ok":"a😀b😀c😀","post":true}
+{"fn":"senderName","args":["a.b.cHello World"],"ok":"a.b.cHello World","post":true}
+{"fn":"senderName","args":[":ΣΊΣΥΦΟΣ"],"ok":":ΣΊΣΥΦΟΣ","post":true}
+{"fn":"senderName","args":["İstanbulé"],"ok":"İstanbulé","post":true}
+{"fn":"senderName","args":["tab\tseparatedİstanbul"],"ok":"tab separatedİstanbul","post":true}
+{"fn":"senderName","args":["aabc"],"ok":"aabc","post":true}
+{"fn":"senderName","args":["abca"],"ok":"abca","post":true}
+{"fn":"senderName","args":["  padded  src/a/b.ts"],"ok":"padded src/a/b.ts","post":true}
+{"fn":"senderName","args":["ünïcödé  padded  "],"ok":"ünïcödé padded","post":true}
+{"fn":"senderName","args":["é./x/**/*.json"],"ok":"é./x/**/*.json","post":true}
+{"fn":"senderName","args":["Hello Worldabc"],"ok":"Hello Worldabc","post":true}
+{"fn":"senderName","args":["a.b.c😀"],"ok":"a.b.c😀","post":true}
+{"fn":"senderName","args":["a😀b😀ca😀b😀c"],"ok":"a😀b😀ca😀b😀c","post":true}
+{"fn":"senderName","args":[":emoji 👍🏽 mix"],"ok":":emoji 👍🏽 mix","post":true}
+{"fn":"senderName","args":["😀a..b"],"ok":"😀a..b","post":true}
+{"fn":"senderName","args":["  padded  İstanbul"],"ok":"padded İstanbul","post":true}
+{"fn":"senderName","args":["emoji 👍🏽 mix./x/**/*.json"],"ok":"emoji 👍🏽 mix./x/**/*.json","post":true}
+{"fn":"senderName","args":["﻿bomline1\nline2"],"ok":"bomline1 line2","post":true}
+{"fn":"senderName","args":["ns:key.path:"],"ok":"ns:key.path:","post":true}
+{"fn":"senderName","args":["﻿boma😀b😀c"],"ok":"boma😀b😀c","post":true}
+{"fn":"senderName","args":["ns:key.pathabc"],"ok":"ns:key.pathabc","post":true}
+{"fn":"senderName","args":["line1\nline2abc"],"ok":"line1 line2abc","post":true}
+{"fn":"senderName","args":["line1\nline2hello"],"ok":"line1 line2hello","post":true}
+{"fn":"senderName","args":["a😀b😀cemoji 👍🏽 mix"],"ok":"a😀b😀cemoji 👍🏽 mix","post":true}
+{"fn":"senderName","args":["Hello Worldsrc/a/b.ts"],"ok":"Hello Worldsrc/a/b.ts","post":true}
+{"fn":"senderName","args":["a.b.cstraße"],"ok":"a.b.cstraße","post":true}
+{"fn":"senderName","args":["tab\tseparated﻿bom"],"ok":"tab separated bom","post":true}
+{"fn":"senderName","args":["a..bns:key.path"],"ok":"a..bns:key.path","post":true}
+{"fn":"senderName","args":["ΣΊΣΥΦΟΣünïcödé"],"ok":"ΣΊΣΥΦΟΣünïcödé","post":true}
+{"fn":"senderName","args":["ababc"],"ok":"ababc","post":true}
+{"fn":"senderName","args":[":Hello World"],"ok":":Hello World","post":true}
+{"fn":"senderName","args":["😀emoji 👍🏽 mix"],"ok":"😀emoji 👍🏽 mix","post":true}
+{"fn":"senderName","args":["a..b.leading"],"ok":"a..b.leading","post":true}
+{"fn":"senderName","args":["ΣΊΣΥΦΟΣtrailing."],"ok":"ΣΊΣΥΦΟΣtrailing.","post":true}
+{"fn":"senderName","args":["ΣΊΣΥΦΟΣ:"],"ok":"ΣΊΣΥΦΟΣ:","post":true}
+{"fn":"senderName","args":["hello worlda😀b😀c"],"ok":"hello worlda😀b😀c","post":true}
+{"fn":"senderName","args":["emoji 👍🏽 mix.leading"],"ok":"emoji 👍🏽 mix.leading","post":true}
+{"fn":"senderName","args":["a..bé"],"ok":"a..bé","post":true}
+{"fn":"senderName","args":["😀İstanbul"],"ok":"😀İstanbul","post":true}
+{"fn":"senderName","args":["ns:key.path{name} has {count} items"],"ok":"ns:key.path{name} has {count}","post":true}
+{"fn":"senderName","args":["./x/**/*.jsonhello world"],"ok":"./x/**/*.jsonhello world","post":true}
+{"fn":"senderName","args":["a:b:ctrailing."],"ok":"a:b:ctrailing.","post":true}
+{"fn":"senderName","args":["straßeünïcödé"],"ok":"straßeünïcödé","post":true}
+{"fn":"senderName","args":["a:b:ca😀b😀c"],"ok":"a:b:ca😀b😀c","post":true}
+{"fn":"senderName","args":["é.leading"],"ok":"é.leading","post":true}
+{"fn":"senderName","args":["key_name-1.leading"],"ok":"key_name-1.leading","post":true}
+{"fn":"senderName","args":["a.b.cemoji 👍🏽 mix"],"ok":"a.b.cemoji 👍🏽 mix","post":true}
+{"fn":"senderName","args":["hello worldemoji 👍🏽 mix"],"ok":"hello worldemoji 👍🏽 mix","post":true}
+{"fn":"senderName","args":["key_name-1a😀b😀c"],"ok":"key_name-1a😀b😀c","post":true}
+{"fn":"senderName","args":["a😀b😀ca:b:c"],"ok":"a😀b😀ca:b:c","post":true}
+{"fn":"senderName","args":["İstanbulHELLO"],"ok":"İstanbulHELLO","post":true}
+{"fn":"senderName","args":["hello worldline1\nline2"],"ok":"hello worldline1 line2","post":true}
+{"fn":"senderName","args":["a..bHELLO"],"ok":"a..bHELLO","post":true}
+{"fn":"senderName","args":["HELLO😀"],"ok":"HELLO😀","post":true}
+{"fn":"senderName","args":["./x/**/*.json:"],"ok":"./x/**/*.json:","post":true}
+{"fn":"senderName","args":["straßeΣΊΣΥΦΟΣ"],"ok":"straßeΣΊΣΥΦΟΣ","post":true}
+{"fn":"senderName","args":["ünïcödéé"],"ok":"ünïcödéé","post":true}
+{"fn":"senderName","args":["😀abc"],"ok":"😀abc","post":true}
+{"fn":"senderName","args":["😀日本語のテキスト"],"ok":"😀日本語のテキスト","post":true}
+{"fn":"senderName","args":["日本語のテキストab"],"ok":"日本語のテキストab","post":true}
+{"fn":"senderName","args":["HELLOns:key.path"],"ok":"HELLOns:key.path","post":true}
+{"fn":"senderName","args":["tab\tseparateda:b:c"],"ok":"tab separateda:b:c","post":true}
+{"fn":"senderName","args":["ünïcödé{name} has {count} items"],"ok":"ünïcödé{name} has {count} item","post":true}
+{"fn":"senderName","args":["HELLOİstanbul"],"ok":"HELLOİstanbul","post":true}
+{"fn":"senderName","args":["tab\tseparatedline1\nline2"],"ok":"tab separatedline1 line2","post":true}
+{"fn":"senderName","args":["tab\tseparated./x/**/*.json"],"ok":"tab separated./x/**/*.json","post":true}
+{"fn":"senderName","args":["ns:key.pathkey_name-1"],"ok":"ns:key.pathkey_name-1","post":true}
+{"fn":"senderName","args":["src/a/b.tsa.b.c"],"ok":"src/a/b.tsa.b.c","post":true}
+{"fn":"senderName","args":["a..ba"],"ok":"a..ba","post":true}
+{"fn":"senderName","args":["a😀b😀cns:key.path"],"ok":"a😀b😀cns:key.path","post":true}
+{"fn":"senderName","args":["straße  padded  "],"ok":"straße padded","post":true}
+{"fn":"senderName","args":["日本語のテキストİstanbul"],"ok":"日本語のテキストİstanbul","post":true}
+{"fn":"senderName","args":["a..b:"],"ok":"a..b:","post":true}
+{"fn":"senderName","args":["日本語のテキストHello World"],"ok":"日本語のテキストHello World","post":true}
+{"fn":"senderName","args":["﻿bom日本語のテキスト"],"ok":"bom日本語のテキスト","post":true}
+{"fn":"senderName","args":["emoji 👍🏽 mixns:key.path"],"ok":"emoji 👍🏽 mixns:key.path","post":true}
+{"fn":"senderName","args":[":ns:key.path"],"ok":":ns:key.path","post":true}
+{"fn":"senderName","args":["trailing.src/a/b.ts"],"ok":"trailing.src/a/b.ts","post":true}
+{"fn":"senderName","args":["ünïcödé./x/**/*.json"],"ok":"ünïcödé./x/**/*.json","post":true}
+{"fn":"senderName","args":["abline1\nline2"],"ok":"abline1 line2","post":true}
+{"fn":"senderName","args":["﻿bom﻿bom"],"ok":"bom bom","post":true}
+{"fn":"senderName","args":["tab\tseparateda😀b😀c"],"ok":"tab separateda😀b😀c","post":true}
+{"fn":"senderName","args":["ab{name} has {count} items"],"ok":"ab{name} has {count} items","post":true}
+{"fn":"senderName","args":["hellosrc/a/b.ts"],"ok":"hellosrc/a/b.ts","post":true}
+{"fn":"senderName","args":["hello{name} has {count} items"],"ok":"hello{name} has {count} items","post":true}
+{"fn":"senderName","args":["tab\tseparated:"],"ok":"tab separated:","post":true}
+{"fn":"senderName","args":["straße.leading"],"ok":"straße.leading","post":true}
+{"fn":"senderName","args":["İstanbulline1\nline2"],"ok":"İstanbulline1 line2","post":true}
+{"fn":"senderName","args":["straßeé"],"ok":"straßeé","post":true}
+{"fn":"senderName","args":["HELLOΣΊΣΥΦΟΣ"],"ok":"HELLOΣΊΣΥΦΟΣ","post":true}
+{"fn":"senderName","args":["line1\nline2a😀b😀c"],"ok":"line1 line2a😀b😀c","post":true}
+{"fn":"senderName","args":["a😀b😀ctab\tseparated"],"ok":"a😀b😀ctab separated","post":true}
+{"fn":"senderName","args":["straßea..b"],"ok":"straßea..b","post":true}
+{"fn":"senderName","args":["hello worldtrailing."],"ok":"hello worldtrailing.","post":true}
+{"fn":"senderName","args":["emoji 👍🏽 mixsrc/a/b.ts"],"ok":"emoji 👍🏽 mixsrc/a/b.ts","post":true}
+{"fn":"senderName","args":["a..babc"],"ok":"a..babc","post":true}
+{"fn":"senderName","args":["  padded  é"],"ok":"padded é","post":true}
+{"fn":"senderName","args":["ünïcödéabc"],"ok":"ünïcödéabc","post":true}
+{"fn":"senderName","args":["key_name-1emoji 👍🏽 mix"],"ok":"key_name-1emoji 👍🏽 mix","post":true}
+{"fn":"senderName","args":["İstanbul﻿bom"],"ok":"İstanbul bom","post":true}
+{"fn":"senderName","args":["ünïcödé😀"],"ok":"ünïcödé😀","post":true}
+{"fn":"senderName","args":["éhello"],"ok":"éhello","post":true}
+{"fn":"senderName","args":["﻿bomΣΊΣΥΦΟΣ"],"ok":"bomΣΊΣΥΦΟΣ","post":true}
+{"fn":"senderName","args":["trailing.ns:key.path"],"ok":"trailing.ns:key.path","post":true}
+{"fn":"senderName","args":["a.b.cHELLO"],"ok":"a.b.cHELLO","post":true}
+{"fn":"senderName","args":["abcé"],"ok":"abcé","post":true}
+{"fn":"senderName","args":["a..ba😀b😀c"],"ok":"a..ba😀b😀c","post":true}
+{"fn":"senderName","args":["key_name-1{name} has {count} items"],"ok":"key_name-1{name} has {count} i","post":true}
+{"fn":"senderName","args":["{name} has {count} itemsa:b:c"],"ok":"{name} has {count} itemsa:b:c","post":true}
+{"fn":"senderName","args":["﻿bomHELLO"],"ok":"bomHELLO","post":true}
+{"fn":"senderName","args":["a:b:ca..b"],"ok":"a:b:ca..b","post":true}
+{"fn":"senderName","args":[".leadingstraße"],"ok":".leadingstraße","post":true}
+{"fn":"senderName","args":["a:b:cemoji 👍🏽 mix"],"ok":"a:b:cemoji 👍🏽 mix","post":true}
+{"fn":"senderName","args":["trailing.:"],"ok":"trailing.:","post":true}
+{"fn":"senderName","args":["ns:key.pathtrailing."],"ok":"ns:key.pathtrailing.","post":true}
+{"fn":"senderName","args":["a:b:cns:key.path"],"ok":"a:b:cns:key.path","post":true}
+{"fn":"senderName","args":["Hello Worlda😀b😀c"],"ok":"Hello Worlda😀b😀c","post":true}
+{"fn":"senderName","args":[":.leading"],"ok":":.leading","post":true}
+{"fn":"senderName","args":["ns:key.pathline1\nline2"],"ok":"ns:key.pathline1 line2","post":true}
+{"fn":"senderName","args":["tab\tseparatedé"],"ok":"tab separatedé","post":true}
+{"fn":"senderName","args":["{name} has {count} itemsabc"],"ok":"{name} has {count} itemsabc","post":true}
+{"fn":"senderName","args":["a.b.ca"],"ok":"a.b.ca","post":true}
+{"fn":"senderName","args":["ns:key.pathünïcödé"],"ok":"ns:key.pathünïcödé","post":true}
+{"fn":"senderName","args":["line1\nline2ns:key.path"],"ok":"line1 line2ns:key.path","post":true}
+{"fn":"senderName","args":[".leadinga..b"],"ok":".leadinga..b","post":true}
+{"fn":"senderName","args":["a:b:c./x/**/*.json"],"ok":"a:b:c./x/**/*.json","post":true}
+{"fn":"senderName","args":["HELLOa..b"],"ok":"HELLOa..b","post":true}
+{"fn":"senderName","args":["emoji 👍🏽 mixa..b"],"ok":"emoji 👍🏽 mixa..b","post":true}
+{"fn":"senderName","args":[".leading{name} has {count} items"],"ok":".leading{name} has {count} ite","post":true}
+{"fn":"senderName","args":["ns:key.pathΣΊΣΥΦΟΣ"],"ok":"ns:key.pathΣΊΣΥΦΟΣ","post":true}
+{"fn":"senderName","args":["abc{name} has {count} items"],"ok":"abc{name} has {count} items","post":true}
+{"fn":"senderName","args":[":a..b"],"ok":":a..b","post":true}
+{"fn":"senderName","args":["ünïcödéa.b.c"],"ok":"ünïcödéa.b.c","post":true}
+{"fn":"senderName","args":["line1\nline2ab"],"ok":"line1 line2ab","post":true}
+{"fn":"senderName","args":["helloa"],"ok":"helloa","post":true}
+{"fn":"senderName","args":[".leadinghello"],"ok":".leadinghello","post":true}
+{"fn":"senderName","args":["key_name-1hello"],"ok":"key_name-1hello","post":true}
+{"fn":"senderName","args":["a./x/**/*.json"],"ok":"a./x/**/*.json","post":true}
+{"fn":"senderName","args":["abcΣΊΣΥΦΟΣ"],"ok":"abcΣΊΣΥΦΟΣ","post":true}
+{"fn":"senderName","args":["日本語のテキストemoji 👍🏽 mix"],"ok":"日本語のテキストemoji 👍🏽 mix","post":true}
+{"fn":"senderName","args":["src/a/b.tsab"],"ok":"src/a/b.tsab","post":true}
+{"fn":"senderName","args":["abhello world"],"ok":"abhello world","post":true}
+{"fn":"senderName","args":["key_name-1a"],"ok":"key_name-1a","post":true}
+{"fn":"senderName","args":["hello worlda..b"],"ok":"hello worlda..b","post":true}
+{"fn":"senderName","args":["﻿bom{name} has {count} items"],"ok":"bom{name} has {count} items","post":true}
+{"fn":"senderName","args":["Hello WorldHello World"],"ok":"Hello WorldHello World","post":true}
+{"fn":"senderName","args":["a:b:ca.b.c"],"ok":"a:b:ca.b.c","post":true}
+{"fn":"senderName","args":["héllo wörld"],"ok":"héllo wörld","post":true}
+{"fn":"senderName","args":["👍🏽 thumbs"],"ok":"👍🏽 thumbs","post":true}
+{"fn":"senderName","args":["日本語"],"ok":"日本語","post":true}
+{"fn":"senderName","args":["ılık ırmak"],"ok":"ılık ırmak","post":true}
+{"fn":"senderName","args":["👨‍👩‍👧 family"],"ok":"👨‍👩‍👧 family","post":true}
+{"fn":"senderName","args":["a b"],"ok":"a b","post":true}
+{"fn":"senderName","args":["a😀b"],"ok":"a😀b","post":true}
+{"fn":"senderName","args":["a²b x½ y①"],"ok":"a²b x½ y①","post":true}
+{"fn":"senderName","args":["aⅠb Ⅻ"],"ok":"aⅠb Ⅻ","post":true}
+{"fn":"senderName","args":["a𐐀b 𝐀bc"],"ok":"a𐐀b 𝐀bc","post":true}
+{"fn":"senderName","args":["कि ٣٤"],"ok":"कि ٣٤","post":true}
+{"fn":"senderName","args":["Iı İi"],"ok":"Iı İi","post":true}
+{"fn":"senderName","args":["K K k"],"ok":"K K k","post":true}
+{"fn":"senderName","args":["ſ s S"],"ok":"ſ s S","post":true}
+{"fn":"senderName","args":["x‍y 👨‍👩‍👧"],"ok":"x‍y 👨‍👩‍👧","post":true}
+{"fn":"senderName","args":["a b c　d"],"ok":"a b c d","post":true}
+{"fn":"senderName","args":["١٢٣ ٤٥"],"ok":"١٢٣ ٤٥","post":true}
+{"fn":"senderName","args":["𝟘𝟙 ²³"],"ok":"𝟘𝟙 ²³","post":true}
+{"fn":"senderName","args":["snake_case foo-bar o'neil"],"ok":"snake_case foo-bar o'neil","post":true}
+{"fn":"senderName","args":["ǅungla Ǆ"],"ok":"ǅungla Ǆ","post":true}
+{"fn":"senderName","args":["one\r\ntwo threefour"],"ok":"one two three four","post":true}
+{"fn":"senderName","args":["café café"],"ok":"café café","post":true}
+{"fn":"senderName","args":["ΣΑΣ σας ς"],"ok":"ΣΑΣ σας ς","post":true}
+{"fn":"consentAttestationText","args":["﻿bom"],"ok":"I confirm this customer agreed to receive a text from bom asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["emoji 👍🏽 mix:"],"ok":"I confirm this customer agreed to receive a text from emoji 👍🏽 mix: asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["ns:key.pathHELLO"],"ok":"I confirm this customer agreed to receive a text from ns:key.pathHELLO asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["line1\nline2"],"ok":"I confirm this customer agreed to receive a text from line1 line2 asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["ünïcödéünïcödé"],"ok":"I confirm this customer agreed to receive a text from ünïcödéünïcödé asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["  padded  "],"ok":"I confirm this customer agreed to receive a text from padded asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["😀"],"ok":"I confirm this customer agreed to receive a text from 😀 asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":[":"],"ok":"I confirm this customer agreed to receive a text from : asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["a😀b😀c"],"ok":"I confirm this customer agreed to receive a text from a😀b😀c asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["line1\nline2ΣΊΣΥΦΟΣ"],"ok":"I confirm this customer agreed to receive a text from line1 line2ΣΊΣΥΦΟΣ asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["ΣΊΣΥΦΟΣa:b:c"],"ok":"I confirm this customer agreed to receive a text from ΣΊΣΥΦΟΣa:b:c asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["emoji 👍🏽 mixa"],"ok":"I confirm this customer agreed to receive a text from emoji 👍🏽 mixa asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["Hello World"],"ok":"I confirm this customer agreed to receive a text from Hello World asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["./x/**/*.jsona:b:c"],"ok":"I confirm this customer agreed to receive a text from ./x/**/*.jsona:b:c asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["日本語のテキスト:"],"ok":"I confirm this customer agreed to receive a text from 日本語のテキスト: asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["ünïcödékey_name-1"],"ok":"I confirm this customer agreed to receive a text from ünïcödékey_name-1 asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["tab\tseparatedtab\tseparated"],"ok":"I confirm this customer agreed to receive a text from tab separatedtab separated asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":[".leading"],"ok":"I confirm this customer agreed to receive a text from .leading asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["a..b"],"ok":"I confirm this customer agreed to receive a text from a..b asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["İstanbul"],"ok":"I confirm this customer agreed to receive a text from İstanbul asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["{name} has {count} itemskey_name-1"],"ok":"I confirm this customer agreed to receive a text from {name} has {count} itemskey_na asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["emoji 👍🏽 mix"],"ok":"I confirm this customer agreed to receive a text from emoji 👍🏽 mix asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["a"],"ok":"I confirm this customer agreed to receive a text from a asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["key_name-1"],"ok":"I confirm this customer agreed to receive a text from key_name-1 asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["ünïcödé"],"ok":"I confirm this customer agreed to receive a text from ünïcödé asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["ab"],"ok":"I confirm this customer agreed to receive a text from ab asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":[""],"ok":"I confirm this customer agreed to receive a text from this business asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["😀﻿bom"],"ok":"I confirm this customer agreed to receive a text from 😀 bom asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["trailing."],"ok":"I confirm this customer agreed to receive a text from trailing. asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["src/a/b.ts"],"ok":"I confirm this customer agreed to receive a text from src/a/b.ts asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["ns:key.path"],"ok":"I confirm this customer agreed to receive a text from ns:key.path asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["./x/**/*.jsonhello world"],"ok":"I confirm this customer agreed to receive a text from ./x/**/*.jsonhello world asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["./x/**/*.json"],"ok":"I confirm this customer agreed to receive a text from ./x/**/*.json asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["ΣΊΣΥΦΟΣ"],"ok":"I confirm this customer agreed to receive a text from ΣΊΣΥΦΟΣ asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["ΣΊΣΥΦΟΣİstanbul"],"ok":"I confirm this customer agreed to receive a text from ΣΊΣΥΦΟΣİstanbul asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["HELLO"],"ok":"I confirm this customer agreed to receive a text from HELLO asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["﻿boma"],"ok":"I confirm this customer agreed to receive a text from boma asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["a:b:c"],"ok":"I confirm this customer agreed to receive a text from a:b:c asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["😀hello"],"ok":"I confirm this customer agreed to receive a text from 😀hello asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["abcabc"],"ok":"I confirm this customer agreed to receive a text from abcabc asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["日本語のテキスト"],"ok":"I confirm this customer agreed to receive a text from 日本語のテキスト asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["hello worldab"],"ok":"I confirm this customer agreed to receive a text from hello worldab asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["a:b:ca:b:c"],"ok":"I confirm this customer agreed to receive a text from a:b:ca:b:c asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["a.b.c"],"ok":"I confirm this customer agreed to receive a text from a.b.c asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["straße"],"ok":"I confirm this customer agreed to receive a text from straße asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["éstraße"],"ok":"I confirm this customer agreed to receive a text from éstraße asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["ünïcödéa"],"ok":"I confirm this customer agreed to receive a text from ünïcödéa asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["İstanbultab\tseparated"],"ok":"I confirm this customer agreed to receive a text from İstanbultab separated asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["{name} has {count} items"],"ok":"I confirm this customer agreed to receive a text from {name} has {count} items asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["hello worldline1\nline2"],"ok":"I confirm this customer agreed to receive a text from hello worldline1 line2 asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["é"],"ok":"I confirm this customer agreed to receive a text from é asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["tab\tseparated"],"ok":"I confirm this customer agreed to receive a text from tab separated asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["  padded  ünïcödé"],"ok":"I confirm this customer agreed to receive a text from padded ünïcödé asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["a.b.ca..b"],"ok":"I confirm this customer agreed to receive a text from a.b.ca..b asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["./x/**/*.jsonHello World"],"ok":"I confirm this customer agreed to receive a text from ./x/**/*.jsonHello World asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["abc"],"ok":"I confirm this customer agreed to receive a text from abc asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["HELLO.leading"],"ok":"I confirm this customer agreed to receive a text from HELLO.leading asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["ahello world"],"ok":"I confirm this customer agreed to receive a text from ahello world asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":[".leadinghello world"],"ok":"I confirm this customer agreed to receive a text from .leadinghello world asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["a😀b😀c  padded  "],"ok":"I confirm this customer agreed to receive a text from a😀b😀c padded asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["abcemoji 👍🏽 mix"],"ok":"I confirm this customer agreed to receive a text from abcemoji 👍🏽 mix asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":[":src/a/b.ts"],"ok":"I confirm this customer agreed to receive a text from :src/a/b.ts asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["HELLOtrailing."],"ok":"I confirm this customer agreed to receive a text from HELLOtrailing. asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["hello"],"ok":"I confirm this customer agreed to receive a text from hello asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["a:b:cab"],"ok":"I confirm this customer agreed to receive a text from a:b:cab asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["abca..b"],"ok":"I confirm this customer agreed to receive a text from abca..b asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["key_name-1hello"],"ok":"I confirm this customer agreed to receive a text from key_name-1hello asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["a:b:cns:key.path"],"ok":"I confirm this customer agreed to receive a text from a:b:cns:key.path asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["tab\tseparateda"],"ok":"I confirm this customer agreed to receive a text from tab separateda asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["a:b:c.leading"],"ok":"I confirm this customer agreed to receive a text from a:b:c.leading asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["{name} has {count} itemsa😀b😀c"],"ok":"I confirm this customer agreed to receive a text from {name} has {count} itemsa😀b😀c asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":[":ab"],"ok":"I confirm this customer agreed to receive a text from :ab asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["a.b.c.leading"],"ok":"I confirm this customer agreed to receive a text from a.b.c.leading asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["éhello world"],"ok":"I confirm this customer agreed to receive a text from éhello world asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["emoji 👍🏽 mixstraße"],"ok":"I confirm this customer agreed to receive a text from emoji 👍🏽 mixstraße asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["hello world"],"ok":"I confirm this customer agreed to receive a text from hello world asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["straßeünïcödé"],"ok":"I confirm this customer agreed to receive a text from straßeünïcödé asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["key_name-1src/a/b.ts"],"ok":"I confirm this customer agreed to receive a text from key_name-1src/a/b.ts asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["trailing.hello"],"ok":"I confirm this customer agreed to receive a text from trailing.hello asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["ns:key.patha😀b😀c"],"ok":"I confirm this customer agreed to receive a text from ns:key.patha😀b😀c asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":[":a:b:c"],"ok":"I confirm this customer agreed to receive a text from :a:b:c asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["ΣΊΣΥΦΟΣabc"],"ok":"I confirm this customer agreed to receive a text from ΣΊΣΥΦΟΣabc asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["a:b:c😀"],"ok":"I confirm this customer agreed to receive a text from a:b:c😀 asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["HELLOa.b.c"],"ok":"I confirm this customer agreed to receive a text from HELLOa.b.c asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["tab\tseparateda:b:c"],"ok":"I confirm this customer agreed to receive a text from tab separateda:b:c asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["﻿bom{name} has {count} items"],"ok":"I confirm this customer agreed to receive a text from bom{name} has {count} items asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["line1\nline2ns:key.path"],"ok":"I confirm this customer agreed to receive a text from line1 line2ns:key.path asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["{name} has {count} itemsline1\nline2"],"ok":"I confirm this customer agreed to receive a text from {name} has {count} itemsline1 asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["src/a/b.tssrc/a/b.ts"],"ok":"I confirm this customer agreed to receive a text from src/a/b.tssrc/a/b.ts asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["İstanbul.leading"],"ok":"I confirm this customer agreed to receive a text from İstanbul.leading asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["abctrailing."],"ok":"I confirm this customer agreed to receive a text from abctrailing. asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["emoji 👍🏽 mix日本語のテキスト"],"ok":"I confirm this customer agreed to receive a text from emoji 👍🏽 mix日本語のテキスト asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["ns:key.path{name} has {count} items"],"ok":"I confirm this customer agreed to receive a text from ns:key.path{name} has {count} asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["line1\nline2src/a/b.ts"],"ok":"I confirm this customer agreed to receive a text from line1 line2src/a/b.ts asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["a..b./x/**/*.json"],"ok":"I confirm this customer agreed to receive a text from a..b./x/**/*.json asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["emoji 👍🏽 mix{name} has {count} items"],"ok":"I confirm this customer agreed to receive a text from emoji 👍🏽 mix{name} has {count} asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["ababc"],"ok":"I confirm this customer agreed to receive a text from ababc asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["./x/**/*.json﻿bom"],"ok":"I confirm this customer agreed to receive a text from ./x/**/*.json bom asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":[":Hello World"],"ok":"I confirm this customer agreed to receive a text from :Hello World asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["ahello"],"ok":"I confirm this customer agreed to receive a text from ahello asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["emoji 👍🏽 mixhello"],"ok":"I confirm this customer agreed to receive a text from emoji 👍🏽 mixhello asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["😀ns:key.path"],"ok":"I confirm this customer agreed to receive a text from 😀ns:key.path asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["a😀b😀cHELLO"],"ok":"I confirm this customer agreed to receive a text from a😀b😀cHELLO asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":[".leadinga..b"],"ok":"I confirm this customer agreed to receive a text from .leadinga..b asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["line1\nline2a.b.c"],"ok":"I confirm this customer agreed to receive a text from line1 line2a.b.c asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["straßekey_name-1"],"ok":"I confirm this customer agreed to receive a text from straßekey_name-1 asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["trailing.ΣΊΣΥΦΟΣ"],"ok":"I confirm this customer agreed to receive a text from trailing.ΣΊΣΥΦΟΣ asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["ΣΊΣΥΦΟΣ﻿bom"],"ok":"I confirm this customer agreed to receive a text from ΣΊΣΥΦΟΣ bom asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["src/a/b.tsa..b"],"ok":"I confirm this customer agreed to receive a text from src/a/b.tsa..b asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["{name} has {count} items日本語のテキスト"],"ok":"I confirm this customer agreed to receive a text from {name} has {count} items日本語のテキ asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["a.b.c日本語のテキスト"],"ok":"I confirm this customer agreed to receive a text from a.b.c日本語のテキスト asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["key_name-1tab\tseparated"],"ok":"I confirm this customer agreed to receive a text from key_name-1tab separated asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["hello world  padded  "],"ok":"I confirm this customer agreed to receive a text from hello world padded asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["  padded  hello world"],"ok":"I confirm this customer agreed to receive a text from padded hello world asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["src/a/b.tsns:key.path"],"ok":"I confirm this customer agreed to receive a text from src/a/b.tsns:key.path asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["ünïcödéİstanbul"],"ok":"I confirm this customer agreed to receive a text from ünïcödéİstanbul asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["hello world{name} has {count} items"],"ok":"I confirm this customer agreed to receive a text from hello world{name} has {count} asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["straßeline1\nline2"],"ok":"I confirm this customer agreed to receive a text from straßeline1 line2 asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["a😀b😀ca"],"ok":"I confirm this customer agreed to receive a text from a😀b😀ca asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["a:b:cHello World"],"ok":"I confirm this customer agreed to receive a text from a:b:cHello World asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["😀ünïcödé"],"ok":"I confirm this customer agreed to receive a text from 😀ünïcödé asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["😀Hello World"],"ok":"I confirm this customer agreed to receive a text from 😀Hello World asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["trailing.line1\nline2"],"ok":"I confirm this customer agreed to receive a text from trailing.line1 line2 asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["src/a/b.ts  padded  "],"ok":"I confirm this customer agreed to receive a text from src/a/b.ts padded asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":[":a😀b😀c"],"ok":"I confirm this customer agreed to receive a text from :a😀b😀c asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["日本語のテキストİstanbul"],"ok":"I confirm this customer agreed to receive a text from 日本語のテキストİstanbul asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["Hello World日本語のテキスト"],"ok":"I confirm this customer agreed to receive a text from Hello World日本語のテキスト asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":[".leadingkey_name-1"],"ok":"I confirm this customer agreed to receive a text from .leadingkey_name-1 asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["😀hello world"],"ok":"I confirm this customer agreed to receive a text from 😀hello world asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["::"],"ok":"I confirm this customer agreed to receive a text from :: asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["Hello Worldsrc/a/b.ts"],"ok":"I confirm this customer agreed to receive a text from Hello Worldsrc/a/b.ts asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["trailing.{name} has {count} items"],"ok":"I confirm this customer agreed to receive a text from trailing.{name} has {count} it asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["ünïcödéhello world"],"ok":"I confirm this customer agreed to receive a text from ünïcödéhello world asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["a..b﻿bom"],"ok":"I confirm this customer agreed to receive a text from a..b bom asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["line1\nline2é"],"ok":"I confirm this customer agreed to receive a text from line1 line2é asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["ünïcödéHello World"],"ok":"I confirm this customer agreed to receive a text from ünïcödéHello World asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["日本語のテキストa.b.c"],"ok":"I confirm this customer agreed to receive a text from 日本語のテキストa.b.c asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["日本語のテキストabc"],"ok":"I confirm this customer agreed to receive a text from 日本語のテキストabc asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["a😀b😀cünïcödé"],"ok":"I confirm this customer agreed to receive a text from a😀b😀cünïcödé asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["日本語のテキスト😀"],"ok":"I confirm this customer agreed to receive a text from 日本語のテキスト😀 asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["😀a😀b😀c"],"ok":"I confirm this customer agreed to receive a text from 😀a😀b😀c asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["ns:key.pathns:key.path"],"ok":"I confirm this customer agreed to receive a text from ns:key.pathns:key.path asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["line1\nline2hello"],"ok":"I confirm this customer agreed to receive a text from line1 line2hello asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["trailing.a:b:c"],"ok":"I confirm this customer agreed to receive a text from trailing.a:b:c asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["aab"],"ok":"I confirm this customer agreed to receive a text from aab asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["ünïcödéhello"],"ok":"I confirm this customer agreed to receive a text from ünïcödéhello asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["helloa"],"ok":"I confirm this customer agreed to receive a text from helloa asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["  padded  a..b"],"ok":"I confirm this customer agreed to receive a text from padded a..b asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["ékey_name-1"],"ok":"I confirm this customer agreed to receive a text from ékey_name-1 asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["hello worldtab\tseparated"],"ok":"I confirm this customer agreed to receive a text from hello worldtab separated asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["HELLOkey_name-1"],"ok":"I confirm this customer agreed to receive a text from HELLOkey_name-1 asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["﻿bomab"],"ok":"I confirm this customer agreed to receive a text from bomab asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["éabc"],"ok":"I confirm this customer agreed to receive a text from éabc asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["a..bΣΊΣΥΦΟΣ"],"ok":"I confirm this customer agreed to receive a text from a..bΣΊΣΥΦΟΣ asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["helloa..b"],"ok":"I confirm this customer agreed to receive a text from helloa..b asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["abc:"],"ok":"I confirm this customer agreed to receive a text from abc: asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["a.b.c{name} has {count} items"],"ok":"I confirm this customer agreed to receive a text from a.b.c{name} has {count} items asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["﻿bom  padded  "],"ok":"I confirm this customer agreed to receive a text from bom padded asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["😀.leading"],"ok":"I confirm this customer agreed to receive a text from 😀.leading asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["a.b.c./x/**/*.json"],"ok":"I confirm this customer agreed to receive a text from a.b.c./x/**/*.json asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["﻿bom﻿bom"],"ok":"I confirm this customer agreed to receive a text from bom bom asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["key_name-1key_name-1"],"ok":"I confirm this customer agreed to receive a text from key_name-1key_name-1 asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["line1\nline2.leading"],"ok":"I confirm this customer agreed to receive a text from line1 line2.leading asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":[".leadingemoji 👍🏽 mix"],"ok":"I confirm this customer agreed to receive a text from .leadingemoji 👍🏽 mix asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["Hello Worldünïcödé"],"ok":"I confirm this customer agreed to receive a text from Hello Worldünïcödé asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["a.b.cünïcödé"],"ok":"I confirm this customer agreed to receive a text from a.b.cünïcödé asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["日本語のテキストa:b:c"],"ok":"I confirm this customer agreed to receive a text from 日本語のテキストa:b:c asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["😀HELLO"],"ok":"I confirm this customer agreed to receive a text from 😀HELLO asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["İstanbul./x/**/*.json"],"ok":"I confirm this customer agreed to receive a text from İstanbul./x/**/*.json asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["😀tab\tseparated"],"ok":"I confirm this customer agreed to receive a text from 😀tab separated asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["a..bé"],"ok":"I confirm this customer agreed to receive a text from a..bé asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["aba..b"],"ok":"I confirm this customer agreed to receive a text from aba..b asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["emoji 👍🏽 mixHello World"],"ok":"I confirm this customer agreed to receive a text from emoji 👍🏽 mixHello World asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["straßesrc/a/b.ts"],"ok":"I confirm this customer agreed to receive a text from straßesrc/a/b.ts asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["İstanbulsrc/a/b.ts"],"ok":"I confirm this customer agreed to receive a text from İstanbulsrc/a/b.ts asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["Hello WorldΣΊΣΥΦΟΣ"],"ok":"I confirm this customer agreed to receive a text from Hello WorldΣΊΣΥΦΟΣ asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["tab\tseparatedab"],"ok":"I confirm this customer agreed to receive a text from tab separatedab asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["é./x/**/*.json"],"ok":"I confirm this customer agreed to receive a text from é./x/**/*.json asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["emoji 👍🏽 mixİstanbul"],"ok":"I confirm this customer agreed to receive a text from emoji 👍🏽 mixİstanbul asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":[":日本語のテキスト"],"ok":"I confirm this customer agreed to receive a text from :日本語のテキスト asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["HELLOHELLO"],"ok":"I confirm this customer agreed to receive a text from HELLOHELLO asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":[":hello"],"ok":"I confirm this customer agreed to receive a text from :hello asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["aΣΊΣΥΦΟΣ"],"ok":"I confirm this customer agreed to receive a text from aΣΊΣΥΦΟΣ asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["日本語のテキストstraße"],"ok":"I confirm this customer agreed to receive a text from 日本語のテキストstraße asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["./x/**/*.jsonİstanbul"],"ok":"I confirm this customer agreed to receive a text from ./x/**/*.jsonİstanbul asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["ΣΊΣΥΦΟΣ😀"],"ok":"I confirm this customer agreed to receive a text from ΣΊΣΥΦΟΣ😀 asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["hellokey_name-1"],"ok":"I confirm this customer agreed to receive a text from hellokey_name-1 asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["./x/**/*.jsona"],"ok":"I confirm this customer agreed to receive a text from ./x/**/*.jsona asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["emoji 👍🏽 mixemoji 👍🏽 mix"],"ok":"I confirm this customer agreed to receive a text from emoji 👍🏽 mixemoji 👍🏽 mix asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["src/a/b.ts日本語のテキスト"],"ok":"I confirm this customer agreed to receive a text from src/a/b.ts日本語のテキスト asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["Hello Worldabc"],"ok":"I confirm this customer agreed to receive a text from Hello Worldabc asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":[":HELLO"],"ok":"I confirm this customer agreed to receive a text from :HELLO asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["emoji 👍🏽 mixhello world"],"ok":"I confirm this customer agreed to receive a text from emoji 👍🏽 mixhello world asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["asrc/a/b.ts"],"ok":"I confirm this customer agreed to receive a text from asrc/a/b.ts asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["aline1\nline2"],"ok":"I confirm this customer agreed to receive a text from aline1 line2 asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["./x/**/*.json😀"],"ok":"I confirm this customer agreed to receive a text from ./x/**/*.json😀 asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["éa.b.c"],"ok":"I confirm this customer agreed to receive a text from éa.b.c asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["İstanbula😀b😀c"],"ok":"I confirm this customer agreed to receive a text from İstanbula😀b😀c asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["HELLOHello World"],"ok":"I confirm this customer agreed to receive a text from HELLOHello World asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["😀ΣΊΣΥΦΟΣ"],"ok":"I confirm this customer agreed to receive a text from 😀ΣΊΣΥΦΟΣ asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["日本語のテキストHELLO"],"ok":"I confirm this customer agreed to receive a text from 日本語のテキストHELLO asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["abkey_name-1"],"ok":"I confirm this customer agreed to receive a text from abkey_name-1 asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["abca:b:c"],"ok":"I confirm this customer agreed to receive a text from abca:b:c asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["abhello world"],"ok":"I confirm this customer agreed to receive a text from abhello world asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["abcHello World"],"ok":"I confirm this customer agreed to receive a text from abcHello World asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["emoji 👍🏽 mix.leading"],"ok":"I confirm this customer agreed to receive a text from emoji 👍🏽 mix.leading asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["ΣΊΣΥΦΟΣé"],"ok":"I confirm this customer agreed to receive a text from ΣΊΣΥΦΟΣé asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["﻿bomΣΊΣΥΦΟΣ"],"ok":"I confirm this customer agreed to receive a text from bomΣΊΣΥΦΟΣ asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["a.b.ca.b.c"],"ok":"I confirm this customer agreed to receive a text from a.b.ca.b.c asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["ns:key.pathline1\nline2"],"ok":"I confirm this customer agreed to receive a text from ns:key.pathline1 line2 asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["./x/**/*.jsonsrc/a/b.ts"],"ok":"I confirm this customer agreed to receive a text from ./x/**/*.jsonsrc/a/b.ts asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["tab\tseparatedtrailing."],"ok":"I confirm this customer agreed to receive a text from tab separatedtrailing. asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["a.b.ctrailing."],"ok":"I confirm this customer agreed to receive a text from a.b.ctrailing. asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["  padded    padded  "],"ok":"I confirm this customer agreed to receive a text from padded padded asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["😀  padded  "],"ok":"I confirm this customer agreed to receive a text from 😀 padded asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["a:"],"ok":"I confirm this customer agreed to receive a text from a: asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["helloab"],"ok":"I confirm this customer agreed to receive a text from helloab asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["trailing.日本語のテキスト"],"ok":"I confirm this customer agreed to receive a text from trailing.日本語のテキスト asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["line1\nline2日本語のテキスト"],"ok":"I confirm this customer agreed to receive a text from line1 line2日本語のテキスト asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":[".leadingabc"],"ok":"I confirm this customer agreed to receive a text from .leadingabc asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["key_name-1ünïcödé"],"ok":"I confirm this customer agreed to receive a text from key_name-1ünïcödé asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["src/a/b.tsHELLO"],"ok":"I confirm this customer agreed to receive a text from src/a/b.tsHELLO asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["a..bns:key.path"],"ok":"I confirm this customer agreed to receive a text from a..bns:key.path asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["ns:key.pathab"],"ok":"I confirm this customer agreed to receive a text from ns:key.pathab asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["HELLOΣΊΣΥΦΟΣ"],"ok":"I confirm this customer agreed to receive a text from HELLOΣΊΣΥΦΟΣ asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["é{name} has {count} items"],"ok":"I confirm this customer agreed to receive a text from é{name} has {count} items asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["ns:key.pathΣΊΣΥΦΟΣ"],"ok":"I confirm this customer agreed to receive a text from ns:key.pathΣΊΣΥΦΟΣ asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["tab\tseparateda.b.c"],"ok":"I confirm this customer agreed to receive a text from tab separateda.b.c asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["HELLO  padded  "],"ok":"I confirm this customer agreed to receive a text from HELLO padded asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["./x/**/*.jsonΣΊΣΥΦΟΣ"],"ok":"I confirm this customer agreed to receive a text from ./x/**/*.jsonΣΊΣΥΦΟΣ asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["İstanbulhello world"],"ok":"I confirm this customer agreed to receive a text from İstanbulhello world asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["./x/**/*.jsonünïcödé"],"ok":"I confirm this customer agreed to receive a text from ./x/**/*.jsonünïcödé asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["hello world:"],"ok":"I confirm this customer agreed to receive a text from hello world: asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["tab\tseparateda..b"],"ok":"I confirm this customer agreed to receive a text from tab separateda..b asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["HELLO./x/**/*.json"],"ok":"I confirm this customer agreed to receive a text from HELLO./x/**/*.json asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["  padded  İstanbul"],"ok":"I confirm this customer agreed to receive a text from padded İstanbul asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["src/a/b.ts😀"],"ok":"I confirm this customer agreed to receive a text from src/a/b.ts😀 asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["abemoji 👍🏽 mix"],"ok":"I confirm this customer agreed to receive a text from abemoji 👍🏽 mix asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["﻿boma..b"],"ok":"I confirm this customer agreed to receive a text from boma..b asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["a..bsrc/a/b.ts"],"ok":"I confirm this customer agreed to receive a text from a..bsrc/a/b.ts asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["straßeİstanbul"],"ok":"I confirm this customer agreed to receive a text from straßeİstanbul asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["{name} has {count} itemsab"],"ok":"I confirm this customer agreed to receive a text from {name} has {count} itemsab asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["absrc/a/b.ts"],"ok":"I confirm this customer agreed to receive a text from absrc/a/b.ts asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["emoji 👍🏽 mix😀"],"ok":"I confirm this customer agreed to receive a text from emoji 👍🏽 mix😀 asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["key_name-1﻿bom"],"ok":"I confirm this customer agreed to receive a text from key_name-1 bom asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["a..ba😀b😀c"],"ok":"I confirm this customer agreed to receive a text from a..ba😀b😀c asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["ΣΊΣΥΦΟΣstraße"],"ok":"I confirm this customer agreed to receive a text from ΣΊΣΥΦΟΣstraße asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["a😀b😀ca..b"],"ok":"I confirm this customer agreed to receive a text from a😀b😀ca..b asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["line1\nline2hello world"],"ok":"I confirm this customer agreed to receive a text from line1 line2hello world asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["a.b.ca😀b😀c"],"ok":"I confirm this customer agreed to receive a text from a.b.ca😀b😀c asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["ΣΊΣΥΦΟΣa😀b😀c"],"ok":"I confirm this customer agreed to receive a text from ΣΊΣΥΦΟΣa😀b😀c asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["a.b.cHELLO"],"ok":"I confirm this customer agreed to receive a text from a.b.cHELLO asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":[":{name} has {count} items"],"ok":"I confirm this customer agreed to receive a text from :{name} has {count} items asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["trailing.😀"],"ok":"I confirm this customer agreed to receive a text from trailing.😀 asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["ab.leading"],"ok":"I confirm this customer agreed to receive a text from ab.leading asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["abc﻿bom"],"ok":"I confirm this customer agreed to receive a text from abc bom asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["key_name-1./x/**/*.json"],"ok":"I confirm this customer agreed to receive a text from key_name-1./x/**/*.json asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["src/a/b.tsa"],"ok":"I confirm this customer agreed to receive a text from src/a/b.tsa asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["{name} has {count} itemshello world"],"ok":"I confirm this customer agreed to receive a text from {name} has {count} itemshello asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["line1\nline2line1\nline2"],"ok":"I confirm this customer agreed to receive a text from line1 line2line1 line2 asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["Hello Worldhello world"],"ok":"I confirm this customer agreed to receive a text from Hello Worldhello world asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["hello:"],"ok":"I confirm this customer agreed to receive a text from hello: asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["abc.leading"],"ok":"I confirm this customer agreed to receive a text from abc.leading asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["hello worlda:b:c"],"ok":"I confirm this customer agreed to receive a text from hello worlda:b:c asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["tab\tseparatedİstanbul"],"ok":"I confirm this customer agreed to receive a text from tab separatedİstanbul asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["ünïcödéa:b:c"],"ok":"I confirm this customer agreed to receive a text from ünïcödéa:b:c asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["a😀b😀c﻿bom"],"ok":"I confirm this customer agreed to receive a text from a😀b😀c bom asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":[":straße"],"ok":"I confirm this customer agreed to receive a text from :straße asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["{name} has {count} itemsemoji 👍🏽 mix"],"ok":"I confirm this customer agreed to receive a text from {name} has {count} itemsemoji asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":[":trailing."],"ok":"I confirm this customer agreed to receive a text from :trailing. asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["helloHello World"],"ok":"I confirm this customer agreed to receive a text from helloHello World asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["hellostraße"],"ok":"I confirm this customer agreed to receive a text from hellostraße asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["日本語のテキストtab\tseparated"],"ok":"I confirm this customer agreed to receive a text from 日本語のテキストtab separated asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["ΣΊΣΥΦΟΣ日本語のテキスト"],"ok":"I confirm this customer agreed to receive a text from ΣΊΣΥΦΟΣ日本語のテキスト asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["😀😀"],"ok":"I confirm this customer agreed to receive a text from 😀😀 asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["src/a/b.tsHello World"],"ok":"I confirm this customer agreed to receive a text from src/a/b.tsHello World asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["ns:key.path😀"],"ok":"I confirm this customer agreed to receive a text from ns:key.path😀 asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["key_name-1{name} has {count} items"],"ok":"I confirm this customer agreed to receive a text from key_name-1{name} has {count} i asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["日本語のテキストa"],"ok":"I confirm this customer agreed to receive a text from 日本語のテキストa asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["emoji 👍🏽 mix  padded  "],"ok":"I confirm this customer agreed to receive a text from emoji 👍🏽 mix padded asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["emoji 👍🏽 mix./x/**/*.json"],"ok":"I confirm this customer agreed to receive a text from emoji 👍🏽 mix./x/**/*.json asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["a:b:ctrailing."],"ok":"I confirm this customer agreed to receive a text from a:b:ctrailing. asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["😀trailing."],"ok":"I confirm this customer agreed to receive a text from 😀trailing. asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["straßestraße"],"ok":"I confirm this customer agreed to receive a text from straßestraße asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["İstanbulHELLO"],"ok":"I confirm this customer agreed to receive a text from İstanbulHELLO asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["  padded  Hello World"],"ok":"I confirm this customer agreed to receive a text from padded Hello World asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["a..b😀"],"ok":"I confirm this customer agreed to receive a text from a..b😀 asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["hello world.leading"],"ok":"I confirm this customer agreed to receive a text from hello world.leading asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["a..b.leading"],"ok":"I confirm this customer agreed to receive a text from a..b.leading asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["hello{name} has {count} items"],"ok":"I confirm this customer agreed to receive a text from hello{name} has {count} items asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["ünïcödéé"],"ok":"I confirm this customer agreed to receive a text from ünïcödéé asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["a..bline1\nline2"],"ok":"I confirm this customer agreed to receive a text from a..bline1 line2 asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["😀src/a/b.ts"],"ok":"I confirm this customer agreed to receive a text from 😀src/a/b.ts asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["a./x/**/*.json"],"ok":"I confirm this customer agreed to receive a text from a./x/**/*.json asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":[":ns:key.path"],"ok":"I confirm this customer agreed to receive a text from :ns:key.path asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["abcns:key.path"],"ok":"I confirm this customer agreed to receive a text from abcns:key.path asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["a😀b😀c.leading"],"ok":"I confirm this customer agreed to receive a text from a😀b😀c.leading asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["abhello"],"ok":"I confirm this customer agreed to receive a text from abhello asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["{name} has {count} itemssrc/a/b.ts"],"ok":"I confirm this customer agreed to receive a text from {name} has {count} itemssrc/a/ asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["aba.b.c"],"ok":"I confirm this customer agreed to receive a text from aba.b.c asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["a.b.cé"],"ok":"I confirm this customer agreed to receive a text from a.b.cé asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["{name} has {count} itemshello"],"ok":"I confirm this customer agreed to receive a text from {name} has {count} itemshello asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["ab﻿bom"],"ok":"I confirm this customer agreed to receive a text from ab bom asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["tab\tseparatedé"],"ok":"I confirm this customer agreed to receive a text from tab separatedé asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["./x/**/*.jsona😀b😀c"],"ok":"I confirm this customer agreed to receive a text from ./x/**/*.jsona😀b😀c asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["helloa.b.c"],"ok":"I confirm this customer agreed to receive a text from helloa.b.c asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["a😀b😀cemoji 👍🏽 mix"],"ok":"I confirm this customer agreed to receive a text from a😀b😀cemoji 👍🏽 mix asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["a.b.chello world"],"ok":"I confirm this customer agreed to receive a text from a.b.chello world asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["a😀b😀chello world"],"ok":"I confirm this customer agreed to receive a text from a😀b😀chello world asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["hellotab\tseparated"],"ok":"I confirm this customer agreed to receive a text from hellotab separated asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["日本語のテキスト{name} has {count} items"],"ok":"I confirm this customer agreed to receive a text from 日本語のテキスト{name} has {count} ite asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["trailing.a"],"ok":"I confirm this customer agreed to receive a text from trailing.a asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["İstanbulemoji 👍🏽 mix"],"ok":"I confirm this customer agreed to receive a text from İstanbulemoji 👍🏽 mix asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["src/a/b.ts﻿bom"],"ok":"I confirm this customer agreed to receive a text from src/a/b.ts bom asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["ünïcödé.leading"],"ok":"I confirm this customer agreed to receive a text from ünïcödé.leading asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["{name} has {count} itemsİstanbul"],"ok":"I confirm this customer agreed to receive a text from {name} has {count} itemsİstanb asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["HELLOa"],"ok":"I confirm this customer agreed to receive a text from HELLOa asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["line1\nline2HELLO"],"ok":"I confirm this customer agreed to receive a text from line1 line2HELLO asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["﻿bomsrc/a/b.ts"],"ok":"I confirm this customer agreed to receive a text from bomsrc/a/b.ts asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["HELLO😀"],"ok":"I confirm this customer agreed to receive a text from HELLO😀 asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":[":key_name-1"],"ok":"I confirm this customer agreed to receive a text from :key_name-1 asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["line1\nline2trailing."],"ok":"I confirm this customer agreed to receive a text from line1 line2trailing. asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["a..b{name} has {count} items"],"ok":"I confirm this customer agreed to receive a text from a..b{name} has {count} items asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["trailing.key_name-1"],"ok":"I confirm this customer agreed to receive a text from trailing.key_name-1 asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":[".leading😀"],"ok":"I confirm this customer agreed to receive a text from .leading😀 asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["abHELLO"],"ok":"I confirm this customer agreed to receive a text from abHELLO asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["éline1\nline2"],"ok":"I confirm this customer agreed to receive a text from éline1 line2 asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["key_name-1:"],"ok":"I confirm this customer agreed to receive a text from key_name-1: asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["{name} has {count} items😀"],"ok":"I confirm this customer agreed to receive a text from {name} has {count} items😀 asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["Hello World😀"],"ok":"I confirm this customer agreed to receive a text from Hello World😀 asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["a😀b😀ca:b:c"],"ok":"I confirm this customer agreed to receive a text from a😀b😀ca:b:c asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["abc日本語のテキスト"],"ok":"I confirm this customer agreed to receive a text from abc日本語のテキスト asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["ΣΊΣΥΦΟΣhello world"],"ok":"I confirm this customer agreed to receive a text from ΣΊΣΥΦΟΣhello world asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["emoji 👍🏽 mixns:key.path"],"ok":"I confirm this customer agreed to receive a text from emoji 👍🏽 mixns:key.path asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["./x/**/*.jsontrailing."],"ok":"I confirm this customer agreed to receive a text from ./x/**/*.jsontrailing. asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["étab\tseparated"],"ok":"I confirm this customer agreed to receive a text from étab separated asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["hello worldé"],"ok":"I confirm this customer agreed to receive a text from hello worldé asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["straßeHello World"],"ok":"I confirm this customer agreed to receive a text from straßeHello World asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["tab\tseparated{name} has {count} items"],"ok":"I confirm this customer agreed to receive a text from tab separated{name} has {count asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["abckey_name-1"],"ok":"I confirm this customer agreed to receive a text from abckey_name-1 asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["日本語のテキストünïcödé"],"ok":"I confirm this customer agreed to receive a text from 日本語のテキストünïcödé asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["😀abc"],"ok":"I confirm this customer agreed to receive a text from 😀abc asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["line1\nline2straße"],"ok":"I confirm this customer agreed to receive a text from line1 line2straße asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["straßeΣΊΣΥΦΟΣ"],"ok":"I confirm this customer agreed to receive a text from straßeΣΊΣΥΦΟΣ asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["tab\tseparatedΣΊΣΥΦΟΣ"],"ok":"I confirm this customer agreed to receive a text from tab separatedΣΊΣΥΦΟΣ asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["  padded  ﻿bom"],"ok":"I confirm this customer agreed to receive a text from padded bom asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["./x/**/*.json{name} has {count} items"],"ok":"I confirm this customer agreed to receive a text from ./x/**/*.json{name} has {count asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["﻿bomtrailing."],"ok":"I confirm this customer agreed to receive a text from bomtrailing. asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["ans:key.path"],"ok":"I confirm this customer agreed to receive a text from ans:key.path asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["日本語のテキストtrailing."],"ok":"I confirm this customer agreed to receive a text from 日本語のテキストtrailing. asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["abstraße"],"ok":"I confirm this customer agreed to receive a text from abstraße asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":[".leading{name} has {count} items"],"ok":"I confirm this customer agreed to receive a text from .leading{name} has {count} ite asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["trailing../x/**/*.json"],"ok":"I confirm this customer agreed to receive a text from trailing../x/**/*.json asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":[":.leading"],"ok":"I confirm this customer agreed to receive a text from :.leading asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["a:b:c  padded  "],"ok":"I confirm this customer agreed to receive a text from a:b:c padded asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["İstanbulΣΊΣΥΦΟΣ"],"ok":"I confirm this customer agreed to receive a text from İstanbulΣΊΣΥΦΟΣ asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["key_name-1ab"],"ok":"I confirm this customer agreed to receive a text from key_name-1ab asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["tab\tseparatedsrc/a/b.ts"],"ok":"I confirm this customer agreed to receive a text from tab separatedsrc/a/b.ts asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["trailing.ab"],"ok":"I confirm this customer agreed to receive a text from trailing.ab asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["Hello Worlda:b:c"],"ok":"I confirm this customer agreed to receive a text from Hello Worlda:b:c asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["key_name-1a..b"],"ok":"I confirm this customer agreed to receive a text from key_name-1a..b asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["a..bemoji 👍🏽 mix"],"ok":"I confirm this customer agreed to receive a text from a..bemoji 👍🏽 mix asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["😀a:b:c"],"ok":"I confirm this customer agreed to receive a text from 😀a:b:c asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["﻿bom日本語のテキスト"],"ok":"I confirm this customer agreed to receive a text from bom日本語のテキスト asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["a..bünïcödé"],"ok":"I confirm this customer agreed to receive a text from a..bünïcödé asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["a:b:c日本語のテキスト"],"ok":"I confirm this customer agreed to receive a text from a:b:c日本語のテキスト asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["  padded  emoji 👍🏽 mix"],"ok":"I confirm this customer agreed to receive a text from padded emoji 👍🏽 mix asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["abcstraße"],"ok":"I confirm this customer agreed to receive a text from abcstraße asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["日本語のテキストΣΊΣΥΦΟΣ"],"ok":"I confirm this customer agreed to receive a text from 日本語のテキストΣΊΣΥΦΟΣ asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["emoji 👍🏽 mixHELLO"],"ok":"I confirm this customer agreed to receive a text from emoji 👍🏽 mixHELLO asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["  padded  a:b:c"],"ok":"I confirm this customer agreed to receive a text from padded a:b:c asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["a.b.cΣΊΣΥΦΟΣ"],"ok":"I confirm this customer agreed to receive a text from a.b.cΣΊΣΥΦΟΣ asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["😀a"],"ok":"I confirm this customer agreed to receive a text from 😀a asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["ünïcödéabc"],"ok":"I confirm this customer agreed to receive a text from ünïcödéabc asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["hello worlda.b.c"],"ok":"I confirm this customer agreed to receive a text from hello worlda.b.c asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["ünïcödétab\tseparated"],"ok":"I confirm this customer agreed to receive a text from ünïcödétab separated asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["éa..b"],"ok":"I confirm this customer agreed to receive a text from éa..b asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["trailing.İstanbul"],"ok":"I confirm this customer agreed to receive a text from trailing.İstanbul asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["abca😀b😀c"],"ok":"I confirm this customer agreed to receive a text from abca😀b😀c asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["hello worldsrc/a/b.ts"],"ok":"I confirm this customer agreed to receive a text from hello worldsrc/a/b.ts asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["a😀b😀c:"],"ok":"I confirm this customer agreed to receive a text from a😀b😀c: asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["a..bHELLO"],"ok":"I confirm this customer agreed to receive a text from a..bHELLO asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["﻿bomemoji 👍🏽 mix"],"ok":"I confirm this customer agreed to receive a text from bomemoji 👍🏽 mix asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["ΣΊΣΥΦΟΣünïcödé"],"ok":"I confirm this customer agreed to receive a text from ΣΊΣΥΦΟΣünïcödé asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["ünïcödéa😀b😀c"],"ok":"I confirm this customer agreed to receive a text from ünïcödéa😀b😀c asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["a😀b😀cstraße"],"ok":"I confirm this customer agreed to receive a text from a😀b😀cstraße asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["日本語のテキストemoji 👍🏽 mix"],"ok":"I confirm this customer agreed to receive a text from 日本語のテキストemoji 👍🏽 mix asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["{name} has {count} itemstrailing."],"ok":"I confirm this customer agreed to receive a text from {name} has {count} itemstraili asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["ünïcödé{name} has {count} items"],"ok":"I confirm this customer agreed to receive a text from ünïcödé{name} has {count} item asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["a..bİstanbul"],"ok":"I confirm this customer agreed to receive a text from a..bİstanbul asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["Hello Worldkey_name-1"],"ok":"I confirm this customer agreed to receive a text from Hello Worldkey_name-1 asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["éa"],"ok":"I confirm this customer agreed to receive a text from éa asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["Hello Worldstraße"],"ok":"I confirm this customer agreed to receive a text from Hello Worldstraße asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["aba:b:c"],"ok":"I confirm this customer agreed to receive a text from aba:b:c asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["  padded  ΣΊΣΥΦΟΣ"],"ok":"I confirm this customer agreed to receive a text from padded ΣΊΣΥΦΟΣ asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["{name} has {count} itemsé"],"ok":"I confirm this customer agreed to receive a text from {name} has {count} itemsé asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["astraße"],"ok":"I confirm this customer agreed to receive a text from astraße asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["abc😀"],"ok":"I confirm this customer agreed to receive a text from abc😀 asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["aa..b"],"ok":"I confirm this customer agreed to receive a text from aa..b asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["a.b.csrc/a/b.ts"],"ok":"I confirm this customer agreed to receive a text from a.b.csrc/a/b.ts asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["héllo wörld"],"ok":"I confirm this customer agreed to receive a text from héllo wörld asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["👍🏽 thumbs"],"ok":"I confirm this customer agreed to receive a text from 👍🏽 thumbs asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["日本語"],"ok":"I confirm this customer agreed to receive a text from 日本語 asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["ılık ırmak"],"ok":"I confirm this customer agreed to receive a text from ılık ırmak asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["👨‍👩‍👧 family"],"ok":"I confirm this customer agreed to receive a text from 👨‍👩‍👧 family asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["a b"],"ok":"I confirm this customer agreed to receive a text from a b asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["a😀b"],"ok":"I confirm this customer agreed to receive a text from a😀b asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["a²b x½ y①"],"ok":"I confirm this customer agreed to receive a text from a²b x½ y① asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["aⅠb Ⅻ"],"ok":"I confirm this customer agreed to receive a text from aⅠb Ⅻ asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["a𐐀b 𝐀bc"],"ok":"I confirm this customer agreed to receive a text from a𐐀b 𝐀bc asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["कि ٣٤"],"ok":"I confirm this customer agreed to receive a text from कि ٣٤ asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["Iı İi"],"ok":"I confirm this customer agreed to receive a text from Iı İi asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["K K k"],"ok":"I confirm this customer agreed to receive a text from K K k asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["ſ s S"],"ok":"I confirm this customer agreed to receive a text from ſ s S asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["x‍y 👨‍👩‍👧"],"ok":"I confirm this customer agreed to receive a text from x‍y 👨‍👩‍👧 asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["a b c　d"],"ok":"I confirm this customer agreed to receive a text from a b c d asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["١٢٣ ٤٥"],"ok":"I confirm this customer agreed to receive a text from ١٢٣ ٤٥ asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["𝟘𝟙 ²³"],"ok":"I confirm this customer agreed to receive a text from 𝟘𝟙 ²³ asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["snake_case foo-bar o'neil"],"ok":"I confirm this customer agreed to receive a text from snake_case foo-bar o'neil asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["ǅungla Ǆ"],"ok":"I confirm this customer agreed to receive a text from ǅungla Ǆ asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["one\r\ntwo threefour"],"ok":"I confirm this customer agreed to receive a text from one two three four asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["café café"],"ok":"I confirm this customer agreed to receive a text from café café asking about their visit.","post":true}
+{"fn":"consentAttestationText","args":["ΣΑΣ σας ς"],"ok":"I confirm this customer agreed to receive a text from ΣΑΣ σας ς asking about their visit.","post":true}
+{"fn":"senderName","args":["Ana Rodríguez"],"ok":"Ana Rodríguez","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":1}}
+{"fn":"consentAttestationText","args":["Ana Rodríguez"],"ok":"I confirm this customer agreed to receive a text from Ana Rodríguez asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":2}}
+{"fn":"senderName","args":["  ana   rodríguez "],"ok":"ana rodríguez","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":3}}
+{"fn":"consentAttestationText","args":["  ana   rodríguez "],"ok":"I confirm this customer agreed to receive a text from ana rodríguez asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":4}}
+{"fn":"senderName","args":["Zoë"],"ok":"Zoë","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":5}}
+{"fn":"consentAttestationText","args":["Zoë"],"ok":"I confirm this customer agreed to receive a text from Zoë asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":6}}
+{"fn":"senderName","args":["Jean-Luc Picard"],"ok":"Jean-Luc Picard","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":7}}
+{"fn":"consentAttestationText","args":["Jean-Luc Picard"],"ok":"I confirm this customer agreed to receive a text from Jean-Luc Picard asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":8}}
+{"fn":"senderName","args":["O'Brien"],"ok":"O'Brien","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":9}}
+{"fn":"consentAttestationText","args":["O'Brien"],"ok":"I confirm this customer agreed to receive a text from O'Brien asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":10}}
+{"fn":"senderName","args":["李 小龍"],"ok":"李 小龍","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":11}}
+{"fn":"consentAttestationText","args":["李 小龍"],"ok":"I confirm this customer agreed to receive a text from 李 小龍 asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":12}}
+{"fn":"senderName","args":["😀 Smiley Face"],"ok":"😀 Smiley Face","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":13}}
+{"fn":"consentAttestationText","args":["😀 Smiley Face"],"ok":"I confirm this customer agreed to receive a text from 😀 Smiley Face asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":14}}
+{"fn":"senderName","args":["Ana\u0000Rod"],"ok":"Ana Rod","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":15}}
+{"fn":"consentAttestationText","args":["Ana\u0000Rod"],"ok":"I confirm this customer agreed to receive a text from Ana Rod asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":16}}
+{"fn":"senderName","args":["Ana\tR\nX"],"ok":"Ana R X","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":17}}
+{"fn":"consentAttestationText","args":["Ana\tR\nX"],"ok":"I confirm this customer agreed to receive a text from Ana R X asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":18}}
+{"fn":"senderName","args":["next line"],"ok":"next line","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":19}}
+{"fn":"consentAttestationText","args":["next line"],"ok":"I confirm this customer agreed to receive a text from next line asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":20}}
+{"fn":"senderName","args":[" nbsp "],"ok":"nbsp","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":21}}
+{"fn":"consentAttestationText","args":[" nbsp "],"ok":"I confirm this customer agreed to receive a text from nbsp asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":22}}
+{"fn":"senderName","args":[" sep"],"ok":"sep","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":23}}
+{"fn":"consentAttestationText","args":[" sep"],"ok":"I confirm this customer agreed to receive a text from sep asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":24}}
+{"fn":"senderName","args":["﻿BOM name"],"ok":"BOM name","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":25}}
+{"fn":"consentAttestationText","args":["﻿BOM name"],"ok":"I confirm this customer agreed to receive a text from BOM name asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":26}}
+{"fn":"senderName","args":["xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"],"ok":"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":27}}
+{"fn":"consentAttestationText","args":["xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"],"ok":"I confirm this customer agreed to receive a text from xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":28}}
+{"fn":"senderName","args":["éééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé"],"ok":"éééééééééééééééééééééééééééééé","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":29}}
+{"fn":"consentAttestationText","args":["éééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé"],"ok":"I confirm this customer agreed to receive a text from éééééééééééééééééééééééééééééé asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":30}}
+{"fn":"senderName","args":["👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽"],"ok":"👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":31}}
+{"fn":"consentAttestationText","args":["👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽"],"ok":"I confirm this customer agreed to receive a text from 👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽👍🏽 asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":32}}
+{"fn":"senderName","args":[""],"ok":"","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":33}}
+{"fn":"consentAttestationText","args":[""],"ok":"I confirm this customer agreed to receive a text from this business asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":34}}
+{"fn":"senderName","args":["   "],"ok":"","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":35}}
+{"fn":"consentAttestationText","args":["   "],"ok":"I confirm this customer agreed to receive a text from this business asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":36}}
+{"fn":"senderName","args":["\u0007bell"],"ok":"bell","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":37}}
+{"fn":"consentAttestationText","args":["\u0007bell"],"ok":"I confirm this customer agreed to receive a text from bell asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":38}}
+{"fn":"senderName","args":["First Middle Last"],"ok":"First Middle Last","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":39}}
+{"fn":"consentAttestationText","args":["First Middle Last"],"ok":"I confirm this customer agreed to receive a text from First Middle Last asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":40}}
+{"fn":"senderName","args":["A B"],"ok":"A B","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":41}}
+{"fn":"consentAttestationText","args":["A B"],"ok":"I confirm this customer agreed to receive a text from A B asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":42}}
+{"fn":"senderName","args":["Ä"],"ok":"Ä","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":43}}
+{"fn":"consentAttestationText","args":["Ä"],"ok":"I confirm this customer agreed to receive a text from Ä asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":44}}
+{"fn":"senderName","args":["Mc Donald's Diner & Grill"],"ok":"Mc Donald's Diner & Grill","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":45}}
+{"fn":"consentAttestationText","args":["Mc Donald's Diner & Grill"],"ok":"I confirm this customer agreed to receive a text from Mc Donald's Diner & Grill asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":46}}
+{"fn":"senderName","args":["\nff  \té👍🏽👍🏽 bfñ“﻿h \u0000\t Ād’db👍🏽﻿’🇺🇸 g　f\n\n　中﻿👍🏽g\t  中﻿ f\n ’b ﻿g中ebñ\t“ ​🇺🇸👍🏽"],"ok":"ff é👍🏽👍🏽 bf ñ“ h Ād’ db👍🏽 ’ 🇺🇸","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":47}}
+{"fn":"consentAttestationText","args":["\nff  \té👍🏽👍🏽 bfñ“﻿h \u0000\t Ād’db👍🏽﻿’🇺🇸 g　f\n\n　中﻿👍🏽g\t  中﻿ f\n ’b ﻿g中ebñ\t“ ​🇺🇸👍🏽"],"ok":"I confirm this customer agreed to receive a text from ff é👍🏽👍🏽 bf ñ“ h Ād’ db👍🏽 ’ 🇺🇸 asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":48}}
+{"fn":"senderName","args":["ñ “h🇺🇸g👍🏽éh g’ 😀Ā\t€﻿﻿h\tĀ’\u0000f dfb👍🏽  中ñ🇺🇸’h“bgĀ€中h ñ“😀 “c中’’👍🏽’ ﻿ñ\t​b\u0000d​\u0000fh​gñ\tfñb’g中😀g cg“gh😀ñ 　 çg"],"ok":"ñ “ h 🇺🇸g👍🏽éh g’ 😀Ā € h Ā’ f d","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":49}}
+{"fn":"consentAttestationText","args":["ñ “h🇺🇸g👍🏽éh g’ 😀Ā\t€﻿﻿h\tĀ’\u0000f dfb👍🏽  中ñ🇺🇸’h“bgĀ€中h ñ“😀 “c中’’👍🏽’ ﻿ñ\t​b\u0000d​\u0000fh​gñ\tfñb’g中😀g cg“gh😀ñ 　 çg"],"ok":"I confirm this customer agreed to receive a text from ñ “ h 🇺🇸g👍🏽éh g’ 😀Ā € h Ā’ f d asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":50}}
+{"fn":"senderName","args":["€\tbé​ ﻿é　🇺🇸\u0000dñf“\tf﻿c\t\u0000\u0000cçb\n\u0000\t​’\ta　 ç h ’😀中\t\tc🇺🇸\n中　 bĀ🇺🇸🇺🇸\n\nd fa\ncé hçé“  c　🇺🇸Āeñ﻿ 中e  😀€\u0000’\u0000d ﻿Ād’’bfeh\u0000﻿​ç “€eb\nffa\t dña\ngéb​h\t﻿"],"ok":"€ bé​ é 🇺🇸 dñf“ f c cçb ​’ a ç","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":51}}
+{"fn":"consentAttestationText","args":["€\tbé​ ﻿é　🇺🇸\u0000dñf“\tf﻿c\t\u0000\u0000cçb\n\u0000\t​’\ta　 ç h ’😀中\t\tc🇺🇸\n中　 bĀ🇺🇸🇺🇸\n\nd fa\ncé hçé“  c　🇺🇸Āeñ﻿ 中e  😀€\u0000’\u0000d ﻿Ād’’bfeh\u0000﻿​ç “€eb\nffa\t dña\ngéb​h\t﻿"],"ok":"I confirm this customer agreed to receive a text from € bé​ é 🇺🇸 dñf“ f c cçb ​’ a ç asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":52}}
+{"fn":"senderName","args":["👍🏽e\t中🇺🇸 eçé​Ā\u0000aç\t\u0000c🇺🇸é👍🏽 c h“fg\u0000\u0000Ā ​ ﻿ç﻿  中a€ç　db\t　\t ​﻿ 　 ñ﻿"],"ok":"👍🏽e 中🇺🇸 eçé​Ā aç c🇺🇸é👍🏽 c h“fg","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":53}}
+{"fn":"consentAttestationText","args":["👍🏽e\t中🇺🇸 eçé​Ā\u0000aç\t\u0000c🇺🇸é👍🏽 c h“fg\u0000\u0000Ā ​ ﻿ç﻿  中a€ç　db\t　\t ​﻿ 　 ñ﻿"],"ok":"I confirm this customer agreed to receive a text from 👍🏽e 中🇺🇸 eçé​Ā aç c🇺🇸é👍🏽 c h“fg asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":54}}
+{"fn":"senderName","args":["d\t中c👍🏽﻿ a\nc ĀĀ“😀a’😀g😀\n ’€e  çh🇺🇸gh\u0000ç’Ā\nbé\ndçegh 　🇺🇸“中\nff  \té👍🏽👍🏽 bfñ“﻿h \u0000\t Ād’db👍🏽﻿’🇺🇸 g　f"],"ok":"d 中c👍🏽 a c ĀĀ“😀a’😀g😀 ’€e çh🇺🇸g","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":55}}
+{"fn":"consentAttestationText","args":["d\t中c👍🏽﻿ a\nc ĀĀ“😀a’😀g😀\n ’€e  çh🇺🇸gh\u0000ç’Ā\nbé\ndçegh 　🇺🇸“中\nff  \té👍🏽👍🏽 bfñ“﻿h \u0000\t Ād’db👍🏽﻿’🇺🇸 g　f"],"ok":"I confirm this customer agreed to receive a text from d 中c👍🏽 a c ĀĀ“😀a’😀g😀 ’€e çh🇺🇸g asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":56}}
+{"fn":"senderName","args":["\n　中﻿👍🏽g\t  中﻿ f\n ’b ﻿g中ebñ\t“ ​🇺🇸👍🏽ññ “h🇺🇸g👍🏽éh g’ 😀Ā\t€﻿﻿h\tĀ’\u0000f dfb👍🏽  中ñ🇺🇸’h“bgĀ€中h ñ“😀 “c中’’👍🏽’ ﻿ñ\t​b\u0000d​\u0000fh​gñ\tfñb’g"],"ok":"中 👍🏽g 中 f ’b g中ebñ “ ​🇺🇸👍🏽ññ “","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":57}}
+{"fn":"consentAttestationText","args":["\n　中﻿👍🏽g\t  中﻿ f\n ’b ﻿g中ebñ\t“ ​🇺🇸👍🏽ññ “h🇺🇸g👍🏽éh g’ 😀Ā\t€﻿﻿h\tĀ’\u0000f dfb👍🏽  中ñ🇺🇸’h“bgĀ€中h ñ“😀 “c中’’👍🏽’ ﻿ñ\t​b\u0000d​\u0000fh​gñ\tfñb’g"],"ok":"I confirm this customer agreed to receive a text from 中 👍🏽g 中 f ’b g中ebñ “ ​🇺🇸👍🏽ññ “ asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":58}}
+{"fn":"senderName","args":["😀g cg“gh😀ñ 　 çg €\tbé​ ﻿é　🇺🇸\u0000dñf“\tf﻿c\t\u0000\u0000cçb\n\u0000\t​’\ta　 ç h ’😀中\t\tc🇺🇸\n中　 b"],"ok":"😀g c g“gh😀ñ çg € bé​ é 🇺🇸 dñf“","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":59}}
+{"fn":"consentAttestationText","args":["😀g cg“gh😀ñ 　 çg €\tbé​ ﻿é　🇺🇸\u0000dñf“\tf﻿c\t\u0000\u0000cçb\n\u0000\t​’\ta　 ç h ’😀中\t\tc🇺🇸\n中　 b"],"ok":"I confirm this customer agreed to receive a text from 😀g c g“gh😀ñ çg € bé​ é 🇺🇸 dñf“ asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":60}}
+{"fn":"senderName","args":["🇺🇸🇺🇸\n\nd fa\ncé hçé“  c　🇺🇸Āeñ﻿ 中e  😀€\u0000’\u0000d ﻿Ād’’bfeh\u0000﻿​ç “€eb\nffa\t dña\ngéb​h\t﻿😀👍🏽e"],"ok":"🇺🇸🇺🇸 d fa cé hç é“ c 🇺🇸Āeñ 中e","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":61}}
+{"fn":"consentAttestationText","args":["🇺🇸🇺🇸\n\nd fa\ncé hçé“  c　🇺🇸Āeñ﻿ 中e  😀€\u0000’\u0000d ﻿Ād’’bfeh\u0000﻿​ç “€eb\nffa\t dña\ngéb​h\t﻿😀👍🏽e"],"ok":"I confirm this customer agreed to receive a text from 🇺🇸🇺🇸 d fa cé hç é“ c 🇺🇸Āeñ 中e asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":62}}
+{"fn":"senderName","args":["中🇺🇸 eçé​Ā\u0000aç\t\u0000c🇺🇸é👍🏽 c h“fg\u0000\u0000Ā ​ ﻿ç﻿  中a€ç　db\t　\t ​﻿ 　 ñ﻿﻿d\t中c👍🏽﻿ a\nc ĀĀ“😀a’😀g😀\n ’€e  çh🇺🇸gh\u0000ç’Ā\nbé\ndçegh 　🇺🇸“中"],"ok":"中🇺🇸 eçé​Ā aç c🇺🇸é👍🏽 c h“fg Ā ​","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":63}}
+{"fn":"consentAttestationText","args":["中🇺🇸 eçé​Ā\u0000aç\t\u0000c🇺🇸é👍🏽 c h“fg\u0000\u0000Ā ​ ﻿ç﻿  中a€ç　db\t　\t ​﻿ 　 ñ﻿﻿d\t中c👍🏽﻿ a\nc ĀĀ“😀a’😀g😀\n ’€e  çh🇺🇸gh\u0000ç’Ā\nbé\ndçegh 　🇺🇸“中"],"ok":"I confirm this customer agreed to receive a text from 中🇺🇸 eçé​Ā aç c🇺🇸é👍🏽 c h“fg Ā ​ asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":64}}
+{"fn":"senderName","args":["ff  \té👍🏽👍🏽 bfñ“﻿h \u0000\t Ād’db👍🏽﻿’🇺🇸 g　f\n\n　中﻿👍🏽g\t  中﻿ f\n ’b ﻿g中ebñ\t“ ​🇺🇸👍🏽ññ “h🇺🇸g👍🏽éh g’ 😀Ā\t€﻿﻿h\tĀ’\u0000f dfb👍🏽  中ñ🇺🇸’h“bgĀ€中"],"ok":"ff é👍🏽👍🏽 bf ñ“ h Ād’ db👍🏽 ’ 🇺🇸","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":65}}
+{"fn":"consentAttestationText","args":["ff  \té👍🏽👍🏽 bfñ“﻿h \u0000\t Ād’db👍🏽﻿’🇺🇸 g　f\n\n　中﻿👍🏽g\t  中﻿ f\n ’b ﻿g中ebñ\t“ ​🇺🇸👍🏽ññ “h🇺🇸g👍🏽éh g’ 😀Ā\t€﻿﻿h\tĀ’\u0000f dfb👍🏽  中ñ🇺🇸’h“bgĀ€中"],"ok":"I confirm this customer agreed to receive a text from ff é👍🏽👍🏽 bf ñ“ h Ād’ db👍🏽 ’ 🇺🇸 asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":66}}
+{"fn":"senderName","args":[" ñ“😀 “c中’’👍🏽’ ﻿ñ\t​b\u0000d​\u0000fh​gñ\tf"],"ok":"ñ“ 😀 “c中’ ’👍🏽’ ñ ​b d​ fh ​gñ","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":67}}
+{"fn":"consentAttestationText","args":[" ñ“😀 “c中’’👍🏽’ ﻿ñ\t​b\u0000d​\u0000fh​gñ\tf"],"ok":"I confirm this customer agreed to receive a text from ñ“ 😀 “c中’ ’👍🏽’ ñ ​b d​ fh ​gñ asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":68}}
+{"fn":"senderName","args":["b’g中😀g cg“gh😀ñ 　 çg €\tbé​ ﻿é　🇺🇸\u0000dñf“\tf﻿c\t\u0000\u0000cçb\n\u0000\t​’\ta　 ç h ’😀中\t\tc🇺🇸\n中　 bĀ🇺🇸🇺🇸\n\nd fa\ncé hçé“  c　🇺🇸Āeñ﻿"],"ok":"b’g中😀g c g“gh😀ñ çg € bé​ é 🇺🇸","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":69}}
+{"fn":"consentAttestationText","args":["b’g中😀g cg“gh😀ñ 　 çg €\tbé​ ﻿é　🇺🇸\u0000dñf“\tf﻿c\t\u0000\u0000cçb\n\u0000\t​’\ta　 ç h ’😀中\t\tc🇺🇸\n中　 bĀ🇺🇸🇺🇸\n\nd fa\ncé hçé“  c　🇺🇸Āeñ﻿"],"ok":"I confirm this customer agreed to receive a text from b’g中😀g c g“gh😀ñ çg € bé​ é 🇺🇸 asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":70}}
+{"fn":"senderName","args":["中e  😀€\u0000’\u0000d ﻿Ād’’bfeh\u0000﻿​ç “€eb\nffa\t dña\n"],"ok":"中e 😀€ ’ d Ād’’bfeh ​ç “€eb ffa","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":71}}
+{"fn":"consentAttestationText","args":["中e  😀€\u0000’\u0000d ﻿Ād’’bfeh\u0000﻿​ç “€eb\nffa\t dña\n"],"ok":"I confirm this customer agreed to receive a text from 中e 😀€ ’ d Ād’’bfeh ​ç “€eb ffa asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":72}}
+{"fn":"senderName","args":["éb​h\t﻿😀👍🏽e\t中🇺🇸 eçé​Ā\u0000aç\t\u0000c🇺🇸é👍🏽"],"ok":"éb​ h 😀👍🏽e 中🇺🇸 eçé​Ā aç c🇺🇸é👍🏽","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":73}}
+{"fn":"consentAttestationText","args":["éb​h\t﻿😀👍🏽e\t中🇺🇸 eçé​Ā\u0000aç\t\u0000c🇺🇸é👍🏽"],"ok":"I confirm this customer agreed to receive a text from éb​ h 😀👍🏽e 中🇺🇸 eçé​Ā aç c🇺🇸é👍🏽 asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":74}}
+{"fn":"senderName","args":["c h“fg\u0000\u0000Ā ​ ﻿ç﻿  中a€ç　db\t　\t ​﻿ 　 ñ﻿﻿d\t中c👍🏽﻿ a\nc ĀĀ“😀a’😀g😀\n ’€e  çh🇺🇸gh\u0000ç’Ā\nbé\ndçegh 　🇺🇸“中\nff  \té👍🏽👍🏽 bfñ“﻿h \u0000\t Ād’db👍🏽﻿’🇺🇸 g　f\n\n　中﻿"],"ok":"c h“fg Ā ​ ç 中a€ç db ​ ñ d 中c👍","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":75}}
+{"fn":"consentAttestationText","args":["c h“fg\u0000\u0000Ā ​ ﻿ç﻿  中a€ç　db\t　\t ​﻿ 　 ñ﻿﻿d\t中c👍🏽﻿ a\nc ĀĀ“😀a’😀g😀\n ’€e  çh🇺🇸gh\u0000ç’Ā\nbé\ndçegh 　🇺🇸“中\nff  \té👍🏽👍🏽 bfñ“﻿h \u0000\t Ād’db👍🏽﻿’🇺🇸 g　f\n\n　中﻿"],"ok":"I confirm this customer agreed to receive a text from c h“fg Ā ​ ç 中a€ç db ​ ñ d 中c👍 asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":76}}
+{"fn":"senderName","args":["g\t  中﻿ f\n ’b ﻿g中ebñ\t“ ​🇺🇸👍🏽ññ “h🇺🇸g👍🏽éh g’ 😀Ā\t€﻿﻿h\tĀ’\u0000f dfb👍🏽  中ñ🇺🇸"],"ok":"g 中 f ’b g中ebñ “ ​🇺🇸👍🏽ññ “ h 🇺","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":77}}
+{"fn":"consentAttestationText","args":["g\t  中﻿ f\n ’b ﻿g中ebñ\t“ ​🇺🇸👍🏽ññ “h🇺🇸g👍🏽éh g’ 😀Ā\t€﻿﻿h\tĀ’\u0000f dfb👍🏽  中ñ🇺🇸"],"ok":"I confirm this customer agreed to receive a text from g 中 f ’b g中ebñ “ ​🇺🇸👍🏽ññ “ h 🇺 asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":78}}
+{"fn":"senderName","args":["h“bgĀ€中h ñ“😀 “c中’’👍🏽’ ﻿ñ\t​b\u0000d​\u0000fh​gñ\tfñb’g中😀"],"ok":"h“bgĀ€中h ñ“ 😀 “c中’ ’👍🏽’ ñ ​b d","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":79}}
+{"fn":"consentAttestationText","args":["h“bgĀ€中h ñ“😀 “c中’’👍🏽’ ﻿ñ\t​b\u0000d​\u0000fh​gñ\tfñb’g中😀"],"ok":"I confirm this customer agreed to receive a text from h“bgĀ€中h ñ“ 😀 “c中’ ’👍🏽’ ñ ​b d asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":80}}
+{"fn":"senderName","args":[" cg“gh😀ñ 　 çg €\tbé​ ﻿é　🇺🇸\u0000dñf"],"ok":"c g“gh😀ñ çg € bé​ é 🇺🇸 dñf","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":81}}
+{"fn":"consentAttestationText","args":[" cg“gh😀ñ 　 çg €\tbé​ ﻿é　🇺🇸\u0000dñf"],"ok":"I confirm this customer agreed to receive a text from c g“gh😀ñ çg € bé​ é 🇺🇸 dñf asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":82}}
+{"fn":"senderName","args":["\tf﻿c\t\u0000\u0000cçb\n\u0000\t​’\ta　 ç h ’😀中\t\tc🇺🇸\n中　 bĀ🇺🇸🇺🇸\n\nd fa\ncé hç"],"ok":"f c cçb ​’ a ç h ’😀中 c🇺🇸 中 bĀ🇺","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":83}}
+{"fn":"consentAttestationText","args":["\tf﻿c\t\u0000\u0000cçb\n\u0000\t​’\ta　 ç h ’😀中\t\tc🇺🇸\n中　 bĀ🇺🇸🇺🇸\n\nd fa\ncé hç"],"ok":"I confirm this customer agreed to receive a text from f c cçb ​’ a ç h ’😀中 c🇺🇸 中 bĀ🇺 asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":84}}
+{"fn":"senderName","args":["é“  c　🇺🇸Āeñ﻿ 中e  😀€\u0000’\u0000d ﻿Ād’’bfeh\u0000﻿​ç “€eb\nffa\t dña\ngéb​h\t﻿😀👍🏽e\t中🇺🇸 eçé​Ā\u0000aç\t\u0000c🇺🇸é👍🏽 c h“fg\u0000\u0000Ā ​ ﻿ç﻿  中a€ç　db\t　\t ​﻿ 　 ñ﻿﻿d\t中c👍🏽﻿ "],"ok":"é“ c 🇺🇸Āeñ 中e 😀€ ’ d Ād’’bfeh","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":85}}
+{"fn":"consentAttestationText","args":["é“  c　🇺🇸Āeñ﻿ 中e  😀€\u0000’\u0000d ﻿Ād’’bfeh\u0000﻿​ç “€eb\nffa\t dña\ngéb​h\t﻿😀👍🏽e\t中🇺🇸 eçé​Ā\u0000aç\t\u0000c🇺🇸é👍🏽 c h“fg\u0000\u0000Ā ​ ﻿ç﻿  中a€ç　db\t　\t ​﻿ 　 ñ﻿﻿d\t中c👍🏽﻿ "],"ok":"I confirm this customer agreed to receive a text from é“ c 🇺🇸Āeñ 中e 😀€ ’ d Ād’’bfeh asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":86}}
+{"fn":"senderName","args":["\nc"],"ok":"c","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":87}}
+{"fn":"consentAttestationText","args":["\nc"],"ok":"I confirm this customer agreed to receive a text from c asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":88}}
+{"fn":"senderName","args":["ĀĀ“😀a’😀g😀\n ’€e  çh🇺🇸gh\u0000ç’Ā\nbé\ndçegh 　🇺🇸“中"],"ok":"ĀĀ“😀a’😀g😀 ’€e çh🇺🇸gh ç’Ā bé dç","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":89}}
+{"fn":"consentAttestationText","args":["ĀĀ“😀a’😀g😀\n ’€e  çh🇺🇸gh\u0000ç’Ā\nbé\ndçegh 　🇺🇸“中"],"ok":"I confirm this customer agreed to receive a text from ĀĀ“😀a’😀g😀 ’€e çh🇺🇸gh ç’Ā bé dç asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":90}}
+{"fn":"senderName","args":["ff  \té👍🏽👍🏽 bfñ“﻿h \u0000\t Ād’db👍🏽﻿’🇺🇸 g　f\n\n　中﻿👍🏽g\t  中﻿ f\n ’b ﻿g中ebñ\t“ ​🇺🇸👍🏽ññ “h🇺🇸g👍🏽éh g’ 😀Ā\t€﻿﻿h\tĀ’\u0000f dfb👍🏽  中ñ🇺🇸’h“bgĀ€中"],"ok":"ff é👍🏽👍🏽 bf ñ“ h Ād’ db👍🏽 ’ 🇺🇸","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":91}}
+{"fn":"consentAttestationText","args":["ff  \té👍🏽👍🏽 bfñ“﻿h \u0000\t Ād’db👍🏽﻿’🇺🇸 g　f\n\n　中﻿👍🏽g\t  中﻿ f\n ’b ﻿g中ebñ\t“ ​🇺🇸👍🏽ññ “h🇺🇸g👍🏽éh g’ 😀Ā\t€﻿﻿h\tĀ’\u0000f dfb👍🏽  中ñ🇺🇸’h“bgĀ€中"],"ok":"I confirm this customer agreed to receive a text from ff é👍🏽👍🏽 bf ñ“ h Ād’ db👍🏽 ’ 🇺🇸 asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":92}}
+{"fn":"senderName","args":[" ñ“😀 “c中’’👍🏽’ ﻿ñ\t​b\u0000d​\u0000fh​gñ\tf"],"ok":"ñ“ 😀 “c中’ ’👍🏽’ ñ ​b d​ fh ​gñ","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":93}}
+{"fn":"consentAttestationText","args":[" ñ“😀 “c中’’👍🏽’ ﻿ñ\t​b\u0000d​\u0000fh​gñ\tf"],"ok":"I confirm this customer agreed to receive a text from ñ“ 😀 “c中’ ’👍🏽’ ñ ​b d​ fh ​gñ asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":94}}
+{"fn":"senderName","args":["b’g中😀g cg“gh😀ñ 　 çg €\tbé​ ﻿é　🇺🇸\u0000dñf“\tf﻿c\t\u0000\u0000cçb\n\u0000\t​’\ta　 ç h ’😀中\t\tc🇺🇸\n中　 bĀ🇺🇸🇺🇸\n\nd fa\ncé hçé“  c　🇺🇸Āeñ﻿"],"ok":"b’g中😀g c g“gh😀ñ çg € bé​ é 🇺🇸","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":95}}
+{"fn":"consentAttestationText","args":["b’g中😀g cg“gh😀ñ 　 çg €\tbé​ ﻿é　🇺🇸\u0000dñf“\tf﻿c\t\u0000\u0000cçb\n\u0000\t​’\ta　 ç h ’😀中\t\tc🇺🇸\n中　 bĀ🇺🇸🇺🇸\n\nd fa\ncé hçé“  c　🇺🇸Āeñ﻿"],"ok":"I confirm this customer agreed to receive a text from b’g中😀g c g“gh😀ñ çg € bé​ é 🇺🇸 asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":96}}
+{"fn":"senderName","args":["中e  😀€\u0000’\u0000d ﻿Ād’’bfeh\u0000﻿​ç “€eb\nffa\t dña\n"],"ok":"中e 😀€ ’ d Ād’’bfeh ​ç “€eb ffa","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":97}}
+{"fn":"consentAttestationText","args":["中e  😀€\u0000’\u0000d ﻿Ād’’bfeh\u0000﻿​ç “€eb\nffa\t dña\n"],"ok":"I confirm this customer agreed to receive a text from 中e 😀€ ’ d Ād’’bfeh ​ç “€eb ffa asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":98}}
+{"fn":"senderName","args":["éb​h\t﻿😀👍🏽e\t中🇺🇸 eçé​Ā\u0000aç\t\u0000c🇺🇸é👍🏽"],"ok":"éb​ h 😀👍🏽e 中🇺🇸 eçé​Ā aç c🇺🇸é👍🏽","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":99}}
+{"fn":"consentAttestationText","args":["éb​h\t﻿😀👍🏽e\t中🇺🇸 eçé​Ā\u0000aç\t\u0000c🇺🇸é👍🏽"],"ok":"I confirm this customer agreed to receive a text from éb​ h 😀👍🏽e 中🇺🇸 eçé​Ā aç c🇺🇸é👍🏽 asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":100}}
+{"fn":"senderName","args":["c h“fg\u0000\u0000Ā ​ ﻿ç﻿  中a€ç　db\t　\t ​﻿ 　 ñ﻿﻿d\t中c👍🏽﻿ a\nc ĀĀ“😀a’😀g😀\n ’€e  çh🇺🇸gh\u0000ç’Ā\nbé\ndçegh 　🇺🇸“中\nff  \té👍🏽👍🏽 bfñ“﻿h \u0000\t Ād’db👍🏽﻿’🇺🇸 g　f\n\n　中﻿"],"ok":"c h“fg Ā ​ ç 中a€ç db ​ ñ d 中c👍","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":101}}
+{"fn":"consentAttestationText","args":["c h“fg\u0000\u0000Ā ​ ﻿ç﻿  中a€ç　db\t　\t ​﻿ 　 ñ﻿﻿d\t中c👍🏽﻿ a\nc ĀĀ“😀a’😀g😀\n ’€e  çh🇺🇸gh\u0000ç’Ā\nbé\ndçegh 　🇺🇸“中\nff  \té👍🏽👍🏽 bfñ“﻿h \u0000\t Ād’db👍🏽﻿’🇺🇸 g　f\n\n　中﻿"],"ok":"I confirm this customer agreed to receive a text from c h“fg Ā ​ ç 中a€ç db ​ ñ d 中c👍 asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":102}}
+{"fn":"senderName","args":["g\t  中﻿ f\n ’b ﻿g中ebñ\t“ ​🇺🇸👍🏽ññ “h🇺🇸g👍🏽éh g’ 😀Ā\t€﻿﻿h\tĀ’\u0000f dfb👍🏽  中ñ🇺🇸"],"ok":"g 中 f ’b g中ebñ “ ​🇺🇸👍🏽ññ “ h 🇺","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":103}}
+{"fn":"consentAttestationText","args":["g\t  中﻿ f\n ’b ﻿g中ebñ\t“ ​🇺🇸👍🏽ññ “h🇺🇸g👍🏽éh g’ 😀Ā\t€﻿﻿h\tĀ’\u0000f dfb👍🏽  中ñ🇺🇸"],"ok":"I confirm this customer agreed to receive a text from g 中 f ’b g中ebñ “ ​🇺🇸👍🏽ññ “ h 🇺 asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":104}}
+{"fn":"senderName","args":["h“bgĀ€中h ñ“😀 “c中’’👍🏽’ ﻿ñ\t​b\u0000d​\u0000fh​gñ\tfñb’g中😀"],"ok":"h“bgĀ€中h ñ“ 😀 “c中’ ’👍🏽’ ñ ​b d","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":105}}
+{"fn":"consentAttestationText","args":["h“bgĀ€中h ñ“😀 “c中’’👍🏽’ ﻿ñ\t​b\u0000d​\u0000fh​gñ\tfñb’g中😀"],"ok":"I confirm this customer agreed to receive a text from h“bgĀ€中h ñ“ 😀 “c中’ ’👍🏽’ ñ ​b d asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":106}}
+{"fn":"senderName","args":[" cg“gh😀ñ 　 çg €\tbé​ ﻿é　🇺🇸\u0000dñf"],"ok":"c g“gh😀ñ çg € bé​ é 🇺🇸 dñf","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":107}}
+{"fn":"consentAttestationText","args":[" cg“gh😀ñ 　 çg €\tbé​ ﻿é　🇺🇸\u0000dñf"],"ok":"I confirm this customer agreed to receive a text from c g“gh😀ñ çg € bé​ é 🇺🇸 dñf asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":108}}
+{"fn":"senderName","args":["\tf﻿c\t\u0000\u0000cçb\n\u0000\t​’\ta　 ç h ’😀中\t\tc🇺🇸\n中　 bĀ🇺🇸🇺🇸\n\nd fa\ncé hç"],"ok":"f c cçb ​’ a ç h ’😀中 c🇺🇸 中 bĀ🇺","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":109}}
+{"fn":"consentAttestationText","args":["\tf﻿c\t\u0000\u0000cçb\n\u0000\t​’\ta　 ç h ’😀中\t\tc🇺🇸\n中　 bĀ🇺🇸🇺🇸\n\nd fa\ncé hç"],"ok":"I confirm this customer agreed to receive a text from f c cçb ​’ a ç h ’😀中 c🇺🇸 中 bĀ🇺 asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":110}}
+{"fn":"senderName","args":["é“  c　🇺🇸Āeñ﻿ 中e  😀€\u0000’\u0000d ﻿Ād’’bfeh\u0000﻿​ç “€eb\nffa\t dña\ngéb​h\t﻿😀👍🏽e\t中🇺🇸 eçé​Ā\u0000aç\t\u0000c🇺🇸é👍🏽 c h“fg\u0000\u0000Ā ​ ﻿ç﻿  中a€ç　db\t　\t ​﻿ 　 ñ﻿﻿d\t中c👍🏽﻿ "],"ok":"é“ c 🇺🇸Āeñ 中e 😀€ ’ d Ād’’bfeh","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":111}}
+{"fn":"consentAttestationText","args":["é“  c　🇺🇸Āeñ﻿ 中e  😀€\u0000’\u0000d ﻿Ād’’bfeh\u0000﻿​ç “€eb\nffa\t dña\ngéb​h\t﻿😀👍🏽e\t中🇺🇸 eçé​Ā\u0000aç\t\u0000c🇺🇸é👍🏽 c h“fg\u0000\u0000Ā ​ ﻿ç﻿  中a€ç　db\t　\t ​﻿ 　 ñ﻿﻿d\t中c👍🏽﻿ "],"ok":"I confirm this customer agreed to receive a text from é“ c 🇺🇸Āeñ 中e 😀€ ’ d Ād’’bfeh asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":112}}
+{"fn":"senderName","args":["\nc"],"ok":"c","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":113}}
+{"fn":"consentAttestationText","args":["\nc"],"ok":"I confirm this customer agreed to receive a text from c asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":114}}
+{"fn":"senderName","args":["ĀĀ“😀a’😀g😀\n ’€e  çh🇺🇸gh\u0000ç’Ā\nbé\ndçegh 　🇺🇸“中"],"ok":"ĀĀ“😀a’😀g😀 ’€e çh🇺🇸gh ç’Ā bé dç","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":115}}
+{"fn":"consentAttestationText","args":["ĀĀ“😀a’😀g😀\n ’€e  çh🇺🇸gh\u0000ç’Ā\nbé\ndçegh 　🇺🇸“中"],"ok":"I confirm this customer agreed to receive a text from ĀĀ“😀a’😀g😀 ’€e çh🇺🇸gh ç’Ā bé dç asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":116}}
+{"fn":"senderName","args":["ff  \té👍🏽👍🏽 bfñ“﻿h \u0000\t Ād’db👍🏽﻿’🇺🇸 g　f\n\n　中﻿👍🏽g\t  中﻿ f\n ’b ﻿g中ebñ\t“ ​🇺🇸👍🏽ññ “h🇺🇸g👍🏽éh g’ 😀Ā\t€﻿﻿h\tĀ’\u0000f dfb👍🏽  中ñ🇺🇸’h“bgĀ€中"],"ok":"ff é👍🏽👍🏽 bf ñ“ h Ād’ db👍🏽 ’ 🇺🇸","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":117}}
+{"fn":"consentAttestationText","args":["ff  \té👍🏽👍🏽 bfñ“﻿h \u0000\t Ād’db👍🏽﻿’🇺🇸 g　f\n\n　中﻿👍🏽g\t  中﻿ f\n ’b ﻿g中ebñ\t“ ​🇺🇸👍🏽ññ “h🇺🇸g👍🏽éh g’ 😀Ā\t€﻿﻿h\tĀ’\u0000f dfb👍🏽  中ñ🇺🇸’h“bgĀ€中"],"ok":"I confirm this customer agreed to receive a text from ff é👍🏽👍🏽 bf ñ“ h Ād’ db👍🏽 ’ 🇺🇸 asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":118}}
+{"fn":"senderName","args":[" ñ“😀 “c中’’👍🏽’ ﻿ñ\t​b\u0000d​\u0000fh​gñ\tf"],"ok":"ñ“ 😀 “c中’ ’👍🏽’ ñ ​b d​ fh ​gñ","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":119}}
+{"fn":"consentAttestationText","args":[" ñ“😀 “c中’’👍🏽’ ﻿ñ\t​b\u0000d​\u0000fh​gñ\tf"],"ok":"I confirm this customer agreed to receive a text from ñ“ 😀 “c中’ ’👍🏽’ ñ ​b d​ fh ​gñ asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":120}}
+{"fn":"senderName","args":["b’g中😀g cg“gh😀ñ 　 çg €\tbé​ ﻿é　🇺🇸\u0000dñf“\tf﻿c\t\u0000\u0000cçb\n\u0000\t​’\ta　 ç h ’😀中\t\tc🇺🇸\n中　 bĀ🇺🇸🇺🇸\n\nd fa\ncé hçé“  c　🇺🇸Āeñ﻿"],"ok":"b’g中😀g c g“gh😀ñ çg € bé​ é 🇺🇸","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":121}}
+{"fn":"consentAttestationText","args":["b’g中😀g cg“gh😀ñ 　 çg €\tbé​ ﻿é　🇺🇸\u0000dñf“\tf﻿c\t\u0000\u0000cçb\n\u0000\t​’\ta　 ç h ’😀中\t\tc🇺🇸\n中　 bĀ🇺🇸🇺🇸\n\nd fa\ncé hçé“  c　🇺🇸Āeñ﻿"],"ok":"I confirm this customer agreed to receive a text from b’g中😀g c g“gh😀ñ çg € bé​ é 🇺🇸 asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":122}}
+{"fn":"senderName","args":["中e  😀€\u0000’\u0000d ﻿Ād’’bfeh\u0000﻿​ç “€eb\nffa\t dña\n"],"ok":"中e 😀€ ’ d Ād’’bfeh ​ç “€eb ffa","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":123}}
+{"fn":"consentAttestationText","args":["中e  😀€\u0000’\u0000d ﻿Ād’’bfeh\u0000﻿​ç “€eb\nffa\t dña\n"],"ok":"I confirm this customer agreed to receive a text from 中e 😀€ ’ d Ād’’bfeh ​ç “€eb ffa asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":124}}
+{"fn":"senderName","args":["éb​h\t﻿😀👍🏽e\t中🇺🇸 eçé​Ā\u0000aç\t\u0000c🇺🇸é👍🏽"],"ok":"éb​ h 😀👍🏽e 中🇺🇸 eçé​Ā aç c🇺🇸é👍🏽","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":125}}
+{"fn":"consentAttestationText","args":["éb​h\t﻿😀👍🏽e\t中🇺🇸 eçé​Ā\u0000aç\t\u0000c🇺🇸é👍🏽"],"ok":"I confirm this customer agreed to receive a text from éb​ h 😀👍🏽e 中🇺🇸 eçé​Ā aç c🇺🇸é👍🏽 asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":126}}
+{"fn":"senderName","args":["c h“fg\u0000\u0000Ā ​ ﻿ç﻿  中a€ç　db\t　\t ​﻿ 　 ñ﻿﻿d\t中c👍🏽﻿ a\nc ĀĀ“😀a’😀g😀\n ’€e  çh🇺🇸gh\u0000ç’Ā\nbé\ndçegh 　🇺🇸“中\nff  \té👍🏽👍🏽 bfñ“﻿h \u0000\t Ād’db👍🏽﻿’🇺🇸 g　f\n\n　中﻿"],"ok":"c h“fg Ā ​ ç 中a€ç db ​ ñ d 中c👍","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":127}}
+{"fn":"consentAttestationText","args":["c h“fg\u0000\u0000Ā ​ ﻿ç﻿  中a€ç　db\t　\t ​﻿ 　 ñ﻿﻿d\t中c👍🏽﻿ a\nc ĀĀ“😀a’😀g😀\n ’€e  çh🇺🇸gh\u0000ç’Ā\nbé\ndçegh 　🇺🇸“中\nff  \té👍🏽👍🏽 bfñ“﻿h \u0000\t Ād’db👍🏽﻿’🇺🇸 g　f\n\n　中﻿"],"ok":"I confirm this customer agreed to receive a text from c h“fg Ā ​ ç 中a€ç db ​ ñ d 中c👍 asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":128}}
+{"fn":"senderName","args":["g\t  中﻿ f\n ’b ﻿g中ebñ\t“ ​🇺🇸👍🏽ññ “h🇺🇸g👍🏽éh g’ 😀Ā\t€﻿﻿h\tĀ’\u0000f dfb👍🏽  中ñ🇺🇸"],"ok":"g 中 f ’b g中ebñ “ ​🇺🇸👍🏽ññ “ h 🇺","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":129}}
+{"fn":"consentAttestationText","args":["g\t  中﻿ f\n ’b ﻿g中ebñ\t“ ​🇺🇸👍🏽ññ “h🇺🇸g👍🏽éh g’ 😀Ā\t€﻿﻿h\tĀ’\u0000f dfb👍🏽  中ñ🇺🇸"],"ok":"I confirm this customer agreed to receive a text from g 中 f ’b g中ebñ “ ​🇺🇸👍🏽ññ “ h 🇺 asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":130}}
+{"fn":"senderName","args":["h“bgĀ€中h ñ“😀 “c中’’👍🏽’ ﻿ñ\t​b\u0000d​\u0000fh​gñ\tfñb’g中😀"],"ok":"h“bgĀ€中h ñ“ 😀 “c中’ ’👍🏽’ ñ ​b d","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":131}}
+{"fn":"consentAttestationText","args":["h“bgĀ€中h ñ“😀 “c中’’👍🏽’ ﻿ñ\t​b\u0000d​\u0000fh​gñ\tfñb’g中😀"],"ok":"I confirm this customer agreed to receive a text from h“bgĀ€中h ñ“ 😀 “c中’ ’👍🏽’ ñ ​b d asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":132}}
+{"fn":"senderName","args":[" cg“gh😀ñ 　 çg €\tbé​ ﻿é　🇺🇸\u0000dñf"],"ok":"c g“gh😀ñ çg € bé​ é 🇺🇸 dñf","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":133}}
+{"fn":"consentAttestationText","args":[" cg“gh😀ñ 　 çg €\tbé​ ﻿é　🇺🇸\u0000dñf"],"ok":"I confirm this customer agreed to receive a text from c g“gh😀ñ çg € bé​ é 🇺🇸 dñf asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":134}}
+{"fn":"senderName","args":["\tf﻿c\t\u0000\u0000cçb\n\u0000\t​’\ta　 ç h ’😀中\t\tc🇺🇸\n中　 bĀ🇺🇸🇺🇸\n\nd fa\ncé hç"],"ok":"f c cçb ​’ a ç h ’😀中 c🇺🇸 中 bĀ🇺","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":135}}
+{"fn":"consentAttestationText","args":["\tf﻿c\t\u0000\u0000cçb\n\u0000\t​’\ta　 ç h ’😀中\t\tc🇺🇸\n中　 bĀ🇺🇸🇺🇸\n\nd fa\ncé hç"],"ok":"I confirm this customer agreed to receive a text from f c cçb ​’ a ç h ’😀中 c🇺🇸 中 bĀ🇺 asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":136}}
+{"fn":"senderName","args":["é“  c　🇺🇸Āeñ﻿ 中e  😀€\u0000’\u0000d ﻿Ād’’bfeh\u0000﻿​ç “€eb\nffa\t dña\ngéb​h\t﻿😀👍🏽e\t中🇺🇸 eçé​Ā\u0000aç\t\u0000c🇺🇸é👍🏽 c h“fg\u0000\u0000Ā ​ ﻿ç﻿  中a€ç　db\t　\t ​﻿ 　 ñ﻿﻿d\t中c👍🏽﻿ "],"ok":"é“ c 🇺🇸Āeñ 中e 😀€ ’ d Ād’’bfeh","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":137}}
+{"fn":"consentAttestationText","args":["é“  c　🇺🇸Āeñ﻿ 中e  😀€\u0000’\u0000d ﻿Ād’’bfeh\u0000﻿​ç “€eb\nffa\t dña\ngéb​h\t﻿😀👍🏽e\t中🇺🇸 eçé​Ā\u0000aç\t\u0000c🇺🇸é👍🏽 c h“fg\u0000\u0000Ā ​ ﻿ç﻿  中a€ç　db\t　\t ​﻿ 　 ñ﻿﻿d\t中c👍🏽﻿ "],"ok":"I confirm this customer agreed to receive a text from é“ c 🇺🇸Āeñ 中e 😀€ ’ d Ād’’bfeh asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":138}}
+{"fn":"senderName","args":["\nc"],"ok":"c","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":139}}
+{"fn":"consentAttestationText","args":["\nc"],"ok":"I confirm this customer agreed to receive a text from c asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":140}}
+{"fn":"senderName","args":["ĀĀ“😀a’😀g😀\n ’€e  çh🇺🇸gh\u0000ç’Ā\nbé\ndçegh 　🇺🇸“中"],"ok":"ĀĀ“😀a’😀g😀 ’€e çh🇺🇸gh ç’Ā bé dç","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":141}}
+{"fn":"consentAttestationText","args":["ĀĀ“😀a’😀g😀\n ’€e  çh🇺🇸gh\u0000ç’Ā\nbé\ndçegh 　🇺🇸“中"],"ok":"I confirm this customer agreed to receive a text from ĀĀ“😀a’😀g😀 ’€e çh🇺🇸gh ç’Ā bé dç asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":142}}
+{"fn":"senderName","args":["ff  \té👍🏽👍🏽 bfñ“﻿h \u0000\t Ād’db👍🏽﻿’🇺🇸 g　f\n\n　中﻿👍🏽g\t  中﻿ f\n ’b ﻿g中ebñ\t“ ​🇺🇸👍🏽ññ “h🇺🇸g👍🏽éh g’ 😀Ā\t€﻿﻿h\tĀ’\u0000f dfb👍🏽  中ñ🇺🇸’h“bgĀ€中"],"ok":"ff é👍🏽👍🏽 bf ñ“ h Ād’ db👍🏽 ’ 🇺🇸","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":143}}
+{"fn":"consentAttestationText","args":["ff  \té👍🏽👍🏽 bfñ“﻿h \u0000\t Ād’db👍🏽﻿’🇺🇸 g　f\n\n　中﻿👍🏽g\t  中﻿ f\n ’b ﻿g中ebñ\t“ ​🇺🇸👍🏽ññ “h🇺🇸g👍🏽éh g’ 😀Ā\t€﻿﻿h\tĀ’\u0000f dfb👍🏽  中ñ🇺🇸’h“bgĀ€中"],"ok":"I confirm this customer agreed to receive a text from ff é👍🏽👍🏽 bf ñ“ h Ād’ db👍🏽 ’ 🇺🇸 asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":144}}
+{"fn":"senderName","args":[" ñ“😀 “c中’’👍🏽’ ﻿ñ\t​b\u0000d​\u0000fh​gñ\tf"],"ok":"ñ“ 😀 “c中’ ’👍🏽’ ñ ​b d​ fh ​gñ","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":145}}
+{"fn":"consentAttestationText","args":[" ñ“😀 “c中’’👍🏽’ ﻿ñ\t​b\u0000d​\u0000fh​gñ\tf"],"ok":"I confirm this customer agreed to receive a text from ñ“ 😀 “c中’ ’👍🏽’ ñ ​b d​ fh ​gñ asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":146}}
+{"fn":"senderName","args":["b’g中😀g cg“gh😀ñ 　 çg €\tbé​ ﻿é　🇺🇸\u0000dñf“\tf﻿c\t\u0000\u0000cçb\n\u0000\t​’\ta　 ç h ’😀中\t\tc🇺🇸\n中　 bĀ🇺🇸🇺🇸\n\nd fa\ncé hçé“  c　🇺🇸Āeñ﻿"],"ok":"b’g中😀g c g“gh😀ñ çg € bé​ é 🇺🇸","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":147}}
+{"fn":"consentAttestationText","args":["b’g中😀g cg“gh😀ñ 　 çg €\tbé​ ﻿é　🇺🇸\u0000dñf“\tf﻿c\t\u0000\u0000cçb\n\u0000\t​’\ta　 ç h ’😀中\t\tc🇺🇸\n中　 bĀ🇺🇸🇺🇸\n\nd fa\ncé hçé“  c　🇺🇸Āeñ﻿"],"ok":"I confirm this customer agreed to receive a text from b’g中😀g c g“gh😀ñ çg € bé​ é 🇺🇸 asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":148}}
+{"fn":"senderName","args":["中e  😀€\u0000’\u0000d ﻿Ād’’bfeh\u0000﻿​ç “€eb\nffa\t dña\n"],"ok":"中e 😀€ ’ d Ād’’bfeh ​ç “€eb ffa","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":149}}
+{"fn":"consentAttestationText","args":["中e  😀€\u0000’\u0000d ﻿Ād’’bfeh\u0000﻿​ç “€eb\nffa\t dña\n"],"ok":"I confirm this customer agreed to receive a text from 中e 😀€ ’ d Ād’’bfeh ​ç “€eb ffa asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":150}}
+{"fn":"senderName","args":["éb​h\t﻿😀👍🏽e\t中🇺🇸 eçé​Ā\u0000aç\t\u0000c🇺🇸é👍🏽"],"ok":"éb​ h 😀👍🏽e 中🇺🇸 eçé​Ā aç c🇺🇸é👍🏽","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":151}}
+{"fn":"consentAttestationText","args":["éb​h\t﻿😀👍🏽e\t中🇺🇸 eçé​Ā\u0000aç\t\u0000c🇺🇸é👍🏽"],"ok":"I confirm this customer agreed to receive a text from éb​ h 😀👍🏽e 中🇺🇸 eçé​Ā aç c🇺🇸é👍🏽 asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":152}}
+{"fn":"senderName","args":["c h“fg\u0000\u0000Ā ​ ﻿ç﻿  中a€ç　db\t　\t ​﻿ 　 ñ﻿﻿d\t中c👍🏽﻿ a\nc ĀĀ“😀a’😀g😀\n ’€e  çh🇺🇸gh\u0000ç’Ā\nbé\ndçegh 　🇺🇸“中\nff  \té👍🏽👍🏽 bfñ“﻿h \u0000\t Ād’db👍🏽﻿’🇺🇸 g　f\n\n　中﻿"],"ok":"c h“fg Ā ​ ç 中a€ç db ​ ñ d 中c👍","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":153}}
+{"fn":"consentAttestationText","args":["c h“fg\u0000\u0000Ā ​ ﻿ç﻿  中a€ç　db\t　\t ​﻿ 　 ñ﻿﻿d\t中c👍🏽﻿ a\nc ĀĀ“😀a’😀g😀\n ’€e  çh🇺🇸gh\u0000ç’Ā\nbé\ndçegh 　🇺🇸“中\nff  \té👍🏽👍🏽 bfñ“﻿h \u0000\t Ād’db👍🏽﻿’🇺🇸 g　f\n\n　中﻿"],"ok":"I confirm this customer agreed to receive a text from c h“fg Ā ​ ç 中a€ç db ​ ñ d 中c👍 asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":154}}
+{"fn":"senderName","args":["g\t  中﻿ f\n ’b ﻿g中ebñ\t“ ​🇺🇸👍🏽ññ “h🇺🇸g👍🏽éh g’ 😀Ā\t€﻿﻿h\tĀ’\u0000f dfb👍🏽  中ñ🇺🇸"],"ok":"g 中 f ’b g中ebñ “ ​🇺🇸👍🏽ññ “ h 🇺","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":155}}
+{"fn":"consentAttestationText","args":["g\t  中﻿ f\n ’b ﻿g中ebñ\t“ ​🇺🇸👍🏽ññ “h🇺🇸g👍🏽éh g’ 😀Ā\t€﻿﻿h\tĀ’\u0000f dfb👍🏽  中ñ🇺🇸"],"ok":"I confirm this customer agreed to receive a text from g 中 f ’b g中ebñ “ ​🇺🇸👍🏽ññ “ h 🇺 asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":156}}
+{"fn":"senderName","args":["h“bgĀ€中h ñ“😀 “c中’’👍🏽’ ﻿ñ\t​b\u0000d​\u0000fh​gñ\tfñb’g中😀"],"ok":"h“bgĀ€中h ñ“ 😀 “c中’ ’👍🏽’ ñ ​b d","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":157}}
+{"fn":"consentAttestationText","args":["h“bgĀ€中h ñ“😀 “c中’’👍🏽’ ﻿ñ\t​b\u0000d​\u0000fh​gñ\tfñb’g中😀"],"ok":"I confirm this customer agreed to receive a text from h“bgĀ€中h ñ“ 😀 “c中’ ’👍🏽’ ñ ​b d asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":158}}
+{"fn":"senderName","args":[" cg“gh😀ñ 　 çg €\tbé​ ﻿é　🇺🇸\u0000dñf"],"ok":"c g“gh😀ñ çg € bé​ é 🇺🇸 dñf","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":159}}
+{"fn":"consentAttestationText","args":[" cg“gh😀ñ 　 çg €\tbé​ ﻿é　🇺🇸\u0000dñf"],"ok":"I confirm this customer agreed to receive a text from c g“gh😀ñ çg € bé​ é 🇺🇸 dñf asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":160}}
+{"fn":"senderName","args":["\tf﻿c\t\u0000\u0000cçb\n\u0000\t​’\ta　 ç h ’😀中\t\tc🇺🇸\n中　 bĀ🇺🇸🇺🇸\n\nd fa\ncé hç"],"ok":"f c cçb ​’ a ç h ’😀中 c🇺🇸 中 bĀ🇺","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":161}}
+{"fn":"consentAttestationText","args":["\tf﻿c\t\u0000\u0000cçb\n\u0000\t​’\ta　 ç h ’😀中\t\tc🇺🇸\n中　 bĀ🇺🇸🇺🇸\n\nd fa\ncé hç"],"ok":"I confirm this customer agreed to receive a text from f c cçb ​’ a ç h ’😀中 c🇺🇸 中 bĀ🇺 asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":162}}
+{"fn":"senderName","args":["é“  c　🇺🇸Āeñ﻿ 中e  😀€\u0000’\u0000d ﻿Ād’’bfeh\u0000﻿​ç “€eb\nffa\t dña\ngéb​h\t﻿😀👍🏽e\t中🇺🇸 eçé​Ā\u0000aç\t\u0000c🇺🇸é👍🏽 c h“fg\u0000\u0000Ā ​ ﻿ç﻿  中a€ç　db\t　\t ​﻿ 　 ñ﻿﻿d\t中c👍🏽﻿ "],"ok":"é“ c 🇺🇸Āeñ 中e 😀€ ’ d Ād’’bfeh","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":163}}
+{"fn":"consentAttestationText","args":["é“  c　🇺🇸Āeñ﻿ 中e  😀€\u0000’\u0000d ﻿Ād’’bfeh\u0000﻿​ç “€eb\nffa\t dña\ngéb​h\t﻿😀👍🏽e\t中🇺🇸 eçé​Ā\u0000aç\t\u0000c🇺🇸é👍🏽 c h“fg\u0000\u0000Ā ​ ﻿ç﻿  中a€ç　db\t　\t ​﻿ 　 ñ﻿﻿d\t中c👍🏽﻿ "],"ok":"I confirm this customer agreed to receive a text from é“ c 🇺🇸Āeñ 中e 😀€ ’ d Ād’’bfeh asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":164}}
+{"fn":"senderName","args":["\nc"],"ok":"c","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":165}}
+{"fn":"consentAttestationText","args":["\nc"],"ok":"I confirm this customer agreed to receive a text from c asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":166}}
+{"fn":"senderName","args":["ĀĀ“😀a’😀g😀\n ’€e  çh🇺🇸gh\u0000ç’Ā\nbé\ndçegh 　🇺🇸“中"],"ok":"ĀĀ“😀a’😀g😀 ’€e çh🇺🇸gh ç’Ā bé dç","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":167}}
+{"fn":"consentAttestationText","args":["ĀĀ“😀a’😀g😀\n ’€e  çh🇺🇸gh\u0000ç’Ā\nbé\ndçegh 　🇺🇸“中"],"ok":"I confirm this customer agreed to receive a text from ĀĀ“😀a’😀g😀 ’€e çh🇺🇸gh ç’Ā bé dç asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":168}}
+{"fn":"senderName","args":["ff  \té👍🏽👍🏽 bfñ“﻿h \u0000\t Ād’db👍🏽﻿’🇺🇸 g　f\n\n　中﻿👍🏽g\t  中﻿ f\n ’b ﻿g中ebñ\t“ ​🇺🇸👍🏽ññ “h🇺🇸g👍🏽éh g’ 😀Ā\t€﻿﻿h\tĀ’\u0000f dfb👍🏽  中ñ🇺🇸’h“bgĀ€中"],"ok":"ff é👍🏽👍🏽 bf ñ“ h Ād’ db👍🏽 ’ 🇺🇸","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":169}}
+{"fn":"consentAttestationText","args":["ff  \té👍🏽👍🏽 bfñ“﻿h \u0000\t Ād’db👍🏽﻿’🇺🇸 g　f\n\n　中﻿👍🏽g\t  中﻿ f\n ’b ﻿g中ebñ\t“ ​🇺🇸👍🏽ññ “h🇺🇸g👍🏽éh g’ 😀Ā\t€﻿﻿h\tĀ’\u0000f dfb👍🏽  中ñ🇺🇸’h“bgĀ€中"],"ok":"I confirm this customer agreed to receive a text from ff é👍🏽👍🏽 bf ñ“ h Ād’ db👍🏽 ’ 🇺🇸 asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":170}}
+{"fn":"senderName","args":[" ñ“😀 “c中’’👍🏽’ ﻿ñ\t​b\u0000d​\u0000fh​gñ\tf"],"ok":"ñ“ 😀 “c中’ ’👍🏽’ ñ ​b d​ fh ​gñ","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":171}}
+{"fn":"consentAttestationText","args":[" ñ“😀 “c中’’👍🏽’ ﻿ñ\t​b\u0000d​\u0000fh​gñ\tf"],"ok":"I confirm this customer agreed to receive a text from ñ“ 😀 “c中’ ’👍🏽’ ñ ​b d​ fh ​gñ asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":172}}
+{"fn":"senderName","args":["b’g中😀g cg“gh😀ñ 　 çg €\tbé​ ﻿é　🇺🇸\u0000dñf“\tf﻿c\t\u0000\u0000cçb\n\u0000\t​’\ta　 ç h ’😀中\t\tc🇺🇸\n中　 bĀ🇺🇸🇺🇸\n\nd fa\ncé hçé“  c　🇺🇸Āeñ﻿"],"ok":"b’g中😀g c g“gh😀ñ çg € bé​ é 🇺🇸","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":173}}
+{"fn":"consentAttestationText","args":["b’g中😀g cg“gh😀ñ 　 çg €\tbé​ ﻿é　🇺🇸\u0000dñf“\tf﻿c\t\u0000\u0000cçb\n\u0000\t​’\ta　 ç h ’😀中\t\tc🇺🇸\n中　 bĀ🇺🇸🇺🇸\n\nd fa\ncé hçé“  c　🇺🇸Āeñ﻿"],"ok":"I confirm this customer agreed to receive a text from b’g中😀g c g“gh😀ñ çg € bé​ é 🇺🇸 asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":174}}
+{"fn":"senderName","args":["中e  😀€\u0000’\u0000d ﻿Ād’’bfeh\u0000﻿​ç “€eb\nffa\t dña\n"],"ok":"中e 😀€ ’ d Ād’’bfeh ​ç “€eb ffa","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":175}}
+{"fn":"consentAttestationText","args":["中e  😀€\u0000’\u0000d ﻿Ād’’bfeh\u0000﻿​ç “€eb\nffa\t dña\n"],"ok":"I confirm this customer agreed to receive a text from 中e 😀€ ’ d Ād’’bfeh ​ç “€eb ffa asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":176}}
+{"fn":"senderName","args":["éb​h\t﻿😀👍🏽e\t中🇺🇸 eçé​Ā\u0000aç\t\u0000c🇺🇸é👍🏽"],"ok":"éb​ h 😀👍🏽e 中🇺🇸 eçé​Ā aç c🇺🇸é👍🏽","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":177}}
+{"fn":"consentAttestationText","args":["éb​h\t﻿😀👍🏽e\t中🇺🇸 eçé​Ā\u0000aç\t\u0000c🇺🇸é👍🏽"],"ok":"I confirm this customer agreed to receive a text from éb​ h 😀👍🏽e 中🇺🇸 eçé​Ā aç c🇺🇸é👍🏽 asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":178}}
+{"fn":"senderName","args":["c h“fg\u0000\u0000Ā ​ ﻿ç﻿  中a€ç　db\t　\t ​﻿ 　 ñ﻿﻿d\t中c👍🏽﻿ a\nc ĀĀ“😀a’😀g😀\n ’€e  çh🇺🇸gh\u0000ç’Ā\nbé\ndçegh 　🇺🇸“中\nff  \té👍🏽👍🏽 bfñ“﻿h \u0000\t Ād’db👍🏽﻿’🇺🇸 g　f\n\n　中﻿"],"ok":"c h“fg Ā ​ ç 中a€ç db ​ ñ d 中c👍","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":179}}
+{"fn":"consentAttestationText","args":["c h“fg\u0000\u0000Ā ​ ﻿ç﻿  中a€ç　db\t　\t ​﻿ 　 ñ﻿﻿d\t中c👍🏽﻿ a\nc ĀĀ“😀a’😀g😀\n ’€e  çh🇺🇸gh\u0000ç’Ā\nbé\ndçegh 　🇺🇸“中\nff  \té👍🏽👍🏽 bfñ“﻿h \u0000\t Ād’db👍🏽﻿’🇺🇸 g　f\n\n　中﻿"],"ok":"I confirm this customer agreed to receive a text from c h“fg Ā ​ ç 中a€ç db ​ ñ d 中c👍 asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":180}}
+{"fn":"senderName","args":["g\t  中﻿ f\n ’b ﻿g中ebñ\t“ ​🇺🇸👍🏽ññ “h🇺🇸g👍🏽éh g’ 😀Ā\t€﻿﻿h\tĀ’\u0000f dfb👍🏽  中ñ🇺🇸"],"ok":"g 中 f ’b g中ebñ “ ​🇺🇸👍🏽ññ “ h 🇺","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":181}}
+{"fn":"consentAttestationText","args":["g\t  中﻿ f\n ’b ﻿g中ebñ\t“ ​🇺🇸👍🏽ññ “h🇺🇸g👍🏽éh g’ 😀Ā\t€﻿﻿h\tĀ’\u0000f dfb👍🏽  中ñ🇺🇸"],"ok":"I confirm this customer agreed to receive a text from g 中 f ’b g中ebñ “ ​🇺🇸👍🏽ññ “ h 🇺 asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":182}}
+{"fn":"senderName","args":["h“bgĀ€中h ñ“😀 “c中’’👍🏽’ ﻿ñ\t​b\u0000d​\u0000fh​gñ\tfñb’g中😀"],"ok":"h“bgĀ€中h ñ“ 😀 “c中’ ’👍🏽’ ñ ​b d","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":183}}
+{"fn":"consentAttestationText","args":["h“bgĀ€中h ñ“😀 “c中’’👍🏽’ ﻿ñ\t​b\u0000d​\u0000fh​gñ\tfñb’g中😀"],"ok":"I confirm this customer agreed to receive a text from h“bgĀ€中h ñ“ 😀 “c中’ ’👍🏽’ ñ ​b d asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":184}}
+{"fn":"senderName","args":[" cg“gh😀ñ 　 çg €\tbé​ ﻿é　🇺🇸\u0000dñf"],"ok":"c g“gh😀ñ çg € bé​ é 🇺🇸 dñf","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":185}}
+{"fn":"consentAttestationText","args":[" cg“gh😀ñ 　 çg €\tbé​ ﻿é　🇺🇸\u0000dñf"],"ok":"I confirm this customer agreed to receive a text from c g“gh😀ñ çg € bé​ é 🇺🇸 dñf asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":186}}
+{"fn":"senderName","args":["\tf﻿c\t\u0000\u0000cçb\n\u0000\t​’\ta　 ç h ’😀中\t\tc🇺🇸\n中　 bĀ🇺🇸🇺🇸\n\nd fa\ncé hç"],"ok":"f c cçb ​’ a ç h ’😀中 c🇺🇸 中 bĀ🇺","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":187}}
+{"fn":"consentAttestationText","args":["\tf﻿c\t\u0000\u0000cçb\n\u0000\t​’\ta　 ç h ’😀中\t\tc🇺🇸\n中　 bĀ🇺🇸🇺🇸\n\nd fa\ncé hç"],"ok":"I confirm this customer agreed to receive a text from f c cçb ​’ a ç h ’😀中 c🇺🇸 中 bĀ🇺 asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":188}}
+{"fn":"senderName","args":["é“  c　🇺🇸Āeñ﻿ 中e  😀€\u0000’\u0000d ﻿Ād’’bfeh\u0000﻿​ç “€eb\nffa\t dña\ngéb​h\t﻿😀👍🏽e\t中🇺🇸 eçé​Ā\u0000aç\t\u0000c🇺🇸é👍🏽 c h“fg\u0000\u0000Ā ​ ﻿ç﻿  中a€ç　db\t　\t ​﻿ 　 ñ﻿﻿d\t中c👍🏽﻿ "],"ok":"é“ c 🇺🇸Āeñ 中e 😀€ ’ d Ād’’bfeh","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":189}}
+{"fn":"consentAttestationText","args":["é“  c　🇺🇸Āeñ﻿ 中e  😀€\u0000’\u0000d ﻿Ād’’bfeh\u0000﻿​ç “€eb\nffa\t dña\ngéb​h\t﻿😀👍🏽e\t中🇺🇸 eçé​Ā\u0000aç\t\u0000c🇺🇸é👍🏽 c h“fg\u0000\u0000Ā ​ ﻿ç﻿  中a€ç　db\t　\t ​﻿ 　 ñ﻿﻿d\t中c👍🏽﻿ "],"ok":"I confirm this customer agreed to receive a text from é“ c 🇺🇸Āeñ 中e 😀€ ’ d Ād’’bfeh asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":190}}
+{"fn":"senderName","args":["\nc"],"ok":"c","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":191}}
+{"fn":"consentAttestationText","args":["\nc"],"ok":"I confirm this customer agreed to receive a text from c asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":192}}
+{"fn":"senderName","args":["ĀĀ“😀a’😀g😀\n ’€e  çh🇺🇸gh\u0000ç’Ā\nbé\ndçegh 　🇺🇸“中"],"ok":"ĀĀ“😀a’😀g😀 ’€e çh🇺🇸gh ç’Ā bé dç","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":193}}
+{"fn":"consentAttestationText","args":["ĀĀ“😀a’😀g😀\n ’€e  çh🇺🇸gh\u0000ç’Ā\nbé\ndçegh 　🇺🇸“中"],"ok":"I confirm this customer agreed to receive a text from ĀĀ“😀a’😀g😀 ’€e çh🇺🇸gh ç’Ā bé dç asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":194}}
+{"fn":"senderName","args":["ff  \té👍🏽👍🏽 bfñ“﻿h \u0000\t Ād’db👍🏽﻿’🇺🇸 g　f\n\n　中﻿👍🏽g\t  中﻿ f\n ’b ﻿g中ebñ\t“ ​🇺🇸👍🏽ññ “h🇺🇸g👍🏽éh g’ 😀Ā\t€﻿﻿h\tĀ’\u0000f dfb👍🏽  中ñ🇺🇸’h“bgĀ€中"],"ok":"ff é👍🏽👍🏽 bf ñ“ h Ād’ db👍🏽 ’ 🇺🇸","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":195}}
+{"fn":"consentAttestationText","args":["ff  \té👍🏽👍🏽 bfñ“﻿h \u0000\t Ād’db👍🏽﻿’🇺🇸 g　f\n\n　中﻿👍🏽g\t  中﻿ f\n ’b ﻿g中ebñ\t“ ​🇺🇸👍🏽ññ “h🇺🇸g👍🏽éh g’ 😀Ā\t€﻿﻿h\tĀ’\u0000f dfb👍🏽  中ñ🇺🇸’h“bgĀ€中"],"ok":"I confirm this customer agreed to receive a text from ff é👍🏽👍🏽 bf ñ“ h Ād’ db👍🏽 ’ 🇺🇸 asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":196}}
+{"fn":"senderName","args":[" ñ“😀 “c中’’👍🏽’ ﻿ñ\t​b\u0000d​\u0000fh​gñ\tf"],"ok":"ñ“ 😀 “c中’ ’👍🏽’ ñ ​b d​ fh ​gñ","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":197}}
+{"fn":"consentAttestationText","args":[" ñ“😀 “c中’’👍🏽’ ﻿ñ\t​b\u0000d​\u0000fh​gñ\tf"],"ok":"I confirm this customer agreed to receive a text from ñ“ 😀 “c中’ ’👍🏽’ ñ ​b d​ fh ​gñ asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":198}}
+{"fn":"senderName","args":["b’g中😀g cg“gh😀ñ 　 çg €\tbé​ ﻿é　🇺🇸\u0000dñf“\tf﻿c\t\u0000\u0000cçb\n\u0000\t​’\ta　 ç h ’😀中\t\tc🇺🇸\n中　 bĀ🇺🇸🇺🇸\n\nd fa\ncé hçé“  c　🇺🇸Āeñ﻿"],"ok":"b’g中😀g c g“gh😀ñ çg € bé​ é 🇺🇸","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":199}}
+{"fn":"consentAttestationText","args":["b’g中😀g cg“gh😀ñ 　 çg €\tbé​ ﻿é　🇺🇸\u0000dñf“\tf﻿c\t\u0000\u0000cçb\n\u0000\t​’\ta　 ç h ’😀中\t\tc🇺🇸\n中　 bĀ🇺🇸🇺🇸\n\nd fa\ncé hçé“  c　🇺🇸Āeñ﻿"],"ok":"I confirm this customer agreed to receive a text from b’g中😀g c g“gh😀ñ çg € bé​ é 🇺🇸 asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":200}}
+{"fn":"senderName","args":["中e  😀€\u0000’\u0000d ﻿Ād’’bfeh\u0000﻿​ç “€eb\nffa\t dña\n"],"ok":"中e 😀€ ’ d Ād’’bfeh ​ç “€eb ffa","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":201}}
+{"fn":"consentAttestationText","args":["中e  😀€\u0000’\u0000d ﻿Ād’’bfeh\u0000﻿​ç “€eb\nffa\t dña\n"],"ok":"I confirm this customer agreed to receive a text from 中e 😀€ ’ d Ād’’bfeh ​ç “€eb ffa asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":202}}
+{"fn":"senderName","args":["éb​h\t﻿😀👍🏽e\t中🇺🇸 eçé​Ā\u0000aç\t\u0000c🇺🇸é👍🏽"],"ok":"éb​ h 😀👍🏽e 中🇺🇸 eçé​Ā aç c🇺🇸é👍🏽","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":203}}
+{"fn":"consentAttestationText","args":["éb​h\t﻿😀👍🏽e\t中🇺🇸 eçé​Ā\u0000aç\t\u0000c🇺🇸é👍🏽"],"ok":"I confirm this customer agreed to receive a text from éb​ h 😀👍🏽e 中🇺🇸 eçé​Ā aç c🇺🇸é👍🏽 asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":204}}
+{"fn":"senderName","args":["c h“fg\u0000\u0000Ā ​ ﻿ç﻿  中a€ç　db\t　\t ​﻿ 　 ñ﻿﻿d\t中c👍🏽﻿ a\nc ĀĀ“😀a’😀g😀\n ’€e  çh🇺🇸gh\u0000ç’Ā\nbé\ndçegh 　🇺🇸“中\nff  \té👍🏽👍🏽 bfñ“﻿h \u0000\t Ād’db👍🏽﻿’🇺🇸 g　f\n\n　中﻿"],"ok":"c h“fg Ā ​ ç 中a€ç db ​ ñ d 中c👍","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":205}}
+{"fn":"consentAttestationText","args":["c h“fg\u0000\u0000Ā ​ ﻿ç﻿  中a€ç　db\t　\t ​﻿ 　 ñ﻿﻿d\t中c👍🏽﻿ a\nc ĀĀ“😀a’😀g😀\n ’€e  çh🇺🇸gh\u0000ç’Ā\nbé\ndçegh 　🇺🇸“中\nff  \té👍🏽👍🏽 bfñ“﻿h \u0000\t Ād’db👍🏽﻿’🇺🇸 g　f\n\n　中﻿"],"ok":"I confirm this customer agreed to receive a text from c h“fg Ā ​ ç 中a€ç db ​ ñ d 中c👍 asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":206}}
+{"fn":"senderName","args":["g\t  中﻿ f\n ’b ﻿g中ebñ\t“ ​🇺🇸👍🏽ññ “h🇺🇸g👍🏽éh g’ 😀Ā\t€﻿﻿h\tĀ’\u0000f dfb👍🏽  中ñ🇺🇸"],"ok":"g 中 f ’b g中ebñ “ ​🇺🇸👍🏽ññ “ h 🇺","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":207}}
+{"fn":"consentAttestationText","args":["g\t  中﻿ f\n ’b ﻿g中ebñ\t“ ​🇺🇸👍🏽ññ “h🇺🇸g👍🏽éh g’ 😀Ā\t€﻿﻿h\tĀ’\u0000f dfb👍🏽  中ñ🇺🇸"],"ok":"I confirm this customer agreed to receive a text from g 中 f ’b g中ebñ “ ​🇺🇸👍🏽ññ “ h 🇺 asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":208}}
+{"fn":"senderName","args":["h“bgĀ€中h ñ“😀 “c中’’👍🏽’ ﻿ñ\t​b\u0000d​\u0000fh​gñ\tfñb’g中😀"],"ok":"h“bgĀ€中h ñ“ 😀 “c中’ ’👍🏽’ ñ ​b d","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":209}}
+{"fn":"consentAttestationText","args":["h“bgĀ€中h ñ“😀 “c中’’👍🏽’ ﻿ñ\t​b\u0000d​\u0000fh​gñ\tfñb’g中😀"],"ok":"I confirm this customer agreed to receive a text from h“bgĀ€中h ñ“ 😀 “c中’ ’👍🏽’ ñ ​b d asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":210}}
+{"fn":"senderName","args":[" cg“gh😀ñ 　 çg €\tbé​ ﻿é　🇺🇸\u0000dñf"],"ok":"c g“gh😀ñ çg € bé​ é 🇺🇸 dñf","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":211}}
+{"fn":"consentAttestationText","args":[" cg“gh😀ñ 　 çg €\tbé​ ﻿é　🇺🇸\u0000dñf"],"ok":"I confirm this customer agreed to receive a text from c g“gh😀ñ çg € bé​ é 🇺🇸 dñf asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":212}}
+{"fn":"senderName","args":["\tf﻿c\t\u0000\u0000cçb\n\u0000\t​’\ta　 ç h ’😀中\t\tc🇺🇸\n中　 bĀ🇺🇸🇺🇸\n\nd fa\ncé hç"],"ok":"f c cçb ​’ a ç h ’😀中 c🇺🇸 中 bĀ🇺","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":213}}
+{"fn":"consentAttestationText","args":["\tf﻿c\t\u0000\u0000cçb\n\u0000\t​’\ta　 ç h ’😀中\t\tc🇺🇸\n中　 bĀ🇺🇸🇺🇸\n\nd fa\ncé hç"],"ok":"I confirm this customer agreed to receive a text from f c cçb ​’ a ç h ’😀中 c🇺🇸 中 bĀ🇺 asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":214}}
+{"fn":"senderName","args":["é“  c　🇺🇸Āeñ﻿ 中e  😀€\u0000’\u0000d ﻿Ād’’bfeh\u0000﻿​ç “€eb\nffa\t dña\ngéb​h\t﻿😀👍🏽e\t中🇺🇸 eçé​Ā\u0000aç\t\u0000c🇺🇸é👍🏽 c h“fg\u0000\u0000Ā ​ ﻿ç﻿  中a€ç　db\t　\t ​﻿ 　 ñ﻿﻿d\t中c👍🏽﻿ "],"ok":"é“ c 🇺🇸Āeñ 中e 😀€ ’ d Ād’’bfeh","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":215}}
+{"fn":"consentAttestationText","args":["é“  c　🇺🇸Āeñ﻿ 中e  😀€\u0000’\u0000d ﻿Ād’’bfeh\u0000﻿​ç “€eb\nffa\t dña\ngéb​h\t﻿😀👍🏽e\t中🇺🇸 eçé​Ā\u0000aç\t\u0000c🇺🇸é👍🏽 c h“fg\u0000\u0000Ā ​ ﻿ç﻿  中a€ç　db\t　\t ​﻿ 　 ñ﻿﻿d\t中c👍🏽﻿ "],"ok":"I confirm this customer agreed to receive a text from é“ c 🇺🇸Āeñ 中e 😀€ ’ d Ād’’bfeh asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":216}}
+{"fn":"senderName","args":["\nc"],"ok":"c","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":217}}
+{"fn":"consentAttestationText","args":["\nc"],"ok":"I confirm this customer agreed to receive a text from c asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":218}}
+{"fn":"senderName","args":["ĀĀ“😀a’😀g😀\n ’€e  çh🇺🇸gh\u0000ç’Ā\nbé\ndçegh 　🇺🇸“中"],"ok":"ĀĀ“😀a’😀g😀 ’€e çh🇺🇸gh ç’Ā bé dç","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":219}}
+{"fn":"consentAttestationText","args":["ĀĀ“😀a’😀g😀\n ’€e  çh🇺🇸gh\u0000ç’Ā\nbé\ndçegh 　🇺🇸“中"],"ok":"I confirm this customer agreed to receive a text from ĀĀ“😀a’😀g😀 ’€e çh🇺🇸gh ç’Ā bé dç asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":220}}
+{"fn":"senderName","args":["ff  \té👍🏽👍🏽 bfñ“﻿h \u0000\t Ād’db👍🏽﻿’🇺🇸 g　f\n\n　中﻿👍🏽g\t  中﻿ f\n ’b ﻿g中ebñ\t“ ​🇺🇸👍🏽ññ “h🇺🇸g👍🏽éh g’ 😀Ā\t€﻿﻿h\tĀ’\u0000f dfb👍🏽  中ñ🇺🇸’h“bgĀ€中"],"ok":"ff é👍🏽👍🏽 bf ñ“ h Ād’ db👍🏽 ’ 🇺🇸","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":221}}
+{"fn":"consentAttestationText","args":["ff  \té👍🏽👍🏽 bfñ“﻿h \u0000\t Ād’db👍🏽﻿’🇺🇸 g　f\n\n　中﻿👍🏽g\t  中﻿ f\n ’b ﻿g中ebñ\t“ ​🇺🇸👍🏽ññ “h🇺🇸g👍🏽éh g’ 😀Ā\t€﻿﻿h\tĀ’\u0000f dfb👍🏽  中ñ🇺🇸’h“bgĀ€中"],"ok":"I confirm this customer agreed to receive a text from ff é👍🏽👍🏽 bf ñ“ h Ād’ db👍🏽 ’ 🇺🇸 asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":222}}
+{"fn":"senderName","args":[" ñ“😀 “c中’’👍🏽’ ﻿ñ\t​b\u0000d​\u0000fh​gñ\tf"],"ok":"ñ“ 😀 “c中’ ’👍🏽’ ñ ​b d​ fh ​gñ","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":223}}
+{"fn":"consentAttestationText","args":[" ñ“😀 “c中’’👍🏽’ ﻿ñ\t​b\u0000d​\u0000fh​gñ\tf"],"ok":"I confirm this customer agreed to receive a text from ñ“ 😀 “c中’ ’👍🏽’ ñ ​b d​ fh ​gñ asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":224}}
+{"fn":"senderName","args":["b’g中😀g cg“gh😀ñ 　 çg €\tbé​ ﻿é　🇺🇸\u0000dñf“\tf﻿c\t\u0000\u0000cçb\n\u0000\t​’\ta　 ç h ’😀中\t\tc🇺🇸\n中　 bĀ🇺🇸🇺🇸\n\nd fa\ncé hçé“  c　🇺🇸Āeñ﻿"],"ok":"b’g中😀g c g“gh😀ñ çg € bé​ é 🇺🇸","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":225}}
+{"fn":"consentAttestationText","args":["b’g中😀g cg“gh😀ñ 　 çg €\tbé​ ﻿é　🇺🇸\u0000dñf“\tf﻿c\t\u0000\u0000cçb\n\u0000\t​’\ta　 ç h ’😀中\t\tc🇺🇸\n中　 bĀ🇺🇸🇺🇸\n\nd fa\ncé hçé“  c　🇺🇸Āeñ﻿"],"ok":"I confirm this customer agreed to receive a text from b’g中😀g c g“gh😀ñ çg € bé​ é 🇺🇸 asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":226}}
+{"fn":"senderName","args":["中e  😀€\u0000’\u0000d ﻿Ād’’bfeh\u0000﻿​ç “€eb\nffa\t dña\n"],"ok":"中e 😀€ ’ d Ād’’bfeh ​ç “€eb ffa","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":227}}
+{"fn":"consentAttestationText","args":["中e  😀€\u0000’\u0000d ﻿Ād’’bfeh\u0000﻿​ç “€eb\nffa\t dña\n"],"ok":"I confirm this customer agreed to receive a text from 中e 😀€ ’ d Ād’’bfeh ​ç “€eb ffa asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":228}}
+{"fn":"senderName","args":["éb​h\t﻿😀👍🏽e\t中🇺🇸 eçé​Ā\u0000aç\t\u0000c🇺🇸é👍🏽"],"ok":"éb​ h 😀👍🏽e 中🇺🇸 eçé​Ā aç c🇺🇸é👍🏽","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":229}}
+{"fn":"consentAttestationText","args":["éb​h\t﻿😀👍🏽e\t中🇺🇸 eçé​Ā\u0000aç\t\u0000c🇺🇸é👍🏽"],"ok":"I confirm this customer agreed to receive a text from éb​ h 😀👍🏽e 中🇺🇸 eçé​Ā aç c🇺🇸é👍🏽 asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":230}}
+{"fn":"senderName","args":["c h“fg\u0000\u0000Ā ​ ﻿ç﻿  中a€ç　db\t　\t ​﻿ 　 ñ﻿﻿d\t中c👍🏽﻿ a\nc ĀĀ“😀a’😀g😀\n ’€e  çh🇺🇸gh\u0000ç’Ā\nbé\ndçegh 　🇺🇸“中\nff  \té👍🏽👍🏽 bfñ“﻿h \u0000\t Ād’db👍🏽﻿’🇺🇸 g　f\n\n　中﻿"],"ok":"c h“fg Ā ​ ç 中a€ç db ​ ñ d 中c👍","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":231}}
+{"fn":"consentAttestationText","args":["c h“fg\u0000\u0000Ā ​ ﻿ç﻿  中a€ç　db\t　\t ​﻿ 　 ñ﻿﻿d\t中c👍🏽﻿ a\nc ĀĀ“😀a’😀g😀\n ’€e  çh🇺🇸gh\u0000ç’Ā\nbé\ndçegh 　🇺🇸“中\nff  \té👍🏽👍🏽 bfñ“﻿h \u0000\t Ād’db👍🏽﻿’🇺🇸 g　f\n\n　中﻿"],"ok":"I confirm this customer agreed to receive a text from c h“fg Ā ​ ç 中a€ç db ​ ñ d 中c👍 asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":232}}
+{"fn":"senderName","args":["g\t  中﻿ f\n ’b ﻿g中ebñ\t“ ​🇺🇸👍🏽ññ “h🇺🇸g👍🏽éh g’ 😀Ā\t€﻿﻿h\tĀ’\u0000f dfb👍🏽  中ñ🇺🇸"],"ok":"g 中 f ’b g中ebñ “ ​🇺🇸👍🏽ññ “ h 🇺","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":233}}
+{"fn":"consentAttestationText","args":["g\t  中﻿ f\n ’b ﻿g中ebñ\t“ ​🇺🇸👍🏽ññ “h🇺🇸g👍🏽éh g’ 😀Ā\t€﻿﻿h\tĀ’\u0000f dfb👍🏽  中ñ🇺🇸"],"ok":"I confirm this customer agreed to receive a text from g 中 f ’b g中ebñ “ ​🇺🇸👍🏽ññ “ h 🇺 asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":234}}
+{"fn":"senderName","args":["h“bgĀ€中h ñ“😀 “c中’’👍🏽’ ﻿ñ\t​b\u0000d​\u0000fh​gñ\tfñb’g中😀"],"ok":"h“bgĀ€中h ñ“ 😀 “c中’ ’👍🏽’ ñ ​b d","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":235}}
+{"fn":"consentAttestationText","args":["h“bgĀ€中h ñ“😀 “c中’’👍🏽’ ﻿ñ\t​b\u0000d​\u0000fh​gñ\tfñb’g中😀"],"ok":"I confirm this customer agreed to receive a text from h“bgĀ€中h ñ“ 😀 “c中’ ’👍🏽’ ñ ​b d asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":236}}
+{"fn":"senderName","args":[" cg“gh😀ñ 　 çg €\tbé​ ﻿é　🇺🇸\u0000dñf"],"ok":"c g“gh😀ñ çg € bé​ é 🇺🇸 dñf","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":237}}
+{"fn":"consentAttestationText","args":[" cg“gh😀ñ 　 çg €\tbé​ ﻿é　🇺🇸\u0000dñf"],"ok":"I confirm this customer agreed to receive a text from c g“gh😀ñ çg € bé​ é 🇺🇸 dñf asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":238}}
+{"fn":"senderName","args":["\tf﻿c\t\u0000\u0000cçb\n\u0000\t​’\ta　 ç h ’😀中\t\tc🇺🇸\n中　 bĀ🇺🇸🇺🇸\n\nd fa\ncé hç"],"ok":"f c cçb ​’ a ç h ’😀中 c🇺🇸 中 bĀ🇺","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":239}}
+{"fn":"consentAttestationText","args":["\tf﻿c\t\u0000\u0000cçb\n\u0000\t​’\ta　 ç h ’😀中\t\tc🇺🇸\n中　 bĀ🇺🇸🇺🇸\n\nd fa\ncé hç"],"ok":"I confirm this customer agreed to receive a text from f c cçb ​’ a ç h ’😀中 c🇺🇸 中 bĀ🇺 asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":240}}
+{"fn":"senderName","args":["é“  c　🇺🇸Āeñ﻿ 中e  😀€\u0000’\u0000d ﻿Ād’’bfeh\u0000﻿​ç “€eb\nffa\t dña\ngéb​h\t﻿😀👍🏽e\t中🇺🇸 eçé​Ā\u0000aç\t\u0000c🇺🇸é👍🏽 c h“fg\u0000\u0000Ā ​ ﻿ç﻿  中a€ç　db\t　\t ​﻿ 　 ñ﻿﻿d\t中c👍🏽﻿ "],"ok":"é“ c 🇺🇸Āeñ 中e 😀€ ’ d Ād’’bfeh","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":241}}
+{"fn":"consentAttestationText","args":["é“  c　🇺🇸Āeñ﻿ 中e  😀€\u0000’\u0000d ﻿Ād’’bfeh\u0000﻿​ç “€eb\nffa\t dña\ngéb​h\t﻿😀👍🏽e\t中🇺🇸 eçé​Ā\u0000aç\t\u0000c🇺🇸é👍🏽 c h“fg\u0000\u0000Ā ​ ﻿ç﻿  中a€ç　db\t　\t ​﻿ 　 ñ﻿﻿d\t中c👍🏽﻿ "],"ok":"I confirm this customer agreed to receive a text from é“ c 🇺🇸Āeñ 中e 😀€ ’ d Ād’’bfeh asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":242}}
+{"fn":"senderName","args":["\nc"],"ok":"c","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":243}}
+{"fn":"consentAttestationText","args":["\nc"],"ok":"I confirm this customer agreed to receive a text from c asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":244}}
+{"fn":"senderName","args":["ĀĀ“😀a’😀g😀\n ’€e  çh🇺🇸gh\u0000ç’Ā\nbé\ndçegh 　🇺🇸“中"],"ok":"ĀĀ“😀a’😀g😀 ’€e çh🇺🇸gh ç’Ā bé dç","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":245}}
+{"fn":"consentAttestationText","args":["ĀĀ“😀a’😀g😀\n ’€e  çh🇺🇸gh\u0000ç’Ā\nbé\ndçegh 　🇺🇸“中"],"ok":"I confirm this customer agreed to receive a text from ĀĀ“😀a’😀g😀 ’€e çh🇺🇸gh ç’Ā bé dç asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":246}}
+{"fn":"senderName","args":["ff  \té👍🏽👍🏽 bfñ“﻿h \u0000\t Ād’db👍🏽﻿’🇺🇸 g　f\n\n　中﻿👍🏽g\t  中﻿ f\n ’b ﻿g中ebñ\t“ ​🇺🇸👍🏽ññ “h🇺🇸g👍🏽éh g’ 😀Ā\t€﻿﻿h\tĀ’\u0000f dfb👍🏽  中ñ🇺🇸’h“bgĀ€中"],"ok":"ff é👍🏽👍🏽 bf ñ“ h Ād’ db👍🏽 ’ 🇺🇸","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":247}}
+{"fn":"consentAttestationText","args":["ff  \té👍🏽👍🏽 bfñ“﻿h \u0000\t Ād’db👍🏽﻿’🇺🇸 g　f\n\n　中﻿👍🏽g\t  中﻿ f\n ’b ﻿g中ebñ\t“ ​🇺🇸👍🏽ññ “h🇺🇸g👍🏽éh g’ 😀Ā\t€﻿﻿h\tĀ’\u0000f dfb👍🏽  中ñ🇺🇸’h“bgĀ€中"],"ok":"I confirm this customer agreed to receive a text from ff é👍🏽👍🏽 bf ñ“ h Ād’ db👍🏽 ’ 🇺🇸 asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":248}}
+{"fn":"senderName","args":[" ñ“😀 “c中’’👍🏽’ ﻿ñ\t​b\u0000d​\u0000fh​gñ\tf"],"ok":"ñ“ 😀 “c中’ ’👍🏽’ ñ ​b d​ fh ​gñ","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":249}}
+{"fn":"consentAttestationText","args":[" ñ“😀 “c中’’👍🏽’ ﻿ñ\t​b\u0000d​\u0000fh​gñ\tf"],"ok":"I confirm this customer agreed to receive a text from ñ“ 😀 “c中’ ’👍🏽’ ñ ​b d​ fh ​gñ asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":250}}
+{"fn":"senderName","args":["b’g中😀g cg“gh😀ñ 　 çg €\tbé​ ﻿é　🇺🇸\u0000dñf“\tf﻿c\t\u0000\u0000cçb\n\u0000\t​’\ta　 ç h ’😀中\t\tc🇺🇸\n中　 bĀ🇺🇸🇺🇸\n\nd fa\ncé hçé“  c　🇺🇸Āeñ﻿"],"ok":"b’g中😀g c g“gh😀ñ çg € bé​ é 🇺🇸","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":251}}
+{"fn":"consentAttestationText","args":["b’g中😀g cg“gh😀ñ 　 çg €\tbé​ ﻿é　🇺🇸\u0000dñf“\tf﻿c\t\u0000\u0000cçb\n\u0000\t​’\ta　 ç h ’😀中\t\tc🇺🇸\n中　 bĀ🇺🇸🇺🇸\n\nd fa\ncé hçé“  c　🇺🇸Āeñ﻿"],"ok":"I confirm this customer agreed to receive a text from b’g中😀g c g“gh😀ñ çg € bé​ é 🇺🇸 asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":252}}
+{"fn":"senderName","args":["中e  😀€\u0000’\u0000d ﻿Ād’’bfeh\u0000﻿​ç “€eb\nffa\t dña\n"],"ok":"中e 😀€ ’ d Ād’’bfeh ​ç “€eb ffa","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":253}}
+{"fn":"consentAttestationText","args":["中e  😀€\u0000’\u0000d ﻿Ād’’bfeh\u0000﻿​ç “€eb\nffa\t dña\n"],"ok":"I confirm this customer agreed to receive a text from 中e 😀€ ’ d Ād’’bfeh ​ç “€eb ffa asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":254}}
+{"fn":"senderName","args":["éb​h\t﻿😀👍🏽e\t中🇺🇸 eçé​Ā\u0000aç\t\u0000c🇺🇸é👍🏽"],"ok":"éb​ h 😀👍🏽e 中🇺🇸 eçé​Ā aç c🇺🇸é👍🏽","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":255}}
+{"fn":"consentAttestationText","args":["éb​h\t﻿😀👍🏽e\t中🇺🇸 eçé​Ā\u0000aç\t\u0000c🇺🇸é👍🏽"],"ok":"I confirm this customer agreed to receive a text from éb​ h 😀👍🏽e 中🇺🇸 eçé​Ā aç c🇺🇸é👍🏽 asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":256}}
+{"fn":"senderName","args":["c h“fg\u0000\u0000Ā ​ ﻿ç﻿  中a€ç　db\t　\t ​﻿ 　 ñ﻿﻿d\t中c👍🏽﻿ a\nc ĀĀ“😀a’😀g😀\n ’€e  çh🇺🇸gh\u0000ç’Ā\nbé\ndçegh 　🇺🇸“中\nff  \té👍🏽👍🏽 bfñ“﻿h \u0000\t Ād’db👍🏽﻿’🇺🇸 g　f\n\n　中﻿"],"ok":"c h“fg Ā ​ ç 中a€ç db ​ ñ d 中c👍","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":257}}
+{"fn":"consentAttestationText","args":["c h“fg\u0000\u0000Ā ​ ﻿ç﻿  中a€ç　db\t　\t ​﻿ 　 ñ﻿﻿d\t中c👍🏽﻿ a\nc ĀĀ“😀a’😀g😀\n ’€e  çh🇺🇸gh\u0000ç’Ā\nbé\ndçegh 　🇺🇸“中\nff  \té👍🏽👍🏽 bfñ“﻿h \u0000\t Ād’db👍🏽﻿’🇺🇸 g　f\n\n　中﻿"],"ok":"I confirm this customer agreed to receive a text from c h“fg Ā ​ ç 中a€ç db ​ ñ d 中c👍 asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":258}}
+{"fn":"senderName","args":["g\t  中﻿ f\n ’b ﻿g中ebñ\t“ ​🇺🇸👍🏽ññ “h🇺🇸g👍🏽éh g’ 😀Ā\t€﻿﻿h\tĀ’\u0000f dfb👍🏽  中ñ🇺🇸"],"ok":"g 中 f ’b g中ebñ “ ​🇺🇸👍🏽ññ “ h 🇺","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":259}}
+{"fn":"consentAttestationText","args":["g\t  中﻿ f\n ’b ﻿g中ebñ\t“ ​🇺🇸👍🏽ññ “h🇺🇸g👍🏽éh g’ 😀Ā\t€﻿﻿h\tĀ’\u0000f dfb👍🏽  中ñ🇺🇸"],"ok":"I confirm this customer agreed to receive a text from g 中 f ’b g中ebñ “ ​🇺🇸👍🏽ññ “ h 🇺 asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":260}}
+{"fn":"senderName","args":["h“bgĀ€中h ñ“😀 “c中’’👍🏽’ ﻿ñ\t​b\u0000d​\u0000fh​gñ\tfñb’g中😀"],"ok":"h“bgĀ€中h ñ“ 😀 “c中’ ’👍🏽’ ñ ​b d","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":261}}
+{"fn":"consentAttestationText","args":["h“bgĀ€中h ñ“😀 “c中’’👍🏽’ ﻿ñ\t​b\u0000d​\u0000fh​gñ\tfñb’g中😀"],"ok":"I confirm this customer agreed to receive a text from h“bgĀ€中h ñ“ 😀 “c中’ ’👍🏽’ ñ ​b d asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":262}}
+{"fn":"senderName","args":[" cg“gh😀ñ 　 çg €\tbé​ ﻿é　🇺🇸\u0000dñf"],"ok":"c g“gh😀ñ çg € bé​ é 🇺🇸 dñf","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":263}}
+{"fn":"consentAttestationText","args":[" cg“gh😀ñ 　 çg €\tbé​ ﻿é　🇺🇸\u0000dñf"],"ok":"I confirm this customer agreed to receive a text from c g“gh😀ñ çg € bé​ é 🇺🇸 dñf asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":264}}
+{"fn":"senderName","args":["\tf﻿c\t\u0000\u0000cçb\n\u0000\t​’\ta　 ç h ’😀中\t\tc🇺🇸\n中　 bĀ🇺🇸🇺🇸\n\nd fa\ncé hç"],"ok":"f c cçb ​’ a ç h ’😀中 c🇺🇸 中 bĀ🇺","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":265}}
+{"fn":"consentAttestationText","args":["\tf﻿c\t\u0000\u0000cçb\n\u0000\t​’\ta　 ç h ’😀中\t\tc🇺🇸\n中　 bĀ🇺🇸🇺🇸\n\nd fa\ncé hç"],"ok":"I confirm this customer agreed to receive a text from f c cçb ​’ a ç h ’😀中 c🇺🇸 中 bĀ🇺 asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":266}}
+{"fn":"senderName","args":["é“  c　🇺🇸Āeñ﻿ 中e  😀€\u0000’\u0000d ﻿Ād’’bfeh\u0000﻿​ç “€eb\nffa\t dña\ngéb​h\t﻿😀👍🏽e\t中🇺🇸 eçé​Ā\u0000aç\t\u0000c🇺🇸é👍🏽 c h“fg\u0000\u0000Ā ​ ﻿ç﻿  中a€ç　db\t　\t ​﻿ 　 ñ﻿﻿d\t中c👍🏽﻿ "],"ok":"é“ c 🇺🇸Āeñ 中e 😀€ ’ d Ād’’bfeh","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":267}}
+{"fn":"consentAttestationText","args":["é“  c　🇺🇸Āeñ﻿ 中e  😀€\u0000’\u0000d ﻿Ād’’bfeh\u0000﻿​ç “€eb\nffa\t dña\ngéb​h\t﻿😀👍🏽e\t中🇺🇸 eçé​Ā\u0000aç\t\u0000c🇺🇸é👍🏽 c h“fg\u0000\u0000Ā ​ ﻿ç﻿  中a€ç　db\t　\t ​﻿ 　 ñ﻿﻿d\t中c👍🏽﻿ "],"ok":"I confirm this customer agreed to receive a text from é“ c 🇺🇸Āeñ 中e 😀€ ’ d Ād’’bfeh asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":268}}
+{"fn":"senderName","args":["\nc"],"ok":"c","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":269}}
+{"fn":"consentAttestationText","args":["\nc"],"ok":"I confirm this customer agreed to receive a text from c asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":270}}
+{"fn":"senderName","args":["ĀĀ“😀a’😀g😀\n ’€e  çh🇺🇸gh\u0000ç’Ā\nbé\ndçegh 　🇺🇸“中"],"ok":"ĀĀ“😀a’😀g😀 ’€e çh🇺🇸gh ç’Ā bé dç","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":271}}
+{"fn":"consentAttestationText","args":["ĀĀ“😀a’😀g😀\n ’€e  çh🇺🇸gh\u0000ç’Ā\nbé\ndçegh 　🇺🇸“中"],"ok":"I confirm this customer agreed to receive a text from ĀĀ“😀a’😀g😀 ’€e çh🇺🇸gh ç’Ā bé dç asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":272}}
+{"fn":"senderName","args":["ff  \té👍🏽👍🏽 bfñ“﻿h \u0000\t Ād’db👍🏽﻿’🇺🇸 g　f\n\n　中﻿👍🏽g\t  中﻿ f\n ’b ﻿g中ebñ\t“ ​🇺🇸👍🏽ññ “h🇺🇸g👍🏽éh g’ 😀Ā\t€﻿﻿h\tĀ’\u0000f dfb👍🏽  中ñ🇺🇸’h“bgĀ€中"],"ok":"ff é👍🏽👍🏽 bf ñ“ h Ād’ db👍🏽 ’ 🇺🇸","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":273}}
+{"fn":"consentAttestationText","args":["ff  \té👍🏽👍🏽 bfñ“﻿h \u0000\t Ād’db👍🏽﻿’🇺🇸 g　f\n\n　中﻿👍🏽g\t  中﻿ f\n ’b ﻿g中ebñ\t“ ​🇺🇸👍🏽ññ “h🇺🇸g👍🏽éh g’ 😀Ā\t€﻿﻿h\tĀ’\u0000f dfb👍🏽  中ñ🇺🇸’h“bgĀ€中"],"ok":"I confirm this customer agreed to receive a text from ff é👍🏽👍🏽 bf ñ“ h Ād’ db👍🏽 ’ 🇺🇸 asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":274}}
+{"fn":"senderName","args":[" ñ“😀 “c中’’👍🏽’ ﻿ñ\t​b\u0000d​\u0000fh​gñ\tf"],"ok":"ñ“ 😀 “c中’ ’👍🏽’ ñ ​b d​ fh ​gñ","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":275}}
+{"fn":"consentAttestationText","args":[" ñ“😀 “c中’’👍🏽’ ﻿ñ\t​b\u0000d​\u0000fh​gñ\tf"],"ok":"I confirm this customer agreed to receive a text from ñ“ 😀 “c中’ ’👍🏽’ ñ ​b d​ fh ​gñ asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":276}}
+{"fn":"senderName","args":["b’g中😀g cg“gh😀ñ 　 çg €\tbé​ ﻿é　🇺🇸\u0000dñf“\tf﻿c\t\u0000\u0000cçb\n\u0000\t​’\ta　 ç h ’😀中\t\tc🇺🇸\n中　 bĀ🇺🇸🇺🇸\n\nd fa\ncé hçé“  c　🇺🇸Āeñ﻿"],"ok":"b’g中😀g c g“gh😀ñ çg € bé​ é 🇺🇸","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":277}}
+{"fn":"consentAttestationText","args":["b’g中😀g cg“gh😀ñ 　 çg €\tbé​ ﻿é　🇺🇸\u0000dñf“\tf﻿c\t\u0000\u0000cçb\n\u0000\t​’\ta　 ç h ’😀中\t\tc🇺🇸\n中　 bĀ🇺🇸🇺🇸\n\nd fa\ncé hçé“  c　🇺🇸Āeñ﻿"],"ok":"I confirm this customer agreed to receive a text from b’g中😀g c g“gh😀ñ çg € bé​ é 🇺🇸 asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":278}}
+{"fn":"senderName","args":["中e  😀€\u0000’\u0000d ﻿Ād’’bfeh\u0000﻿​ç “€eb\nffa\t dña\n"],"ok":"中e 😀€ ’ d Ād’’bfeh ​ç “€eb ffa","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":279}}
+{"fn":"consentAttestationText","args":["中e  😀€\u0000’\u0000d ﻿Ād’’bfeh\u0000﻿​ç “€eb\nffa\t dña\n"],"ok":"I confirm this customer agreed to receive a text from 中e 😀€ ’ d Ād’’bfeh ​ç “€eb ffa asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":280}}
+{"fn":"senderName","args":["éb​h\t﻿😀👍🏽e\t中🇺🇸 eçé​Ā\u0000aç\t\u0000c🇺🇸é👍🏽"],"ok":"éb​ h 😀👍🏽e 中🇺🇸 eçé​Ā aç c🇺🇸é👍🏽","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":281}}
+{"fn":"consentAttestationText","args":["éb​h\t﻿😀👍🏽e\t中🇺🇸 eçé​Ā\u0000aç\t\u0000c🇺🇸é👍🏽"],"ok":"I confirm this customer agreed to receive a text from éb​ h 😀👍🏽e 中🇺🇸 eçé​Ā aç c🇺🇸é👍🏽 asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":282}}
+{"fn":"senderName","args":["c h“fg\u0000\u0000Ā ​ ﻿ç﻿  中a€ç　db\t　\t ​﻿ 　 ñ﻿﻿d\t中c👍🏽﻿ a\nc ĀĀ“😀a’😀g😀\n ’€e  çh🇺🇸gh\u0000ç’Ā\nbé\ndçegh 　🇺🇸“中\nff  \té👍🏽👍🏽 bfñ“﻿h \u0000\t Ād’db👍🏽﻿’🇺🇸 g　f\n\n　中﻿"],"ok":"c h“fg Ā ​ ç 中a€ç db ​ ñ d 中c👍","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":283}}
+{"fn":"consentAttestationText","args":["c h“fg\u0000\u0000Ā ​ ﻿ç﻿  中a€ç　db\t　\t ​﻿ 　 ñ﻿﻿d\t中c👍🏽﻿ a\nc ĀĀ“😀a’😀g😀\n ’€e  çh🇺🇸gh\u0000ç’Ā\nbé\ndçegh 　🇺🇸“中\nff  \té👍🏽👍🏽 bfñ“﻿h \u0000\t Ād’db👍🏽﻿’🇺🇸 g　f\n\n　中﻿"],"ok":"I confirm this customer agreed to receive a text from c h“fg Ā ​ ç 中a€ç db ​ ñ d 中c👍 asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":284}}
+{"fn":"senderName","args":["g\t  中﻿ f\n ’b ﻿g中ebñ\t“ ​🇺🇸👍🏽ññ “h🇺🇸g👍🏽éh g’ 😀Ā\t€﻿﻿h\tĀ’\u0000f dfb👍🏽  中ñ🇺🇸"],"ok":"g 中 f ’b g中ebñ “ ​🇺🇸👍🏽ññ “ h 🇺","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":285}}
+{"fn":"consentAttestationText","args":["g\t  中﻿ f\n ’b ﻿g中ebñ\t“ ​🇺🇸👍🏽ññ “h🇺🇸g👍🏽éh g’ 😀Ā\t€﻿﻿h\tĀ’\u0000f dfb👍🏽  中ñ🇺🇸"],"ok":"I confirm this customer agreed to receive a text from g 中 f ’b g中ebñ “ ​🇺🇸👍🏽ññ “ h 🇺 asking about their visit.","post":true,"from":{"source":"inputs","file":"inputs/text-templates.jsonl","line":286}}
+{"fn":"consentAttestationText","args":["Corner Cafe"],"ok":"I confirm this customer agreed to receive a text from Corner Cafe asking about their visit.","post":true,"from":{"source":"tests","test":"Text Request templates — every text says who it is from and how to stop it > names the business in the consent statement","file":"tests/unit/sms-text-request-templates.test.ts","line":59}}
+{"fn":"consentAttestationText","args":[""],"ok":"I confirm this customer agreed to receive a text from this business asking about their visit.","post":true,"from":{"source":"tests","test":"Text Request templates — every text says who it is from and how to stop it > names the business in the consent statement","file":"tests/unit/sms-text-request-templates.test.ts","line":60}}
+{"fn":"senderName","args":["Corner Cafe"],"ok":"Corner Cafe","post":true,"from":{"source":"tests","test":"Text Request templates — every text says who it is from and how to stop it > frames every approved message with the business name and the STOP line","file":"tests/unit/sms-text-request-templates.test.ts","line":23}}
+{"fn":"senderName","args":["  Corner\n\tCafe  "],"ok":"Corner Cafe","post":true,"from":{"source":"tests","test":"Text Request templates — every text says who it is from and how to stop it > cleans the business name: no line breaks, collapsed spaces, capped length","file":"tests/unit/sms-text-request-templates.test.ts","line":40}}
+{"fn":"senderName","args":["AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"],"ok":"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA","post":true,"from":{"source":"tests","test":"Text Request templates — every text says who it is from and how to stop it > cleans the business name: no line breaks, collapsed spaces, capped length","file":"tests/unit/sms-text-request-templates.test.ts","line":41}}
+{"fn":"senderName","args":["\u0000\u0007"],"ok":"","post":true,"from":{"source":"tests","test":"Text Request templates — every text says who it is from and how to stop it > cleans the business name: no line breaks, collapsed spaces, capped length","file":"tests/unit/sms-text-request-templates.test.ts","line":42}}
+{"fn":"senderName","args":["BBBBBBBBBBBBBBBBBBBBBBBBBBBBB🍕🍕"],"ok":"BBBBBBBBBBBBBBBBBBBBBBBBBBBBB🍕","post":true,"from":{"source":"tests","test":"Text Request templates — every text says who it is from and how to stop it > never splits an emoji when cutting the name","file":"tests/unit/sms-text-request-templates.test.ts","line":47}}
+{"fn":"senderName","args":["  "],"ok":"","post":true,"from":{"source":"tests","test":"Text Request templates — every text says who it is from and how to stop it > refuses to build a text with no business name","file":"tests/unit/sms-text-request-templates.test.ts","line":54}}
+{"fn":"senderName","args":[""],"ok":"","post":true,"from":{"source":"tests","test":"Text Request templates — every text says who it is from and how to stop it > names the business in the consent statement","file":"tests/unit/sms-text-request-templates.test.ts","line":60}}
+{"fn":"senderName","args":["Pizza Place"],"ok":"Pizza Place","post":true,"from":{"source":"tests","test":"Text Request segments are counted on the text actually sent > an emoji in the business name switches encoding for the whole text","file":"tests/unit/sms-text-request-templates.test.ts","line":78}}
+{"fn":"senderName","args":["Pizza Place 🍕"],"ok":"Pizza Place 🍕","post":true,"from":{"source":"tests","test":"Text Request segments are counted on the text actually sent > an emoji in the business name switches encoding for the whole text","file":"tests/unit/sms-text-request-templates.test.ts","line":79}}

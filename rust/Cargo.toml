@@ -1,0 +1,24 @@
+# Review Boost's Rust code. `ports/` holds the Rust anything crates that check each crate here
+# against recordings of the TypeScript it replaces; each is a workspace of its own.
+[workspace]
+resolver = "3"
+members = ["crates/*", "reviewboost-core", "reviewboost-wasm"]
+exclude = ["ports"]
+
+[workspace.lints.rust]
+unsafe_code = "forbid"
+missing_docs = "warn"
+
+[workspace.lints.clippy]
+all = { level = "warn", priority = -1 }
+pedantic = { level = "warn", priority = -1 }
+module_name_repetitions = "allow"
+must_use_candidate = "allow"
+missing_errors_doc = "allow"
+cast_precision_loss = "allow"
+
+[profile.release]
+lto = true
+opt-level = "s"
+codegen-units = 1
+panic = "abort"

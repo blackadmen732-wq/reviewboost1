@@ -55,6 +55,62 @@ jobs:
         run: npx vitest run
         working-directory: frontend
 
+  rust:
+    name: Rust core
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: rust
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cargo/bin/wasm-bindgen
+            ~/.cargo/bin/rust-anything
+            ~/.cargo/registry/index/
+            ~/.cargo/registry/cache/
+            rust/target/
+            ~/.cache/rust-anything/
+          key: rust-${{ runner.os }}-${{ hashFiles('rust/rust-toolchain.toml', 'rust/Cargo.lock', 'rust/ports/*/Cargo.lock') }}
+
+      - name: Install the pinned toolchain (rust/rust-toolchain.toml)
+        run: rustup show active-toolchain || rustup toolchain install
+
+      - name: Format
+        run: cargo fmt --all --check
+
+      - name: Clippy
+        run: cargo clippy --workspace --all-targets --locked -- -D warnings
+
+      - name: Unit tests
+        run: cargo test --workspace --locked
+
+      - name: Install wasm-bindgen and Rust anything at pinned versions
+        run: |
+          command -v wasm-bindgen >/dev/null || cargo install wasm-bindgen-cli --version 0.2.130 --locked
+          command -v rust-anything >/dev/null || cargo install --git https://github.com/erkamyaman/rust-anything --rev 3bccc0f4bd2af69c12e742b23e511aded533cb47 --locked rust-anything
+
+      - name: The committed WebAssembly matches the Rust source
+        # The app ships frontend/lib/server/rust/generated without building
+        # Rust; this proves those bytes are what rust/ builds.
+        run: node build-wasm.mjs --check
+
+      - name: Every port still answers as the TypeScript recorded
+        # rust/ports/*/cases.jsonl are calls recorded from the TypeScript
+        # originals. Each port wraps a crate in rust/crates and must match
+        # every one of them, values and error messages alike.
+        run: |
+          for port in ports/*-rs/; do
+            rust-anything build "$port"
+            rust-anything diff "$port"
+          done
+
   dependency-audit:
     name: Dependency vulnerabilities
     runs-on: ubuntu-latest

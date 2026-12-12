@@ -1,0 +1,14 @@
+[package]
+name = "reviewboost-names"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.97"
+publish = false
+license = "UNLICENSED"
+description = "Customer names and the privacy-safe display hint"
+
+[dependencies]
+reviewboost-js = { path = "../reviewboost-js" }
+
+[lints]
+workspace = true
